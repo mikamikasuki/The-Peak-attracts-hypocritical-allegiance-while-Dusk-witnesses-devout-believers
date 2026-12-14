@@ -1,0 +1,13 @@
+{
+  "status": "pre-outcome implementation amendment",
+  "prior_design_sha256": "cc7f3991052428958fe668aea6c06881690440f90810dd4b557d3fe4cb8ee9b2",
+  "final_design_sha256": "db6a6a14f78ea3c1cf489cddf9119e8ed77e988d5f4f226763f70390ee5282b9",
+  "prior_code_sha256": "7f8539015a5950d283175851f8dc65e37bc73dbf5099626344534b6d681d903d",
+  "final_code_sha256": "0a045bc7724c1478360caa76b7f64a28f3e4e1b3cfa7922653c740d6038927ae",
+  "source_roster_unchanged": true,
+  "condition_definitions_unchanged": true,
+  "source_hashes_unchanged": true,
+  "byte_total_unchanged": true,
+  "outcome_scoring_before_amendment": false,
+  "reason": "Initial bounded download stopped on transient connection reset; add retry and verified resume only. No paths or selection rule changed."
+}

@@ -1,0 +1,5070 @@
+{
+  "summary": {
+    "predicted_dormant": 78,
+    "coarse_would_call_dormant": 80,
+    "coarse_dormant_wrong": 1,
+    "equal_early_prefix": 79,
+    "early_dormant_engaged_late": 63,
+    "early_load_increases": 0,
+    "early_load_decreases": 24,
+    "matched_commands": 128,
+    "native_candidates": 32,
+    "trajectories": 192,
+    "all": {
+      "cases": 192,
+      "true_reversals": 0,
+      "strict": 101,
+      "strict_without_equality": 0,
+      "effect_strict": 0,
+      "effect_exact_zero": 93,
+      "mean_certified_width": 0.4284412202380952,
+      "mean_independent_width": 1.0555555555555556,
+      "nominal_correct_sign": 173
+    },
+    "primary": {
+      "cases": 16,
+      "true_reversals": 0,
+      "strict": 8,
+      "strict_without_equality": 0,
+      "effect_strict": 0,
+      "effect_exact_zero": 7,
+      "mean_certified_width": 0.6575892857142857,
+      "mean_independent_width": 1.5,
+      "nominal_correct_sign": 14
+    }
+  },
+  "scenes": [
+    {
+      "scene": "wipe_stage_01",
+      "outcomes": [
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.09804250875868957,
+          "observed": 0.09804250875868957,
+          "passive_effect": 0.0,
+          "nominal": 0.09999999999999999,
+          "bounds": [
+            0.09047619047619047,
+            0.10595238095238094
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.5,
+            0.8333333333333333
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.0908238763573072,
+          "observed": 0.0908238763573072,
+          "passive_effect": 0.0,
+          "nominal": 0.09285714285714287,
+          "bounds": [
+            0.07857142857142858,
+            0.10357142857142858
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.08605312020164398,
+          "observed": 0.08605312020164398,
+          "passive_effect": 0.0,
+          "nominal": 0.08571428571428577,
+          "bounds": [
+            0.06428571428571432,
+            0.10357142857142856
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.10611876535390344,
+          "observed": 0.10611876535390344,
+          "passive_effect": 0.0,
+          "nominal": 0.10476190476190475,
+          "bounds": [
+            0.09523809523809525,
+            0.1107142857142857
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.11138083177436998,
+          "observed": 0.11138083177436998,
+          "passive_effect": 0.0,
+          "nominal": 0.10714285714285714,
+          "bounds": [
+            0.09285714285714287,
+            0.11785714285714284
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.5,
+            0.25
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.11982340229861198,
+          "observed": 0.11982340229861198,
+          "passive_effect": 0.0,
+          "nominal": 0.11428571428571425,
+          "bounds": [
+            0.09285714285714286,
+            0.13214285714285712
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.5,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.09804250875868957,
+          "observed": 0.07041226575966258,
+          "passive_effect": -0.027630242999026985,
+          "nominal": 0.0,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4392857142857143,
+            0.24285714285714285
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.0908238763573072,
+          "observed": 0.07242809536207513,
+          "passive_effect": -0.018395780995232064,
+          "nominal": 0.0,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6035714285714285,
+            0.42142857142857143
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.08605312020164398,
+          "observed": 0.07810869112200156,
+          "passive_effect": -0.00794442907964242,
+          "nominal": 0.0,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8535714285714285,
+            0.6857142857142857
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.10611876535390344,
+          "observed": 0.07395473423473937,
+          "passive_effect": -0.03216403111916406,
+          "nominal": 0.0,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.444047619047619,
+            0.23809523809523805
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.11138083177436998,
+          "observed": 0.07755835155103473,
+          "passive_effect": -0.033822480223335255,
+          "nominal": 0.0,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6178571428571429,
+            0.4071428571428571
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.11982340229861198,
+          "observed": 0.0773749050273791,
+          "passive_effect": -0.04244849727123287,
+          "nominal": 0.0,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8821428571428571,
+            0.657142857142857
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.09339072368746616,
+          "observed": 0.09339072368746616,
+          "passive_effect": 0.0,
+          "nominal": 0.09523809523809523,
+          "bounds": [
+            0.08571428571428572,
+            0.10119047619047619
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.5,
+            0.8333333333333333
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.09074580217262401,
+          "observed": 0.09074580217262401,
+          "passive_effect": 0.0,
+          "nominal": 0.09285714285714287,
+          "bounds": [
+            0.07857142857142858,
+            0.10357142857142858
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.09979577563796131,
+          "observed": 0.09979577563796131,
+          "passive_effect": 0.0,
+          "nominal": 0.10000000000000005,
+          "bounds": [
+            0.0785714285714286,
+            0.11785714285714285
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.11074719800426688,
+          "observed": 0.11074719800426688,
+          "passive_effect": 0.0,
+          "nominal": 0.10952380952380951,
+          "bounds": [
+            0.1,
+            0.11547619047619045
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.125272882652757,
+          "observed": 0.125272882652757,
+          "passive_effect": 0.0,
+          "nominal": 0.12142857142857141,
+          "bounds": [
+            0.10714285714285715,
+            0.13214285714285712
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.5,
+            0.25
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.13376525165768888,
+          "observed": 0.13376525165768888,
+          "passive_effect": 0.0,
+          "nominal": 0.12857142857142853,
+          "bounds": [
+            0.10714285714285714,
+            0.1464285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.5,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.09339072368746616,
+          "observed": 0.0660650393449492,
+          "passive_effect": -0.027325684342516962,
+          "nominal": 0.0,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.43452380952380953,
+            0.2476190476190476
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.09074580217262401,
+          "observed": 0.07242809536207513,
+          "passive_effect": -0.01831770681054888,
+          "nominal": 0.0,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6035714285714285,
+            0.42142857142857143
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.09979577563796131,
+          "observed": 0.09115037036614168,
+          "passive_effect": -0.008645405271819631,
+          "nominal": 0.0,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8678571428571429,
+            0.6714285714285715
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.11074719800426688,
+          "observed": 0.07830196064945275,
+          "passive_effect": -0.03244523735481414,
+          "nominal": 0.0,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4488095238095238,
+            0.2333333333333333
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.125272882652757,
+          "observed": 0.09060003079517484,
+          "passive_effect": -0.03467285185758215,
+          "nominal": 0.0,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6321428571428571,
+            0.3928571428571428
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.13376525165768888,
+          "observed": 0.09041658427151922,
+          "passive_effect": -0.04334866738616966,
+          "nominal": 0.0,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8964285714285714,
+            0.6428571428571428
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "wipe_stage_02",
+      "outcomes": [
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.11343178093032918,
+          "observed": 0.11343178093032918,
+          "passive_effect": 0.0,
+          "nominal": 0.11428571428571425,
+          "bounds": [
+            0.10595238095238092,
+            0.1226190476190476
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.013426543437814624,
+          "observed": 0.013426543437814624,
+          "passive_effect": 0.0,
+          "nominal": 0.014285714285714273,
+          "bounds": [
+            0.0,
+            0.028571428571428574
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.10311983057096774,
+          "observed": -0.10311983057096774,
+          "passive_effect": 0.0,
+          "nominal": -0.09999999999999999,
+          "bounds": [
+            -0.11785714285714283,
+            -0.08214285714285713
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.25228580975910453,
+          "observed": 0.25228580975910453,
+          "passive_effect": 0.0,
+          "nominal": 0.2523809523809524,
+          "bounds": [
+            0.2464285714285714,
+            0.2583333333333333
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.33825396068976,
+          "observed": 0.33825396068976,
+          "passive_effect": 0.0,
+          "nominal": 0.33571428571428574,
+          "bounds": [
+            0.32857142857142857,
+            0.34285714285714286
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.36306566546416164,
+          "observed": 0.36306566546416164,
+          "passive_effect": 0.0,
+          "nominal": 0.35714285714285715,
+          "bounds": [
+            0.3464285714285714,
+            0.3678571428571428
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.11343178093032918,
+          "observed": 0.11343178093032918,
+          "passive_effect": 0.0,
+          "nominal": 0.11571428571428569,
+          "bounds": [
+            0.016666666666666663,
+            0.1976190476190476
+          ],
+          "effect_bounds": [
+            -0.09166666666666665,
+            0.0773809523809524
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.013426543437814624,
+          "observed": 0.013426543437814624,
+          "passive_effect": 0.0,
+          "nominal": 0.018571428571428555,
+          "bounds": [
+            -0.01785714285714285,
+            0.25357142857142856
+          ],
+          "effect_bounds": [
+            -0.024999999999999994,
+            0.23214285714285715
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.10311983057096774,
+          "observed": -0.10311983057096774,
+          "passive_effect": 0.0,
+          "nominal": -0.09571428571428571,
+          "bounds": [
+            -0.13571428571428568,
+            0.39285714285714285
+          ],
+          "effect_bounds": [
+            -0.024999999999999994,
+            0.48214285714285715
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.25228580975910453,
+          "observed": 0.25228580975910453,
+          "passive_effect": 0.0,
+          "nominal": 0.2509523809523809,
+          "bounds": [
+            -0.07857142857142857,
+            0.26428571428571423
+          ],
+          "effect_bounds": [
+            -0.3273809523809524,
+            0.00833333333333333
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.33825396068976,
+          "observed": 0.33825396068976,
+          "passive_effect": 0.0,
+          "nominal": 0.33571428571428574,
+          "bounds": [
+            -0.17142857142857143,
+            0.34285714285714286
+          ],
+          "effect_bounds": [
+            -0.5,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.36306566546416164,
+          "observed": 0.36306566546416164,
+          "passive_effect": 0.0,
+          "nominal": 0.36142857142857143,
+          "bounds": [
+            -0.42142857142857143,
+            0.5928571428571429
+          ],
+          "effect_bounds": [
+            -0.775,
+            0.23214285714285715
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.07578304911323144,
+          "observed": 0.07578304911323144,
+          "passive_effect": 0.0,
+          "nominal": 0.07857142857142854,
+          "bounds": [
+            0.07023809523809521,
+            0.08690476190476187
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": -0.06629821156305327,
+          "observed": -0.06629821156305327,
+          "passive_effect": 0.0,
+          "nominal": -0.06428571428571428,
+          "bounds": [
+            -0.07857142857142857,
+            -0.049999999999999996
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.2249206087556058,
+          "observed": -0.2249206087556058,
+          "passive_effect": 0.0,
+          "nominal": -0.22142857142857142,
+          "bounds": [
+            -0.2392857142857143,
+            -0.20357142857142854
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.2707384421870337,
+          "observed": 0.2707384421870337,
+          "passive_effect": 0.0,
+          "nominal": 0.2738095238095238,
+          "bounds": [
+            0.26785714285714285,
+            0.27976190476190477
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.38475727524020265,
+          "observed": 0.38475727524020265,
+          "passive_effect": 0.0,
+          "nominal": 0.38571428571428573,
+          "bounds": [
+            0.37857142857142856,
+            0.39285714285714285
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.4095689800146043,
+          "observed": 0.4095689800146043,
+          "passive_effect": 0.0,
+          "nominal": 0.40714285714285714,
+          "bounds": [
+            0.3964285714285714,
+            0.41785714285714287
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.07578304911323144,
+          "observed": 0.07578304911323144,
+          "passive_effect": 0.0,
+          "nominal": 0.07857142857142854,
+          "bounds": [
+            -0.013095238095238111,
+            0.08690476190476187
+          ],
+          "effect_bounds": [
+            -0.08333333333333331,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": -0.06629821156305327,
+          "observed": -0.06629821156305327,
+          "passive_effect": 0.0,
+          "nominal": -0.06428571428571428,
+          "bounds": [
+            -0.07857142857142857,
+            -0.049999999999999996
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.2249206087556058,
+          "observed": -0.2249206087556058,
+          "passive_effect": 0.0,
+          "nominal": -0.22142857142857142,
+          "bounds": [
+            -0.2392857142857143,
+            0.04642857142857145
+          ],
+          "effect_bounds": [
+            0.0,
+            0.25
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.2707384421870337,
+          "observed": 0.2707384421870337,
+          "passive_effect": 0.0,
+          "nominal": 0.2738095238095238,
+          "bounds": [
+            0.017857142857142835,
+            0.27976190476190477
+          ],
+          "effect_bounds": [
+            -0.25,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.38475727524020265,
+          "observed": 0.38475727524020265,
+          "passive_effect": 0.0,
+          "nominal": 0.38571428571428573,
+          "bounds": [
+            -0.12142857142857144,
+            0.39285714285714285
+          ],
+          "effect_bounds": [
+            -0.5,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.4095689800146043,
+          "observed": 0.4095689800146043,
+          "passive_effect": 0.0,
+          "nominal": 0.40714285714285714,
+          "bounds": [
+            -0.3535714285714286,
+            0.41785714285714287
+          ],
+          "effect_bounds": [
+            -0.75,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "wipe_stage_03",
+      "outcomes": [
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.10900492491436713,
+          "observed": 0.10900492491436713,
+          "passive_effect": 0.0,
+          "nominal": 0.11428571428571424,
+          "bounds": [
+            0.10714285714285711,
+            0.1214285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.0702504545861082,
+          "observed": 0.0702504545861082,
+          "passive_effect": 0.0,
+          "nominal": 0.07857142857142854,
+          "bounds": [
+            0.06785714285714285,
+            0.08928571428571429
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.03149598425784923,
+          "observed": 0.03149598425784923,
+          "passive_effect": 0.0,
+          "nominal": 0.04285714285714279,
+          "bounds": [
+            0.02857142857142854,
+            0.05714285714285715
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.16067755201871242,
+          "observed": 0.16067755201871242,
+          "passive_effect": 0.0,
+          "nominal": 0.16190476190476188,
+          "bounds": [
+            0.1571428571428571,
+            0.16666666666666663
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.18651386557088506,
+          "observed": 0.18651386557088506,
+          "passive_effect": 0.0,
+          "nominal": 0.18571428571428572,
+          "bounds": [
+            0.17857142857142855,
+            0.19285714285714284
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.18651386557088506,
+          "observed": 0.18651386557088506,
+          "passive_effect": 0.0,
+          "nominal": 0.18571428571428572,
+          "bounds": [
+            0.17857142857142855,
+            0.19285714285714284
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.10900492491436713,
+          "observed": 0.10900492491436713,
+          "passive_effect": 0.0,
+          "nominal": 0.07047619047619048,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.45476190476190476,
+            0.22619047619047622
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.0702504545861082,
+          "observed": 0.0702504545861082,
+          "passive_effect": 0.0,
+          "nominal": 0.004285714285714344,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.5892857142857143,
+            0.43214285714285716
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.03149598425784923,
+          "observed": 0.03149598425784923,
+          "passive_effect": 0.0,
+          "nominal": -0.03642857142857133,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8071428571428572,
+            0.7214285714285714
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.16067755201871242,
+          "observed": 0.16067755201871242,
+          "passive_effect": 0.0,
+          "nominal": 0.17571428571428568,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.5,
+            0.1761904761904762
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.18651386557088506,
+          "observed": 0.18651386557088506,
+          "passive_effect": 0.0,
+          "nominal": 0.24107142857142855,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6928571428571428,
+            0.32142857142857145
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.18651386557088506,
+          "observed": 0.18651386557088506,
+          "passive_effect": 0.0,
+          "nominal": 0.2792857142857143,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.9428571428571428,
+            0.5714285714285714
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.09200580202731619,
+          "observed": 0.09200580202731619,
+          "passive_effect": 0.0,
+          "nominal": 0.09285714285714283,
+          "bounds": [
+            0.08571428571428567,
+            0.09999999999999996
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.03625220881200632,
+          "observed": 0.03625220881200632,
+          "passive_effect": 0.0,
+          "nominal": 0.035714285714285726,
+          "bounds": [
+            0.02499999999999998,
+            0.046428571428571416
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.019501384403303554,
+          "observed": -0.019501384403303554,
+          "passive_effect": 0.0,
+          "nominal": -0.02142857142857138,
+          "bounds": [
+            -0.03571428571428574,
+            -0.007142857142857131
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.16634392631439604,
+          "observed": 0.16634392631439604,
+          "passive_effect": 0.0,
+          "nominal": 0.169047619047619,
+          "bounds": [
+            0.16428571428571426,
+            0.17380952380952377
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.20351298845793603,
+          "observed": 0.20351298845793603,
+          "passive_effect": 0.0,
+          "nominal": 0.20714285714285713,
+          "bounds": [
+            0.2,
+            0.2142857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.20351298845793603,
+          "observed": 0.20351298845793603,
+          "passive_effect": 0.0,
+          "nominal": 0.20714285714285713,
+          "bounds": [
+            0.2,
+            0.2142857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.09200580202731619,
+          "observed": 0.09200580202731619,
+          "passive_effect": 0.0,
+          "nominal": 0.0526190476190476,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.43333333333333335,
+            0.24761904761904763
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.03625220881200632,
+          "observed": 0.03625220881200632,
+          "passive_effect": 0.0,
+          "nominal": -0.034285714285714274,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.5464285714285715,
+            0.47500000000000003
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.019501384403303554,
+          "observed": -0.019501384403303554,
+          "passive_effect": 0.0,
+          "nominal": -0.09428571428571428,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.7428571428571429,
+            0.7857142857142857
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.16634392631439604,
+          "observed": 0.16634392631439604,
+          "passive_effect": 0.0,
+          "nominal": 0.1864285714285714,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.5071428571428571,
+            0.16904761904761906
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.20351298845793603,
+          "observed": 0.20351298845793603,
+          "passive_effect": 0.0,
+          "nominal": 0.26678571428571424,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.7142857142857143,
+            0.3
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.20351298845793603,
+          "observed": 0.20351298845793603,
+          "passive_effect": 0.0,
+          "nominal": 0.30714285714285705,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.9642857142857143,
+            0.55
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "wipe_stage_04",
+      "outcomes": [
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.1498031602255816,
+          "observed": 0.1498031602255816,
+          "passive_effect": 0.0,
+          "nominal": 0.14999999999999997,
+          "bounds": [
+            0.1464285714285714,
+            0.1547619047619047
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.3333333333333333
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.14980316022558163,
+          "observed": 0.14980316022558163,
+          "passive_effect": 0.0,
+          "nominal": 0.15,
+          "bounds": [
+            0.1464285714285714,
+            0.15714285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.25
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.14980316022558163,
+          "observed": 0.14980316022558163,
+          "passive_effect": 0.0,
+          "nominal": 0.15,
+          "bounds": [
+            0.1464285714285714,
+            0.15714285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.1498031602255816,
+          "observed": 0.1498031602255816,
+          "passive_effect": 0.0,
+          "nominal": 0.14999999999999997,
+          "bounds": [
+            0.14523809523809522,
+            0.15357142857142853
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.16666666666666666
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.14980316022558163,
+          "observed": 0.14980316022558163,
+          "passive_effect": 0.0,
+          "nominal": 0.15,
+          "bounds": [
+            0.1464285714285714,
+            0.15357142857142858
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.14980316022558163,
+          "observed": 0.14980316022558163,
+          "passive_effect": 0.0,
+          "nominal": 0.15,
+          "bounds": [
+            0.1464285714285714,
+            0.15714285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.1498031602255816,
+          "observed": 0.1498031602255816,
+          "passive_effect": 0.0,
+          "nominal": 0.16273809523809524,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4880952380952381,
+            0.1869047619047619
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.14980316022558163,
+          "observed": 0.14980316022558163,
+          "passive_effect": 0.0,
+          "nominal": 0.2089285714285714,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6571428571428571,
+            0.3535714285714286
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.14980316022558163,
+          "observed": 0.14980316022558163,
+          "passive_effect": 0.0,
+          "nominal": 0.25107142857142856,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.9071428571428571,
+            0.6035714285714285
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.1498031602255816,
+          "observed": 0.1498031602255816,
+          "passive_effect": 0.0,
+          "nominal": 0.15869047619047616,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4869047619047619,
+            0.1880952380952381
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.14980316022558163,
+          "observed": 0.14980316022558163,
+          "passive_effect": 0.0,
+          "nominal": 0.20285714285714285,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6535714285714286,
+            0.3535714285714286
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.14980316022558163,
+          "observed": 0.14980316022558163,
+          "passive_effect": 0.0,
+          "nominal": 0.25107142857142856,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.9071428571428571,
+            0.6035714285714285
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.15613178801739463,
+          "observed": 0.15613178801739463,
+          "passive_effect": 0.0,
+          "nominal": 0.15238095238095234,
+          "bounds": [
+            0.1476190476190476,
+            0.15833333333333333
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.3333333333333333
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.16756660911932986,
+          "observed": 0.16756660911932986,
+          "passive_effect": 0.0,
+          "nominal": 0.16428571428571428,
+          "bounds": [
+            0.1607142857142857,
+            0.17142857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.25
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.2018337263158094,
+          "observed": 0.2018337263158094,
+          "passive_effect": 0.0,
+          "nominal": 0.2,
+          "bounds": [
+            0.19285714285714284,
+            0.2107142857142857
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.17896408411193893,
+          "observed": 0.17896408411193893,
+          "passive_effect": 0.0,
+          "nominal": 0.17619047619047618,
+          "bounds": [
+            0.17023809523809522,
+            0.18095238095238092
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.16666666666666666
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.20181505326114635,
+          "observed": 0.20181505326114635,
+          "passive_effect": 0.0,
+          "nominal": 0.2,
+          "bounds": [
+            0.19285714285714284,
+            0.20714285714285713
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.2018337263158094,
+          "observed": 0.2018337263158094,
+          "passive_effect": 0.0,
+          "nominal": 0.2,
+          "bounds": [
+            0.19285714285714284,
+            0.2107142857142857
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.15613178801739463,
+          "observed": 0.15613178801739463,
+          "passive_effect": 0.0,
+          "nominal": 0.15773809523809523,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4916666666666667,
+            0.18571428571428572
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.16756660911932986,
+          "observed": 0.16756660911932986,
+          "passive_effect": 0.0,
+          "nominal": 0.20892857142857144,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6714285714285715,
+            0.3392857142857143
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.2018337263158094,
+          "observed": 0.2018337263158094,
+          "passive_effect": 0.0,
+          "nominal": 0.2825,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.9607142857142857,
+            0.5571428571428572
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.17896408411193893,
+          "observed": 0.17896408411193893,
+          "passive_effect": 0.0,
+          "nominal": 0.1801190476190476,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.5142857142857142,
+            0.1630952380952381
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.20181505326114635,
+          "observed": 0.20181505326114635,
+          "passive_effect": 0.0,
+          "nominal": 0.2425,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.7071428571428572,
+            0.30714285714285716
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.2018337263158094,
+          "observed": 0.2018337263158094,
+          "passive_effect": 0.0,
+          "nominal": 0.2825,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.9607142857142857,
+            0.5571428571428572
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "wipe_stage_05",
+      "outcomes": [
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.0014095861970500464,
+          "observed": 0.0014095861970500464,
+          "passive_effect": 0.0,
+          "nominal": 0.004761904761904756,
+          "bounds": [
+            -0.0011904761904761945,
+            0.010714285714285707
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": -0.04716275509163467,
+          "observed": -0.04716275509163467,
+          "passive_effect": 0.0,
+          "nominal": -0.04285714285714286,
+          "bounds": [
+            -0.05357142857142857,
+            -0.03214285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.09105196061258806,
+          "observed": -0.09105196061258806,
+          "passive_effect": 0.0,
+          "nominal": -0.08571428571428572,
+          "bounds": [
+            -0.10357142857142856,
+            -0.06785714285714287
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.06929479842711725,
+          "observed": 0.06929479842711725,
+          "passive_effect": 0.0,
+          "nominal": 0.07142857142857142,
+          "bounds": [
+            0.06547619047619047,
+            0.07738095238095237
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.10557897242601652,
+          "observed": 0.10557897242601652,
+          "passive_effect": 0.0,
+          "nominal": 0.10714285714285714,
+          "bounds": [
+            0.09642857142857142,
+            0.11785714285714285
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.11260367607761354,
+          "observed": 0.11260367607761354,
+          "passive_effect": 0.0,
+          "nominal": 0.11428571428571428,
+          "bounds": [
+            0.09642857142857142,
+            0.13214285714285715
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.0014095861970500464,
+          "observed": 0.0014095861970500464,
+          "passive_effect": 0.0,
+          "nominal": 0.005833333333333334,
+          "bounds": [
+            -0.0642857142857143,
+            0.028571428571428567
+          ],
+          "effect_bounds": [
+            -0.06547619047619048,
+            0.02023809523809524
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": -0.04716275509163467,
+          "observed": -0.04716275509163467,
+          "passive_effect": 0.0,
+          "nominal": -0.039642857142857126,
+          "bounds": [
+            -0.24285714285714285,
+            0.02142857142857143
+          ],
+          "effect_bounds": [
+            -0.19642857142857142,
+            0.060714285714285714
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.09105196061258806,
+          "observed": -0.09105196061258806,
+          "passive_effect": 0.0,
+          "nominal": -0.08249999999999999,
+          "bounds": [
+            -0.29285714285714287,
+            -0.01428571428571429
+          ],
+          "effect_bounds": [
+            -0.19642857142857142,
+            0.060714285714285714
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.06929479842711725,
+          "observed": 0.06929479842711725,
+          "passive_effect": 0.0,
+          "nominal": 0.06821428571428569,
+          "bounds": [
+            0.0119047619047619,
+            0.26666666666666666
+          ],
+          "effect_bounds": [
+            -0.060714285714285714,
+            0.19642857142857142
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.10557897242601652,
+          "observed": 0.10557897242601652,
+          "passive_effect": 0.0,
+          "nominal": 0.10071428571428567,
+          "bounds": [
+            -0.010714285714285714,
+            0.49642857142857144
+          ],
+          "effect_bounds": [
+            -0.12142857142857143,
+            0.39285714285714285
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.11260367607761354,
+          "observed": 0.11260367607761354,
+          "passive_effect": 0.0,
+          "nominal": 0.10464285714285708,
+          "bounds": [
+            -0.06428571428571428,
+            0.7
+          ],
+          "effect_bounds": [
+            -0.18214285714285713,
+            0.5892857142857143
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": -0.0008952958579965574,
+          "observed": -0.0008952958579965574,
+          "passive_effect": 0.0,
+          "nominal": 0.002380952380952377,
+          "bounds": [
+            -0.0035714285714285757,
+            0.008333333333333328
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": -0.04716275509163467,
+          "observed": -0.04716275509163467,
+          "passive_effect": 0.0,
+          "nominal": -0.04285714285714286,
+          "bounds": [
+            -0.05357142857142857,
+            -0.03214285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.08413731444744825,
+          "observed": -0.08413731444744825,
+          "passive_effect": 0.0,
+          "nominal": -0.07857142857142857,
+          "bounds": [
+            -0.09642857142857143,
+            -0.060714285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.06698991637207065,
+          "observed": 0.06698991637207065,
+          "passive_effect": 0.0,
+          "nominal": 0.06904761904761904,
+          "bounds": [
+            0.0630952380952381,
+            0.075
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.10557897242601652,
+          "observed": 0.10557897242601652,
+          "passive_effect": 0.0,
+          "nominal": 0.10714285714285714,
+          "bounds": [
+            0.09642857142857142,
+            0.11785714285714285
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.11951832224275336,
+          "observed": 0.11951832224275336,
+          "passive_effect": 0.0,
+          "nominal": 0.12142857142857143,
+          "bounds": [
+            0.10357142857142855,
+            0.1392857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": -0.0008952958579965574,
+          "observed": -0.0008952958579965574,
+          "passive_effect": 0.0,
+          "nominal": 0.003452380952380954,
+          "bounds": [
+            -0.06666666666666668,
+            0.026190476190476188
+          ],
+          "effect_bounds": [
+            -0.06547619047619048,
+            0.02023809523809524
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": -0.04716275509163467,
+          "observed": -0.04716275509163467,
+          "passive_effect": 0.0,
+          "nominal": -0.039642857142857126,
+          "bounds": [
+            -0.24285714285714285,
+            0.02142857142857143
+          ],
+          "effect_bounds": [
+            -0.19642857142857142,
+            0.060714285714285714
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.08413731444744825,
+          "observed": -0.08413731444744825,
+          "passive_effect": 0.0,
+          "nominal": -0.07535714285714284,
+          "bounds": [
+            -0.2857142857142857,
+            -0.007142857142857145
+          ],
+          "effect_bounds": [
+            -0.19642857142857142,
+            0.060714285714285714
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.06698991637207065,
+          "observed": 0.06698991637207065,
+          "passive_effect": 0.0,
+          "nominal": 0.06583333333333331,
+          "bounds": [
+            0.009523809523809521,
+            0.2642857142857143
+          ],
+          "effect_bounds": [
+            -0.060714285714285714,
+            0.19642857142857142
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.10557897242601652,
+          "observed": 0.10557897242601652,
+          "passive_effect": 0.0,
+          "nominal": 0.10071428571428567,
+          "bounds": [
+            -0.010714285714285714,
+            0.49642857142857144
+          ],
+          "effect_bounds": [
+            -0.12142857142857143,
+            0.39285714285714285
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.11951832224275336,
+          "observed": 0.11951832224275336,
+          "passive_effect": 0.0,
+          "nominal": 0.11178571428571422,
+          "bounds": [
+            -0.05714285714285715,
+            0.7071428571428572
+          ],
+          "effect_bounds": [
+            -0.18214285714285713,
+            0.5892857142857143
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "wipe_stage_06",
+      "outcomes": [
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": -0.002596531864224323,
+          "observed": -0.002596531864224323,
+          "passive_effect": 0.0,
+          "nominal": -0.004761904761904773,
+          "bounds": [
+            -0.013095238095238139,
+            0.003571428571428538
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.16666666666666666
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.028754076300921236,
+          "observed": 0.028754076300921236,
+          "passive_effect": 0.0,
+          "nominal": 0.028571428571428595,
+          "bounds": [
+            0.014285714285714263,
+            0.042857142857142844
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.028479812331593427,
+          "observed": -0.028479812331593427,
+          "passive_effect": 0.0,
+          "nominal": -0.02857142857142851,
+          "bounds": [
+            -0.04642857142857146,
+            -0.010714285714285704
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.14160959970453482,
+          "observed": 0.14160959970453482,
+          "passive_effect": 0.0,
+          "nominal": 0.1476190476190476,
+          "bounds": [
+            0.1392857142857143,
+            0.15595238095238095
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.16942041709008437,
+          "observed": 0.16942041709008437,
+          "passive_effect": 0.0,
+          "nominal": 0.17857142857142855,
+          "bounds": [
+            0.1642857142857143,
+            0.1928571428571429
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.15907530872062414,
+          "observed": 0.15907530872062414,
+          "passive_effect": 0.0,
+          "nominal": 0.17142857142857137,
+          "bounds": [
+            0.15357142857142858,
+            0.18928571428571433
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": -0.002596531864224323,
+          "observed": -0.002596531864224323,
+          "passive_effect": 0.0,
+          "nominal": -0.005833333333333329,
+          "bounds": [
+            -0.2892857142857143,
+            0.29642857142857143
+          ],
+          "effect_bounds": [
+            -0.29047619047619044,
+            0.30714285714285716
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.028754076300921236,
+          "observed": 0.028754076300921236,
+          "passive_effect": 0.0,
+          "nominal": 0.026428571428571482,
+          "bounds": [
+            -0.3678571428571429,
+            0.3892857142857143
+          ],
+          "effect_bounds": [
+            -0.4035714285714286,
+            0.3678571428571429
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": -0.028479812331593427,
+          "observed": -0.028479812331593427,
+          "passive_effect": 0.0,
+          "nominal": -0.03178571428571424,
+          "bounds": [
+            -0.6178571428571429,
+            0.6392857142857142
+          ],
+          "effect_bounds": [
+            -0.6,
+            0.6785714285714286
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.14160959970453482,
+          "observed": 0.14160959970453482,
+          "passive_effect": 0.0,
+          "nominal": 0.14797619047619043,
+          "bounds": [
+            -0.2011904761904762,
+            0.2226190476190476
+          ],
+          "effect_bounds": [
+            -0.35,
+            0.07619047619047618
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.16942041709008437,
+          "observed": 0.16942041709008437,
+          "passive_effect": 0.0,
+          "nominal": 0.1796428571428571,
+          "bounds": [
+            -0.3678571428571429,
+            0.3892857142857143
+          ],
+          "effect_bounds": [
+            -0.5535714285714286,
+            0.21785714285714283
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.15907530872062414,
+          "observed": 0.15907530872062414,
+          "passive_effect": 0.0,
+          "nominal": 0.17249999999999993,
+          "bounds": [
+            -0.6178571428571429,
+            0.6392857142857142
+          ],
+          "effect_bounds": [
+            -0.8,
+            0.47857142857142854
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.02542032368660969,
+          "observed": 0.02542032368660969,
+          "passive_effect": 0.0,
+          "nominal": 0.026190476190476188,
+          "bounds": [
+            0.01785714285714282,
+            0.0345238095238095
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.16666666666666666
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.07884541504130142,
+          "observed": 0.07884541504130142,
+          "passive_effect": 0.0,
+          "nominal": 0.0785714285714286,
+          "bounds": [
+            0.06428571428571427,
+            0.09285714285714285
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.02161152640878676,
+          "observed": 0.02161152640878676,
+          "passive_effect": 0.0,
+          "nominal": 0.02142857142857149,
+          "bounds": [
+            0.003571428571428545,
+            0.0392857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.15774171053279315,
+          "observed": 0.15774171053279315,
+          "passive_effect": 0.0,
+          "nominal": 0.1547619047619047,
+          "bounds": [
+            0.1464285714285714,
+            0.16309523809523807
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.16857291396228175,
+          "observed": 0.16857291396228175,
+          "passive_effect": 0.0,
+          "nominal": 0.16428571428571426,
+          "bounds": [
+            0.15000000000000002,
+            0.1785714285714286
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.1412481916367606,
+          "observed": 0.1412481916367606,
+          "passive_effect": 0.0,
+          "nominal": 0.13571428571428568,
+          "bounds": [
+            0.11785714285714287,
+            0.15357142857142864
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.02542032368660969,
+          "observed": 0.02542032368660969,
+          "passive_effect": 0.0,
+          "nominal": 0.026190476190476188,
+          "bounds": [
+            -0.0654761904761905,
+            0.0345238095238095
+          ],
+          "effect_bounds": [
+            -0.08333333333333331,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.07884541504130142,
+          "observed": 0.07884541504130142,
+          "passive_effect": 0.0,
+          "nominal": 0.0785714285714286,
+          "bounds": [
+            0.06428571428571427,
+            0.09285714285714285
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.02161152640878676,
+          "observed": 0.02161152640878676,
+          "passive_effect": 0.0,
+          "nominal": 0.02142857142857149,
+          "bounds": [
+            0.003571428571428545,
+            0.2892857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.25
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.15774171053279315,
+          "observed": 0.15774171053279315,
+          "passive_effect": 0.0,
+          "nominal": 0.1547619047619047,
+          "bounds": [
+            0.0630952380952381,
+            0.16309523809523807
+          ],
+          "effect_bounds": [
+            -0.08333333333333331,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.16857291396228175,
+          "observed": 0.16857291396228175,
+          "passive_effect": 0.0,
+          "nominal": 0.16428571428571426,
+          "bounds": [
+            0.15000000000000002,
+            0.1785714285714286
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.1412481916367606,
+          "observed": 0.1412481916367606,
+          "passive_effect": 0.0,
+          "nominal": 0.13571428571428568,
+          "bounds": [
+            0.11785714285714287,
+            0.40357142857142864
+          ],
+          "effect_bounds": [
+            0.0,
+            0.25
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "wipe_stage_07",
+      "outcomes": [
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.1392045993477291,
+          "observed": 0.1392045993477291,
+          "passive_effect": 0.0,
+          "nominal": 0.13571428571428568,
+          "bounds": [
+            -0.11785714285714288,
+            0.13928571428571426
+          ],
+          "effect_bounds": [
+            -0.25,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.16666666666666666
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.13920459934772914,
+          "observed": 0.13920459934772914,
+          "passive_effect": 0.0,
+          "nominal": 0.13571428571428573,
+          "bounds": [
+            -0.3678571428571429,
+            0.1392857142857143
+          ],
+          "effect_bounds": [
+            -0.5,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.13920459934772914,
+          "observed": 0.13920459934772914,
+          "passive_effect": 0.0,
+          "nominal": 0.13571428571428573,
+          "bounds": [
+            -0.6178571428571429,
+            0.1392857142857143
+          ],
+          "effect_bounds": [
+            -0.75,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.1392045993477291,
+          "observed": 0.1392045993477291,
+          "passive_effect": 0.0,
+          "nominal": 0.13571428571428568,
+          "bounds": [
+            0.13214285714285712,
+            0.2226190476190476
+          ],
+          "effect_bounds": [
+            0.0,
+            0.08333333333333334
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.5
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.13920459934772914,
+          "observed": 0.13920459934772914,
+          "passive_effect": 0.0,
+          "nominal": 0.13571428571428573,
+          "bounds": [
+            0.13214285714285715,
+            0.3892857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.25
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.75
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.13920459934772914,
+          "observed": 0.13920459934772914,
+          "passive_effect": 0.0,
+          "nominal": 0.13571428571428573,
+          "bounds": [
+            0.13214285714285715,
+            0.3892857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.25
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            1.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.1392045993477291,
+          "observed": 0.1639828402857644,
+          "passive_effect": 0.024778240938035295,
+          "nominal": 0.12488095238095237,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4726190476190476,
+            0.2011904761904762
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.5
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.13920459934772914,
+          "observed": 0.16841614987731726,
+          "passive_effect": 0.029211550529588126,
+          "nominal": 0.11750000000000002,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6392857142857142,
+            0.3678571428571429
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.75
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.13920459934772914,
+          "observed": 0.1618044598475621,
+          "passive_effect": 0.022599860499832952,
+          "nominal": 0.1060714285714286,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8892857142857142,
+            0.6178571428571429
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            1.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.1392045993477291,
+          "observed": 0.15070842774948862,
+          "passive_effect": 0.011503828401759508,
+          "nominal": 0.1320238095238095,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4726190476190476,
+            0.2011904761904762
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.16666666666666666
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.13920459934772914,
+          "observed": 0.13854872167069676,
+          "passive_effect": -0.0006558776770323738,
+          "nominal": 0.13357142857142854,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6392857142857142,
+            0.3678571428571429
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.13920459934772914,
+          "observed": 0.12198122223873478,
+          "passive_effect": -0.017223377108994353,
+          "nominal": 0.12749999999999995,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8892857142857142,
+            0.6178571428571429
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.14374973748612047,
+          "observed": 0.14374973748612047,
+          "passive_effect": 0.0,
+          "nominal": 0.14285714285714285,
+          "bounds": [
+            0.13928571428571426,
+            0.1476190476190476
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.16666666666666666
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.1437929692509664,
+          "observed": 0.1437929692509664,
+          "passive_effect": 0.0,
+          "nominal": 0.14285714285714285,
+          "bounds": [
+            0.1392857142857143,
+            0.14999999999999997
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.1437929692509664,
+          "observed": 0.1437929692509664,
+          "passive_effect": 0.0,
+          "nominal": 0.14285714285714285,
+          "bounds": [
+            0.1392857142857143,
+            0.14999999999999997
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.14366327395642867,
+          "observed": 0.14366327395642867,
+          "passive_effect": 0.0,
+          "nominal": 0.14285714285714285,
+          "bounds": [
+            0.1357142857142857,
+            0.1464285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.5
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.14359842630915984,
+          "observed": 0.14359842630915984,
+          "passive_effect": 0.0,
+          "nominal": 0.14285714285714285,
+          "bounds": [
+            0.13214285714285717,
+            0.1464285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.75
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.143533578661891,
+          "observed": 0.143533578661891,
+          "passive_effect": 0.0,
+          "nominal": 0.14285714285714285,
+          "bounds": [
+            0.12857142857142861,
+            0.1464285714285714
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            1.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.14374973748612047,
+          "observed": 0.17908779061160657,
+          "passive_effect": 0.0353380531254861,
+          "nominal": 0.14345238095238094,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4809523809523809,
+            0.19404761904761905
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.5
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.1437929692509664,
+          "observed": 0.19904670366890406,
+          "passive_effect": 0.055253734417937655,
+          "nominal": 0.1514285714285714,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6499999999999999,
+            0.3607142857142857
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.75
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.1437929692509664,
+          "observed": 0.1924350136391489,
+          "passive_effect": 0.04864204438818248,
+          "nominal": 0.14107142857142851,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8999999999999999,
+            0.6107142857142858
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            1.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.14366327395642867,
+          "observed": 0.13476217114384148,
+          "passive_effect": -0.008901102812587186,
+          "nominal": 0.1205952380952381,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4797619047619047,
+            0.1976190476190476
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.25,
+            0.16666666666666666
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.14359842630915984,
+          "observed": 0.09931405986643266,
+          "passive_effect": -0.04428436644272718,
+          "nominal": 0.10000000000000003,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6464285714285714,
+            0.3678571428571428
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.143533578661891,
+          "observed": 0.05945815523585371,
+          "passive_effect": -0.0840754234260373,
+          "nominal": 0.07250000000000001,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8964285714285714,
+            0.6214285714285714
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.25,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "wipe_stage_08",
+      "outcomes": [
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.12089388255327013,
+          "observed": 0.12089388255327013,
+          "passive_effect": 0.0,
+          "nominal": 0.1238095238095238,
+          "bounds": [
+            0.11904761904761901,
+            0.12857142857142856
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.1254759581030781,
+          "observed": 0.1254759581030781,
+          "passive_effect": 0.0,
+          "nominal": 0.1285714285714286,
+          "bounds": [
+            0.12142857142857141,
+            0.1357142857142857
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.1254759581030781,
+          "observed": 0.1254759581030781,
+          "passive_effect": 0.0,
+          "nominal": 0.1285714285714286,
+          "bounds": [
+            0.12142857142857141,
+            0.1357142857142857
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.11172973145365425,
+          "observed": 0.11172973145365425,
+          "passive_effect": 0.0,
+          "nominal": 0.11428571428571427,
+          "bounds": [
+            0.10714285714285712,
+            0.12142857142857141
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.10485661812894237,
+          "observed": 0.10485661812894237,
+          "passive_effect": 0.0,
+          "nominal": 0.10714285714285715,
+          "bounds": [
+            0.09642857142857145,
+            0.11785714285714288
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.09798350480423051,
+          "observed": 0.09798350480423051,
+          "passive_effect": 0.0,
+          "nominal": 0.09999999999999998,
+          "bounds": [
+            0.08571428571428572,
+            0.11428571428571432
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.12089388255327013,
+          "observed": 0.12207676472410763,
+          "passive_effect": 0.0011828821708374931,
+          "nominal": 0.18416666666666665,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4619047619047619,
+            0.2142857142857143
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.1254759581030781,
+          "observed": 0.12866855646712785,
+          "passive_effect": 0.0031925983640497535,
+          "nominal": 0.26142857142857145,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6357142857142857,
+            0.37857142857142856
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.1254759581030781,
+          "observed": 0.12866855646712785,
+          "passive_effect": 0.0031925983640497535,
+          "nominal": 0.3225,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8857142857142857,
+            0.6285714285714286
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.11172973145365425,
+          "observed": 0.10889318123806724,
+          "passive_effect": -0.0028365502155870137,
+          "nominal": 0.0703571428571428,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.45476190476190476,
+            0.2261904761904762
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.10485661812894237,
+          "observed": 0.09900549362353697,
+          "passive_effect": -0.005851124505405397,
+          "nominal": 0.0053571428571427965,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6178571428571429,
+            0.4035714285714286
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 0,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.09798350480423051,
+          "observed": 0.08911780600900668,
+          "passive_effect": -0.008865698795223836,
+          "nominal": -0.018928571428571503,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8642857142857143,
+            0.6642857142857143
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.14731639056738205,
+          "observed": 0.14731639056738205,
+          "passive_effect": 0.0,
+          "nominal": 0.14523809523809522,
+          "bounds": [
+            0.14047619047619045,
+            0.14999999999999997
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.16540413673128956,
+          "observed": 0.16540413673128956,
+          "passive_effect": 0.0,
+          "nominal": 0.1642857142857143,
+          "bounds": [
+            0.15714285714285714,
+            0.17142857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.16540413673128956,
+          "observed": 0.16540413673128956,
+          "passive_effect": 0.0,
+          "nominal": 0.1642857142857143,
+          "bounds": [
+            0.15714285714285714,
+            0.17142857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.11114089823956709,
+          "observed": 0.11114089823956709,
+          "passive_effect": 0.0,
+          "nominal": 0.10714285714285711,
+          "bounds": [
+            0.09999999999999998,
+            0.11428571428571427
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.0840092789937059,
+          "observed": 0.0840092789937059,
+          "passive_effect": 0.0,
+          "nominal": 0.07857142857142856,
+          "bounds": [
+            0.06785714285714287,
+            0.0892857142857143
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "low",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.05687765974784474,
+          "observed": 0.05687765974784474,
+          "passive_effect": 0.0,
+          "nominal": 0.049999999999999975,
+          "bounds": [
+            0.035714285714285726,
+            0.06428571428571433
+          ],
+          "effect_bounds": [
+            0.0,
+            0.0
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 2,
+          "base": 0.14731639056738205,
+          "observed": 0.14828637296710784,
+          "passive_effect": 0.0009699823997257884,
+          "nominal": 0.19511904761904758,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.48333333333333334,
+            0.19285714285714287
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 3,
+          "base": 0.16540413673128956,
+          "observed": 0.16831408393046693,
+          "passive_effect": 0.002909947199177365,
+          "nominal": 0.2853571428571428,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.6714285714285715,
+            0.34285714285714286
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "geometry",
+          "budget": 4,
+          "base": 0.16540413673128956,
+          "observed": 0.16831408393046693,
+          "passive_effect": 0.002909947199177365,
+          "nominal": 0.3553571428571428,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.9214285714285715,
+            0.5928571428571429
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 2,
+          "base": 0.11114089823956709,
+          "observed": 0.10823095104038973,
+          "passive_effect": -0.002909947199177365,
+          "nominal": 0.06130952380952379,
+          "bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "effect_bounds": [
+            -0.4476190476190476,
+            0.23333333333333334
+          ],
+          "unlinked_bounds": [
+            -0.33333333333333337,
+            0.3333333333333333
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 3,
+          "base": 0.0840092789937059,
+          "observed": 0.07818938459535117,
+          "passive_effect": -0.00581989439835473,
+          "nominal": -0.015714285714285695,
+          "bounds": [
+            -0.5,
+            0.5
+          ],
+          "effect_bounds": [
+            -0.5892857142857143,
+            0.43214285714285716
+          ],
+          "unlinked_bounds": [
+            -0.5,
+            0.5
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "arm": "high",
+          "active": 1,
+          "rank": "fastest",
+          "budget": 4,
+          "base": 0.05687765974784474,
+          "observed": 0.048147818150312646,
+          "passive_effect": -0.008729841597532095,
+          "nominal": -0.04607142857142858,
+          "bounds": [
+            -0.75,
+            0.75
+          ],
+          "effect_bounds": [
+            -0.8142857142857143,
+            0.7142857142857143
+          ],
+          "unlinked_bounds": [
+            -0.75,
+            0.75
+          ],
+          "success": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

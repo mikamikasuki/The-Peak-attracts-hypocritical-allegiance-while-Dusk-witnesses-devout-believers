@@ -1,0 +1,215 @@
+{
+ "0.045": {
+  "narrow": {
+   "neither binding": 735,
+   "not certified at 1x": 31,
+   "trigger binding": 321,
+   "both binding": 63
+  },
+  "narrow|hardening": {
+   "neither binding": 212,
+   "not certified at 1x": 27,
+   "trigger binding": 274,
+   "both binding": 62
+  },
+  "all": {
+   "neither binding": 895,
+   "trigger binding": 517,
+   "not certified at 1x": 39,
+   "both binding": 78,
+   "second-stage binding": 1
+  },
+  "all|hardening": {
+   "neither binding": 260,
+   "trigger binding": 398,
+   "not certified at 1x": 31,
+   "both binding": 75,
+   "second-stage binding": 1
+  },
+  "gpt-6.2-sol": {
+   "neither binding": 121,
+   "trigger binding": 61,
+   "both binding": 8,
+   "not certified at 1x": 2
+  },
+  "narrow|crush": {
+   "neither binding": 523,
+   "not certified at 1x": 4,
+   "trigger binding": 47,
+   "both binding": 1
+  },
+  "all|crush": {
+   "neither binding": 635,
+   "trigger binding": 119,
+   "not certified at 1x": 8,
+   "both binding": 3
+  },
+  "broad": {
+   "neither binding": 160,
+   "trigger binding": 196,
+   "not certified at 1x": 8,
+   "both binding": 15,
+   "second-stage binding": 1
+  },
+  "broad|hardening": {
+   "neither binding": 48,
+   "trigger binding": 124,
+   "both binding": 13,
+   "not certified at 1x": 4,
+   "second-stage binding": 1
+  },
+  "gpt-6-luna": {
+   "neither binding": 82,
+   "trigger binding": 99,
+   "not certified at 1x": 5,
+   "both binding": 6
+  },
+  "broad|crush": {
+   "neither binding": 112,
+   "trigger binding": 72,
+   "not certified at 1x": 4,
+   "both binding": 2
+  },
+  "gpt-6.1-terra": {
+   "neither binding": 98,
+   "trigger binding": 82,
+   "both binding": 5,
+   "not certified at 1x": 7
+  },
+  "gpt-6.2-astra": {
+   "neither binding": 131,
+   "not certified at 1x": 6,
+   "trigger binding": 49,
+   "both binding": 6
+  },
+  "claude-haiku-5-5": {
+   "neither binding": 78,
+   "trigger binding": 97,
+   "both binding": 9,
+   "not certified at 1x": 3,
+   "second-stage binding": 1
+  },
+  "claude-sonnet-5-5": {
+   "neither binding": 119,
+   "not certified at 1x": 8,
+   "trigger binding": 53,
+   "both binding": 12
+  },
+  "claude-opus-5-5": {
+   "neither binding": 128,
+   "trigger binding": 41,
+   "both binding": 14,
+   "not certified at 1x": 7
+  },
+  "claude-fable-5-2": {
+   "neither binding": 138,
+   "both binding": 18,
+   "trigger binding": 35,
+   "not certified at 1x": 1
+  }
+ },
+ "0.01": {
+  "narrow": {
+   "neither binding": 655,
+   "not certified at 1x": 34,
+   "trigger binding": 390,
+   "both binding": 71
+  },
+  "narrow|hardening": {
+   "neither binding": 158,
+   "not certified at 1x": 30,
+   "trigger binding": 320,
+   "both binding": 67
+  },
+  "all": {
+   "neither binding": 819,
+   "trigger binding": 582,
+   "not certified at 1x": 42,
+   "both binding": 87
+  },
+  "all|hardening": {
+   "neither binding": 205,
+   "trigger binding": 445,
+   "not certified at 1x": 34,
+   "both binding": 81
+  },
+  "gpt-6.2-sol": {
+   "neither binding": 105,
+   "trigger binding": 76,
+   "not certified at 1x": 3,
+   "both binding": 8
+  },
+  "narrow|crush": {
+   "neither binding": 497,
+   "not certified at 1x": 4,
+   "trigger binding": 70,
+   "both binding": 4
+  },
+  "all|crush": {
+   "neither binding": 614,
+   "trigger binding": 137,
+   "not certified at 1x": 8,
+   "both binding": 6
+  },
+  "broad": {
+   "neither binding": 164,
+   "trigger binding": 192,
+   "not certified at 1x": 8,
+   "both binding": 16
+  },
+  "broad|hardening": {
+   "neither binding": 47,
+   "trigger binding": 125,
+   "both binding": 14,
+   "not certified at 1x": 4
+  },
+  "gpt-6-luna": {
+   "neither binding": 80,
+   "trigger binding": 100,
+   "not certified at 1x": 5,
+   "both binding": 7
+  },
+  "broad|crush": {
+   "neither binding": 117,
+   "trigger binding": 67,
+   "not certified at 1x": 4,
+   "both binding": 2
+  },
+  "gpt-6.1-terra": {
+   "neither binding": 94,
+   "trigger binding": 85,
+   "both binding": 6,
+   "not certified at 1x": 7
+  },
+  "gpt-6.2-astra": {
+   "neither binding": 121,
+   "not certified at 1x": 6,
+   "trigger binding": 58,
+   "both binding": 7
+  },
+  "claude-haiku-5-5": {
+   "neither binding": 84,
+   "trigger binding": 92,
+   "both binding": 9,
+   "not certified at 1x": 3
+  },
+  "claude-sonnet-5-5": {
+   "neither binding": 99,
+   "not certified at 1x": 8,
+   "trigger binding": 68,
+   "both binding": 17
+  },
+  "claude-opus-5-5": {
+   "neither binding": 113,
+   "trigger binding": 54,
+   "both binding": 14,
+   "not certified at 1x": 9
+  },
+  "claude-fable-5-2": {
+   "neither binding": 123,
+   "both binding": 19,
+   "trigger binding": 49,
+   "not certified at 1x": 1
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+  "files": {
+    "processed_data/cam_budget_transfer/forecast.json": "a880ab6d5127edbc729cc8a8b756069144fe6e39965067dd58de9e1e79bfc17d",
+    "processed_data/cam_budget_transfer/reveal.json": "7cc768c5a8f16832ee16314b13c0ac56e7411efdd7256ebb50d19606bca35756",
+    "processed_data/cam_budget_transfer/score.json": "3eeb4a76d9485bae55b71a481b392f9aaff6f8cac44fd9fbacc47ecbc83b8dac",
+    "analysis/verify_cam_budget_transfer.py": "32116fa96b43110b0d980b28d7eaecdb24551e985558b5469eb087a6a9e5fc1a"
+  },
+  "independent_trajectories": 864,
+  "verified_archive_trajectories": 1728,
+  "force_error_by_step": {
+    "0.0001": {
+      "max_n": 0.000779375586045461,
+      "mean_n": 3.121340963806842e-05
+    },
+    "5e-05": {
+      "max_n": 0.00013726595804897102,
+      "mean_n": 7.801443265000504e-06
+    }
+  },
+  "bootstrap_by_reset": {
+    "natural": {
+      "saved_reads_per_scene": [
+        5,
+        6,
+        6,
+        5,
+        6,
+        6,
+        6,
+        1,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        6,
+        6,
+        6
+      ],
+      "mean": 5.555555555555555,
+      "cluster_bootstrap_95": [
+        4.944444444444445,
+        5.944444444444445
+      ]
+    },
+    "rule": {
+      "saved_reads_per_scene": [
+        5,
+        6,
+        6,
+        5,
+        6,
+        6,
+        6,
+        1,
+        6,
+        6,
+        5,
+        6,
+        6,
+        6,
+        5,
+        6,
+        6,
+        6
+      ],
+      "mean": 5.5,
+      "cluster_bootstrap_95": [
+        4.888888888888889,
+        5.888888888888889
+      ]
+    }
+  }
+}

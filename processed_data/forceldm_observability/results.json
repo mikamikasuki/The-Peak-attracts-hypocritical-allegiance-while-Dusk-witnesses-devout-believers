@@ -1,0 +1,541 @@
+{
+  "episodes": 261,
+  "frames": 196351,
+  "phase_rows": 5220,
+  "interior_tasks_at_stride_5": [
+    "USB insertion",
+    "Board wiping",
+    "VGA insertion"
+  ],
+  "predeclared_criterion_met": true,
+  "tasks": {
+    "USB insertion": [
+      {
+        "stride": 2,
+        "effective_rate_hz": 15.0,
+        "development_episodes": 35,
+        "holdout_episodes": 66,
+        "threshold_n": 14.400857560967964,
+        "allowance_n": 0.6095987371782972,
+        "recorded_exceedances": 14,
+        "exceedance_episodes_missed_at_any_phase": 2,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 2,
+        "holdout_phase_count": 132,
+        "raw_pass_phases": 106,
+        "raw_miss_phases": 2,
+        "allowance_pass_phases": 97,
+        "allowance_contradicted_pass_phases": 0,
+        "allowance_certified_episodes": 50,
+        "allowance_contradicted_episodes": 0,
+        "allowance_covers_all_phases_episodes": 61,
+        "mean_worst_phase_drop_n": 0.179224547320581,
+        "mean_phase_drop_n": 0.0896122736602905,
+        "max_worst_phase_drop_n": 1.9639221195609693,
+        "max_relative_phase_drop": 0.12345869299798327,
+        "interior_examples": [
+          {
+            "episode": 29,
+            "worst_drop_n": 1.9639221195609693
+          },
+          {
+            "episode": 88,
+            "worst_drop_n": 0.26108536486711564
+          }
+        ]
+      },
+      {
+        "stride": 3,
+        "effective_rate_hz": 10.0,
+        "development_episodes": 35,
+        "holdout_episodes": 66,
+        "threshold_n": 14.400857560967964,
+        "allowance_n": 1.1187524686259778,
+        "recorded_exceedances": 14,
+        "exceedance_episodes_missed_at_any_phase": 5,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 5,
+        "holdout_phase_count": 198,
+        "raw_pass_phases": 162,
+        "raw_miss_phases": 6,
+        "allowance_pass_phases": 132,
+        "allowance_contradicted_pass_phases": 1,
+        "allowance_certified_episodes": 47,
+        "allowance_contradicted_episodes": 1,
+        "allowance_covers_all_phases_episodes": 61,
+        "mean_worst_phase_drop_n": 0.3503174983330867,
+        "mean_phase_drop_n": 0.17148976821606404,
+        "max_worst_phase_drop_n": 2.975164862160044,
+        "max_relative_phase_drop": 0.1870287837166962,
+        "interior_examples": [
+          {
+            "episode": 15,
+            "worst_drop_n": 1.7047684567659669
+          },
+          {
+            "episode": 29,
+            "worst_drop_n": 2.975164862160044
+          },
+          {
+            "episode": 81,
+            "worst_drop_n": 0.7165506993944568
+          },
+          {
+            "episode": 82,
+            "worst_drop_n": 1.3571175950609096
+          },
+          {
+            "episode": 88,
+            "worst_drop_n": 0.32683678329070354
+          }
+        ]
+      },
+      {
+        "stride": 5,
+        "effective_rate_hz": 6.0,
+        "development_episodes": 35,
+        "holdout_episodes": 66,
+        "threshold_n": 14.400857560967964,
+        "allowance_n": 2.0004520398032497,
+        "recorded_exceedances": 14,
+        "exceedance_episodes_missed_at_any_phase": 9,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 9,
+        "holdout_phase_count": 330,
+        "raw_pass_phases": 280,
+        "raw_miss_phases": 20,
+        "allowance_pass_phases": 183,
+        "allowance_contradicted_pass_phases": 2,
+        "allowance_certified_episodes": 42,
+        "allowance_contradicted_episodes": 1,
+        "allowance_covers_all_phases_episodes": 62,
+        "mean_worst_phase_drop_n": 0.6300510943306176,
+        "mean_phase_drop_n": 0.31858719254874135,
+        "max_worst_phase_drop_n": 3.6563800821714576,
+        "max_relative_phase_drop": 0.22985224391161654,
+        "interior_examples": [
+          {
+            "episode": 15,
+            "worst_drop_n": 2.6243413475612805
+          },
+          {
+            "episode": 29,
+            "worst_drop_n": 3.6563800821714576
+          },
+          {
+            "episode": 81,
+            "worst_drop_n": 1.0528307383543876
+          },
+          {
+            "episode": 82,
+            "worst_drop_n": 1.6205535430842772
+          },
+          {
+            "episode": 88,
+            "worst_drop_n": 0.39452831210758355
+          },
+          {
+            "episode": 93,
+            "worst_drop_n": 2.7139795018051327
+          },
+          {
+            "episode": 96,
+            "worst_drop_n": 1.851039528859122
+          },
+          {
+            "episode": 97,
+            "worst_drop_n": 0.7169722385777213
+          },
+          {
+            "episode": 99,
+            "worst_drop_n": 0.8866995260994521
+          }
+        ]
+      },
+      {
+        "stride": 10,
+        "effective_rate_hz": 3.0,
+        "development_episodes": 35,
+        "holdout_episodes": 66,
+        "threshold_n": 14.400857560967964,
+        "allowance_n": 3.214203851596281,
+        "recorded_exceedances": 14,
+        "exceedance_episodes_missed_at_any_phase": 11,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 11,
+        "holdout_phase_count": 660,
+        "raw_pass_phases": 591,
+        "raw_miss_phases": 71,
+        "allowance_pass_phases": 265,
+        "allowance_contradicted_pass_phases": 0,
+        "allowance_certified_episodes": 32,
+        "allowance_contradicted_episodes": 0,
+        "allowance_covers_all_phases_episodes": 61,
+        "mean_worst_phase_drop_n": 1.1266388382485313,
+        "mean_phase_drop_n": 0.6125758481722421,
+        "max_worst_phase_drop_n": 6.011550584117818,
+        "max_relative_phase_drop": 0.4297786021233599,
+        "interior_examples": [
+          {
+            "episode": 15,
+            "worst_drop_n": 3.6962575449384065
+          },
+          {
+            "episode": 29,
+            "worst_drop_n": 4.3717152090128035
+          },
+          {
+            "episode": 81,
+            "worst_drop_n": 1.3252201452443177
+          },
+          {
+            "episode": 82,
+            "worst_drop_n": 2.2365915153680476
+          },
+          {
+            "episode": 84,
+            "worst_drop_n": 1.1639084388038192
+          },
+          {
+            "episode": 88,
+            "worst_drop_n": 0.6341225957140875
+          },
+          {
+            "episode": 93,
+            "worst_drop_n": 3.579600801321874
+          },
+          {
+            "episode": 95,
+            "worst_drop_n": 1.9362800677291343
+          },
+          {
+            "episode": 96,
+            "worst_drop_n": 2.537209873925713
+          },
+          {
+            "episode": 97,
+            "worst_drop_n": 1.7643566087132925
+          },
+          {
+            "episode": 99,
+            "worst_drop_n": 1.4009177552111947
+          }
+        ]
+      }
+    ],
+    "Board wiping": [
+      {
+        "stride": 2,
+        "effective_rate_hz": 15.0,
+        "development_episodes": 26,
+        "holdout_episodes": 54,
+        "threshold_n": 35.67566216900788,
+        "allowance_n": 0.2935977598739825,
+        "recorded_exceedances": 8,
+        "exceedance_episodes_missed_at_any_phase": 0,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 0,
+        "holdout_phase_count": 108,
+        "raw_pass_phases": 92,
+        "raw_miss_phases": 0,
+        "allowance_pass_phases": 92,
+        "allowance_contradicted_pass_phases": 0,
+        "allowance_certified_episodes": 46,
+        "allowance_contradicted_episodes": 0,
+        "allowance_covers_all_phases_episodes": 46,
+        "mean_worst_phase_drop_n": 0.13095693239092085,
+        "mean_phase_drop_n": 0.06547846619546042,
+        "max_worst_phase_drop_n": 0.5084667446554008,
+        "max_relative_phase_drop": 0.01866353607526748,
+        "interior_examples": []
+      },
+      {
+        "stride": 3,
+        "effective_rate_hz": 10.0,
+        "development_episodes": 26,
+        "holdout_episodes": 54,
+        "threshold_n": 35.67566216900788,
+        "allowance_n": 0.5654063096806183,
+        "recorded_exceedances": 8,
+        "exceedance_episodes_missed_at_any_phase": 0,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 0,
+        "holdout_phase_count": 162,
+        "raw_pass_phases": 138,
+        "raw_miss_phases": 0,
+        "allowance_pass_phases": 138,
+        "allowance_contradicted_pass_phases": 0,
+        "allowance_certified_episodes": 46,
+        "allowance_contradicted_episodes": 0,
+        "allowance_covers_all_phases_episodes": 51,
+        "mean_worst_phase_drop_n": 0.2604742370711717,
+        "mean_phase_drop_n": 0.12927443670608357,
+        "max_worst_phase_drop_n": 0.7561212181640826,
+        "max_relative_phase_drop": 0.02372813341919945,
+        "interior_examples": []
+      },
+      {
+        "stride": 5,
+        "effective_rate_hz": 6.0,
+        "development_episodes": 26,
+        "holdout_episodes": 54,
+        "threshold_n": 35.67566216900788,
+        "allowance_n": 0.8679043647223281,
+        "recorded_exceedances": 8,
+        "exceedance_episodes_missed_at_any_phase": 1,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 1,
+        "holdout_phase_count": 270,
+        "raw_pass_phases": 232,
+        "raw_miss_phases": 2,
+        "allowance_pass_phases": 229,
+        "allowance_contradicted_pass_phases": 0,
+        "allowance_certified_episodes": 46,
+        "allowance_contradicted_episodes": 0,
+        "allowance_covers_all_phases_episodes": 49,
+        "mean_worst_phase_drop_n": 0.4738693042146678,
+        "mean_phase_drop_n": 0.22982393955113598,
+        "max_worst_phase_drop_n": 1.4947259420247825,
+        "max_relative_phase_drop": 0.06475038668801825,
+        "interior_examples": [
+          {
+            "episode": 311,
+            "worst_drop_n": 0.6054123117675587
+          }
+        ]
+      },
+      {
+        "stride": 10,
+        "effective_rate_hz": 3.0,
+        "development_episodes": 26,
+        "holdout_episodes": 54,
+        "threshold_n": 35.67566216900788,
+        "allowance_n": 1.66819042611899,
+        "recorded_exceedances": 8,
+        "exceedance_episodes_missed_at_any_phase": 2,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 2,
+        "holdout_phase_count": 540,
+        "raw_pass_phases": 468,
+        "raw_miss_phases": 8,
+        "allowance_pass_phases": 452,
+        "allowance_contradicted_pass_phases": 0,
+        "allowance_certified_episodes": 46,
+        "allowance_contradicted_episodes": 0,
+        "allowance_covers_all_phases_episodes": 50,
+        "mean_worst_phase_drop_n": 0.9610131230354952,
+        "mean_phase_drop_n": 0.4666123501996809,
+        "max_worst_phase_drop_n": 3.6711652422139025,
+        "max_relative_phase_drop": 0.12505081466078158,
+        "interior_examples": [
+          {
+            "episode": 269,
+            "worst_drop_n": 0.20272262106319516
+          },
+          {
+            "episode": 311,
+            "worst_drop_n": 0.9376561007347703
+          }
+        ]
+      }
+    ],
+    "VGA insertion": [
+      {
+        "stride": 2,
+        "effective_rate_hz": 15.0,
+        "development_episodes": 22,
+        "holdout_episodes": 58,
+        "threshold_n": 30.449687756129563,
+        "allowance_n": 0.4837381650036008,
+        "recorded_exceedances": 29,
+        "exceedance_episodes_missed_at_any_phase": 2,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 2,
+        "holdout_phase_count": 116,
+        "raw_pass_phases": 60,
+        "raw_miss_phases": 2,
+        "allowance_pass_phases": 58,
+        "allowance_contradicted_pass_phases": 0,
+        "allowance_certified_episodes": 29,
+        "allowance_contradicted_episodes": 0,
+        "allowance_covers_all_phases_episodes": 50,
+        "mean_worst_phase_drop_n": 0.21922882482518732,
+        "mean_phase_drop_n": 0.10961441241259366,
+        "max_worst_phase_drop_n": 1.3679188178064763,
+        "max_relative_phase_drop": 0.03905217040014654,
+        "interior_examples": [
+          {
+            "episode": 387,
+            "worst_drop_n": 0.5758551749699343
+          },
+          {
+            "episode": 405,
+            "worst_drop_n": 0.20554437326875785
+          }
+        ]
+      },
+      {
+        "stride": 3,
+        "effective_rate_hz": 10.0,
+        "development_episodes": 22,
+        "holdout_episodes": 58,
+        "threshold_n": 30.449687756129563,
+        "allowance_n": 1.0642965538115732,
+        "recorded_exceedances": 29,
+        "exceedance_episodes_missed_at_any_phase": 3,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 3,
+        "holdout_phase_count": 174,
+        "raw_pass_phases": 91,
+        "raw_miss_phases": 4,
+        "allowance_pass_phases": 80,
+        "allowance_contradicted_pass_phases": 0,
+        "allowance_certified_episodes": 28,
+        "allowance_contradicted_episodes": 0,
+        "allowance_covers_all_phases_episodes": 53,
+        "mean_worst_phase_drop_n": 0.4166025165616058,
+        "mean_phase_drop_n": 0.19826658849443604,
+        "max_worst_phase_drop_n": 2.7619173825491643,
+        "max_relative_phase_drop": 0.07753606840261518,
+        "interior_examples": [
+          {
+            "episode": 355,
+            "worst_drop_n": 0.41437834644146676
+          },
+          {
+            "episode": 387,
+            "worst_drop_n": 0.5758551749699343
+          },
+          {
+            "episode": 405,
+            "worst_drop_n": 0.21082918913063153
+          }
+        ]
+      },
+      {
+        "stride": 5,
+        "effective_rate_hz": 6.0,
+        "development_episodes": 22,
+        "holdout_episodes": 58,
+        "threshold_n": 30.449687756129563,
+        "allowance_n": 2.0537441622310055,
+        "recorded_exceedances": 29,
+        "exceedance_episodes_missed_at_any_phase": 6,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 6,
+        "holdout_phase_count": 290,
+        "raw_pass_phases": 159,
+        "raw_miss_phases": 14,
+        "allowance_pass_phases": 120,
+        "allowance_contradicted_pass_phases": 1,
+        "allowance_certified_episodes": 28,
+        "allowance_contradicted_episodes": 1,
+        "allowance_covers_all_phases_episodes": 50,
+        "mean_worst_phase_drop_n": 0.9253530140801796,
+        "mean_phase_drop_n": 0.42367826848910595,
+        "max_worst_phase_drop_n": 5.340169228196686,
+        "max_relative_phase_drop": 0.1598638351369577,
+        "interior_examples": [
+          {
+            "episode": 349,
+            "worst_drop_n": 5.340169228196686
+          },
+          {
+            "episode": 355,
+            "worst_drop_n": 1.5627305307723454
+          },
+          {
+            "episode": 386,
+            "worst_drop_n": 2.272208049287748
+          },
+          {
+            "episode": 387,
+            "worst_drop_n": 1.9139100760569612
+          },
+          {
+            "episode": 389,
+            "worst_drop_n": 2.253661198530949
+          },
+          {
+            "episode": 405,
+            "worst_drop_n": 0.3431725609964573
+          }
+        ]
+      },
+      {
+        "stride": 10,
+        "effective_rate_hz": 3.0,
+        "development_episodes": 22,
+        "holdout_episodes": 58,
+        "threshold_n": 30.449687756129563,
+        "allowance_n": 4.636794900468541,
+        "recorded_exceedances": 29,
+        "exceedance_episodes_missed_at_any_phase": 12,
+        "exceedance_episodes_missed_at_all_phases": 0,
+        "exceedance_episodes_with_interior_miss": 12,
+        "holdout_phase_count": 580,
+        "raw_pass_phases": 359,
+        "raw_miss_phases": 69,
+        "allowance_pass_phases": 183,
+        "allowance_contradicted_pass_phases": 1,
+        "allowance_certified_episodes": 23,
+        "allowance_contradicted_episodes": 1,
+        "allowance_covers_all_phases_episodes": 50,
+        "mean_worst_phase_drop_n": 2.161559053716719,
+        "mean_phase_drop_n": 1.0162358550621664,
+        "max_worst_phase_drop_n": 9.960498097986978,
+        "max_relative_phase_drop": 0.27962381015786564,
+        "interior_examples": [
+          {
+            "episode": 349,
+            "worst_drop_n": 6.666918687099141
+          },
+          {
+            "episode": 352,
+            "worst_drop_n": 3.4531182666825586
+          },
+          {
+            "episode": 355,
+            "worst_drop_n": 3.5736447004267475
+          },
+          {
+            "episode": 356,
+            "worst_drop_n": 7.831083552693812
+          },
+          {
+            "episode": 358,
+            "worst_drop_n": 5.30554338947389
+          },
+          {
+            "episode": 360,
+            "worst_drop_n": 9.960498097986978
+          },
+          {
+            "episode": 369,
+            "worst_drop_n": 5.507098189473524
+          },
+          {
+            "episode": 386,
+            "worst_drop_n": 4.6886834159767545
+          },
+          {
+            "episode": 387,
+            "worst_drop_n": 4.534793682724747
+          },
+          {
+            "episode": 388,
+            "worst_drop_n": 1.3323361035569121
+          },
+          {
+            "episode": 389,
+            "worst_drop_n": 4.531531051530859
+          },
+          {
+            "episode": 405,
+            "worst_drop_n": 1.0975343484371045
+          }
+        ]
+      }
+    ]
+  }
+}

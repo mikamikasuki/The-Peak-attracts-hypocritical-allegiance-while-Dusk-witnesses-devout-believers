@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-11T13:37:04.856343+00:00",
+  "dose_fraction": 0.8,
+  "files": {
+    "processed_data/panda_probe_transfer/design.json": "a27a25d3affa86dbe41d8322232a76818390ba452de91ffcb3b81b60356b9704",
+    "experiments/panda_probe_transfer.py": "3f0e21196e2e1aaaa5827f988d7a0b50b318b5cf0f8d47c411e316b2e0c924f4",
+    "preregistrations/panda_probe_transfer.md": "9bc457150cb5309119c568d0f47d1dce07ce5849b09b1e949958d96500e2cb8c"
+  }
+}

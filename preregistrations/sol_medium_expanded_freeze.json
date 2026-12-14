@@ -1,0 +1,8 @@
+{
+  "preregistrations/sol_medium_expanded_scenes.json": "cf50f990eabf90284f2f138cd3ad61f0592479d8f519eeb874dc46ca1cacbe2e",
+  "candidate_generators/contact_expanded_tasks.json": "ca6ad4b0ab4ecf759e6333d8e2853129036a609ec0537734498e44ebb7ee9435",
+  "preregistrations/sol_medium_contact_expansion.md": "5b11d4dad8a731cc66eedf6ba88bdb2143122c42da8f8ade9ca3b99eec7a4916",
+  "analytic_systems/contact_bench.py": "8f3a0eaaf4ade6ac3eeffd70a6a2a30001cc3a021c153dd2e56939214f23ab3d",
+  "experiments/prepare_expanded_contact.py": "879f49c98a32453ad9c46e097e197d0ac641588bd9281286def4369b0a157352",
+  "candidate_generators/sol_medium_collector.mjs": "67da3c37bbdd008b9a9f9fedd64566f9f2404e160ae53ed67d49537f55c4c45e"
+}

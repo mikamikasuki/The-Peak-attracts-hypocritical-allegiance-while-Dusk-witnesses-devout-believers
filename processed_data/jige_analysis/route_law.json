@@ -1,0 +1,172 @@
+{
+ "routes": {
+  "gpt-6.2-sol": {
+   "menus": 96,
+   "median_span": 0.22057834052053704,
+   "straddles_crush_seat": 0.23958333333333334,
+   "natural_winner_flip": 0.3333333333333333,
+   "natural_two_sided_given_flip": 0.25,
+   "natural_reversal": 0.08333333333333333,
+   "all_reversal": 0.07291666666666667,
+   "mean_optimal_budget": {
+    "0.000": 1.875,
+    "0.045": 1.5572916666666667,
+    "0.100": 1.1302083333333333
+   },
+   "centred_box_certified_at": {
+    "1": 0.953125,
+    "8": 0.7395833333333334,
+    "32": 0.4479166666666667
+   },
+   "median_coarsest": 16.0
+  },
+  "gpt-6-luna": {
+   "menus": 96,
+   "median_span": 0.72,
+   "straddles_crush_seat": 0.9166666666666666,
+   "natural_winner_flip": 0.2708333333333333,
+   "natural_two_sided_given_flip": 0.3076923076923077,
+   "natural_reversal": 0.08333333333333333,
+   "all_reversal": 0.25,
+   "mean_optimal_budget": {
+    "0.000": 4.369791666666667,
+    "0.045": 3.671875,
+    "0.100": 1.9375
+   },
+   "centred_box_certified_at": {
+    "1": 0.9583333333333334,
+    "8": 0.6927083333333334,
+    "32": 0.40625
+   },
+   "median_coarsest": 16.0
+  },
+  "gpt-6.1-terra": {
+   "menus": 96,
+   "median_span": 0.1805912716159809,
+   "straddles_crush_seat": 0.375,
+   "natural_winner_flip": 0.3333333333333333,
+   "natural_two_sided_given_flip": 0.375,
+   "natural_reversal": 0.125,
+   "all_reversal": 0.13541666666666666,
+   "mean_optimal_budget": {
+    "0.000": 2.609375,
+    "0.045": 2.2708333333333335,
+    "0.100": 1.5364583333333333
+   },
+   "centred_box_certified_at": {
+    "1": 0.9322916666666666,
+    "8": 0.7083333333333334,
+    "32": 0.4479166666666667
+   },
+   "median_coarsest": 16.0
+  },
+  "gpt-6.2-astra": {
+   "menus": 96,
+   "median_span": 0.1155165840640488,
+   "straddles_crush_seat": 0.10416666666666667,
+   "natural_winner_flip": 0.3333333333333333,
+   "natural_two_sided_given_flip": 0.0625,
+   "natural_reversal": 0.020833333333333332,
+   "all_reversal": 0.020833333333333332,
+   "mean_optimal_budget": {
+    "0.000": 1.3802083333333333,
+    "0.045": 1.2239583333333333,
+    "0.100": 1.0520833333333333
+   },
+   "centred_box_certified_at": {
+    "1": 0.9375,
+    "8": 0.7708333333333334,
+    "32": 0.5416666666666666
+   },
+   "median_coarsest": 32.0
+  },
+  "claude-haiku-5-5": {
+   "menus": 94,
+   "median_span": 0.6623421308290155,
+   "straddles_crush_seat": 0.9148936170212766,
+   "natural_winner_flip": 0.32608695652173914,
+   "natural_two_sided_given_flip": 0.5333333333333333,
+   "natural_reversal": 0.17391304347826086,
+   "all_reversal": 0.30851063829787234,
+   "mean_optimal_budget": {
+    "0.000": 4.090425531914893,
+    "0.045": 3.3882978723404253,
+    "0.100": 2.0797872340425534
+   },
+   "centred_box_certified_at": {
+    "1": 0.9468085106382979,
+    "8": 0.6436170212765957,
+    "32": 0.39361702127659576
+   },
+   "median_coarsest": 16.0
+  },
+  "claude-sonnet-5-5": {
+   "menus": 96,
+   "median_span": 0.21979451247328247,
+   "straddles_crush_seat": 0.16666666666666666,
+   "natural_winner_flip": 0.3333333333333333,
+   "natural_two_sided_given_flip": 0.125,
+   "natural_reversal": 0.041666666666666664,
+   "all_reversal": 0.052083333333333336,
+   "mean_optimal_budget": {
+    "0.000": 1.96875,
+    "0.045": 1.5677083333333333,
+    "0.100": 1.109375
+   },
+   "centred_box_certified_at": {
+    "1": 0.9166666666666666,
+    "8": 0.6875,
+    "32": 0.4479166666666667
+   },
+   "median_coarsest": 16.0
+  },
+  "claude-opus-5-5": {
+   "menus": 95,
+   "median_span": 0.161849710982659,
+   "straddles_crush_seat": 0.042105263157894736,
+   "natural_winner_flip": 0.3333333333333333,
+   "natural_two_sided_given_flip": 0.0,
+   "natural_reversal": 0.0,
+   "all_reversal": 0.0,
+   "mean_optimal_budget": {
+    "0.000": 1.731578947368421,
+    "0.045": 1.4210526315789473,
+    "0.100": 1.1263157894736842
+   },
+   "centred_box_certified_at": {
+    "1": 0.9157894736842105,
+    "8": 0.7210526315789474,
+    "32": 0.5157894736842106
+   },
+   "median_coarsest": 32.0
+  },
+  "claude-fable-5-2": {
+   "menus": 96,
+   "median_span": 0.13032155797101452,
+   "straddles_crush_seat": 0.041666666666666664,
+   "natural_winner_flip": 0.3333333333333333,
+   "natural_two_sided_given_flip": 0.0,
+   "natural_reversal": 0.0,
+   "all_reversal": 0.0,
+   "mean_optimal_budget": {
+    "0.000": 1.625,
+    "0.045": 1.375,
+    "0.100": 1.1458333333333333
+   },
+   "centred_box_certified_at": {
+    "1": 0.9427083333333334,
+    "8": 0.7395833333333334,
+    "32": 0.53125
+   },
+   "median_coarsest": 32.0
+  }
+ },
+ "spearman_vs_span": {
+  "mean_optimal_budget_0": 0.9047619047619048,
+  "natural_reversal": 0.7108949717500229,
+  "all_reversal": 0.8263621207201486,
+  "centred_box_certified_at_32x": -0.95150257112482,
+  "straddle": 0.8571428571428572
+ },
+ "note": "8 routes; rank correlations are descriptive, not tests over independent units."
+}

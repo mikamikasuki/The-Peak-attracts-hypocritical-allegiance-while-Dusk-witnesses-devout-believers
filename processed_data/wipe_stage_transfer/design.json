@@ -1,0 +1,644 @@
+{
+ "time": "2026-12-11T12:16:40.145443+00:00",
+ "scenes": [
+  {
+   "id": "wipe_stage_01",
+   "seed": 617,
+   "table": 0.9,
+   "reset_sha256": {
+    "qpos": "74259201e9c03291ff18ccc232318442d164ed3d268431c91715406a83719294",
+    "qvel": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+    "markers": "93cbdbba03d16990b1ede9d545129f3dac7b9a37823b13a97aa087fb1da0bad9"
+   },
+   "actions": [
+    [
+     -5.5,
+     55.0
+    ],
+    [
+     -8.5,
+     95.0
+    ],
+    [
+     -12.0,
+     75.0
+    ],
+    [
+     -7.5,
+     150.0
+    ]
+   ],
+   "slots": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "weights": {
+    "geometry": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.5,
+      "2": 0.3333333333333333,
+      "3": 0.16666666666666666
+     },
+     {
+      "1": 0.75,
+      "2": 0.25
+     },
+     {
+      "1": 1.0
+     }
+    ],
+    "fastest": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.16666666666666666,
+      "3": 0.5
+     },
+     {
+      "1": 0.25,
+      "3": 0.75
+     },
+     {
+      "3": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "wipe_stage_02",
+   "seed": 619,
+   "table": 0.9,
+   "reset_sha256": {
+    "qpos": "4dbbccb61a4920244da1712ae0e3e61e7c801baa2aba227d1ed89513abf0f6a6",
+    "qvel": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+    "markers": "f732030a6614f940a876540d758c54894e2ec11afa11a280a718d93490437ed4"
+   },
+   "actions": [
+    [
+     -4.5,
+     45.0
+    ],
+    [
+     -7.5,
+     85.0
+    ],
+    [
+     -8.5,
+     140.0
+    ],
+    [
+     -11.5,
+     60.0
+    ]
+   ],
+   "slots": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "weights": {
+    "geometry": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.16666666666666666,
+      "2": 0.3333333333333333,
+      "3": 0.5
+     },
+     {
+      "2": 0.25,
+      "3": 0.75
+     },
+     {
+      "3": 1.0
+     }
+    ],
+    "fastest": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.5,
+      "3": 0.16666666666666666
+     },
+     {
+      "2": 0.75,
+      "1": 0.25
+     },
+     {
+      "2": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "wipe_stage_03",
+   "seed": 631,
+   "table": 0.9,
+   "reset_sha256": {
+    "qpos": "20e903bc760e07191e1b9832e65f148641f2de38c2a6b04c8e3ff6f9943d2a8d",
+    "qvel": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+    "markers": "0e7fea2369cd7e5a4ecab5930002bff525a3d70d6ec737a701ba48f71519ede0"
+   },
+   "actions": [
+    [
+     -4.0,
+     50.0
+    ],
+    [
+     -7.0,
+     85.0
+    ],
+    [
+     -10.0,
+     65.0
+    ],
+    [
+     -7.0,
+     140.0
+    ]
+   ],
+   "slots": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "weights": {
+    "geometry": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.5,
+      "3": 0.16666666666666666
+     },
+     {
+      "2": 0.75,
+      "1": 0.25
+     },
+     {
+      "2": 1.0
+     }
+    ],
+    "fastest": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.16666666666666666,
+      "3": 0.5
+     },
+     {
+      "1": 0.25,
+      "3": 0.75
+     },
+     {
+      "3": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "wipe_stage_04",
+   "seed": 641,
+   "table": 0.9,
+   "reset_sha256": {
+    "qpos": "4b3986cc477d18dc5dada2301b3ef1ccfb6cb5322c31e1a39f82e0f82c106fb6",
+    "qvel": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+    "markers": "2658a35a444fe670d978667c29e396fab5c84aefd4f96aaa16fb7b4f63f51d4d"
+   },
+   "actions": [
+    [
+     -4.0,
+     65.0
+    ],
+    [
+     -8.0,
+     100.0
+    ],
+    [
+     -12.0,
+     80.0
+    ],
+    [
+     -9.0,
+     150.0
+    ]
+   ],
+   "slots": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "weights": {
+    "geometry": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.16666666666666666,
+      "2": 0.3333333333333333,
+      "3": 0.5
+     },
+     {
+      "2": 0.25,
+      "3": 0.75
+     },
+     {
+      "3": 1.0
+     }
+    ],
+    "fastest": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.16666666666666666,
+      "3": 0.5
+     },
+     {
+      "1": 0.25,
+      "3": 0.75
+     },
+     {
+      "3": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "wipe_stage_05",
+   "seed": 643,
+   "table": 0.9,
+   "reset_sha256": {
+    "qpos": "4e569bfdba67eb6053a62e1938b4441749879c55d3725085fa74a2ad08c00cfd",
+    "qvel": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+    "markers": "41b1d2e6a71eb2ba9d763439181bfa82641415853ae771d2ed9739521cb2047d"
+   },
+   "actions": [
+    [
+     -7.0,
+     80.0
+    ],
+    [
+     -4.0,
+     45.0
+    ],
+    [
+     -5.5,
+     130.0
+    ],
+    [
+     -11.0,
+     55.0
+    ]
+   ],
+   "slots": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "weights": {
+    "geometry": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "0": 0.3333333333333333,
+      "3": 0.5,
+      "2": 0.16666666666666666
+     },
+     {
+      "0": 0.25,
+      "3": 0.75
+     },
+     {
+      "3": 1.0
+     }
+    ],
+    "fastest": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "0": 0.3333333333333333,
+      "2": 0.5,
+      "3": 0.16666666666666666
+     },
+     {
+      "2": 0.75,
+      "0": 0.25
+     },
+     {
+      "2": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "wipe_stage_06",
+   "seed": 647,
+   "table": 0.9,
+   "reset_sha256": {
+    "qpos": "da7a56659d834768e8efbab2f0220456771c57d2ae575686dc1e835a10634563",
+    "qvel": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+    "markers": "2188fab926be8388e64a11c2f2f963cab23ba9ac3c56a666d54a0a459a0859bb"
+   },
+   "actions": [
+    [
+     -4.5,
+     135.0
+    ],
+    [
+     -7.5,
+     100.0
+    ],
+    [
+     -10.5,
+     70.0
+    ],
+    [
+     -13.0,
+     45.0
+    ]
+   ],
+   "slots": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "weights": {
+    "geometry": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.5,
+      "3": 0.16666666666666666
+     },
+     {
+      "2": 0.75,
+      "1": 0.25
+     },
+     {
+      "2": 1.0
+     }
+    ],
+    "fastest": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "0": 0.5,
+      "1": 0.3333333333333333,
+      "2": 0.16666666666666666
+     },
+     {
+      "0": 0.75,
+      "1": 0.25
+     },
+     {
+      "0": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "wipe_stage_07",
+   "seed": 653,
+   "table": 0.9,
+   "reset_sha256": {
+    "qpos": "40a0c4bdb446889a063b56117c5f04958296c32ebf58a55da52a51772d9a6c55",
+    "qvel": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+    "markers": "aff91dccdd146c3cd4a76b83dd92b352f49ba00dcb220ae9882c24fa14921784"
+   },
+   "actions": [
+    [
+     -3.5,
+     50.0
+    ],
+    [
+     -6.5,
+     85.0
+    ],
+    [
+     -10.5,
+     65.0
+    ],
+    [
+     -5.0,
+     140.0
+    ]
+   ],
+   "slots": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "weights": {
+    "geometry": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.5,
+      "3": 0.16666666666666666
+     },
+     {
+      "2": 0.75,
+      "1": 0.25
+     },
+     {
+      "2": 1.0
+     }
+    ],
+    "fastest": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.16666666666666666,
+      "3": 0.5
+     },
+     {
+      "1": 0.25,
+      "3": 0.75
+     },
+     {
+      "3": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "wipe_stage_08",
+   "seed": 659,
+   "table": 0.9,
+   "reset_sha256": {
+    "qpos": "45aa3068e323e57f158dd5a93a73d2e1ad59ade3c12d5ce34758d14371d649f5",
+    "qvel": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+    "markers": "7007eaff302824c2e596b13358ebd2520ba60638e13f3f5fd211e35a516b1b71"
+   },
+   "actions": [
+    [
+     -4.0,
+     75.0
+    ],
+    [
+     -7.0,
+     110.0
+    ],
+    [
+     -5.5,
+     150.0
+    ],
+    [
+     -11.0,
+     95.0
+    ]
+   ],
+   "slots": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "weights": {
+    "geometry": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.16666666666666666,
+      "3": 0.5
+     },
+     {
+      "1": 0.25,
+      "3": 0.75
+     },
+     {
+      "3": 1.0
+     }
+    ],
+    "fastest": [
+     {
+      "0": 0.25,
+      "1": 0.25,
+      "2": 0.25,
+      "3": 0.25
+     },
+     {
+      "1": 0.3333333333333333,
+      "2": 0.5,
+      "3": 0.16666666666666666
+     },
+     {
+      "2": 0.75,
+      "1": 0.25
+     },
+     {
+      "2": 1.0
+     }
+    ]
+   }
+  }
+ ],
+ "files": {
+  "simulators/robosuite_replay/wipe_stage_transfer/collection_spec.freeze.json": "06b5a0879dce72770659e21a0ac028d1ddbcc405d1c80cb6d072df742fd4b419",
+  "experiments/wipe_stage_transfer.py": "a94978bd85ae17ff72c3e5c6aaf5b0a6457a2259b2657f29f9de2c936e817774",
+  "analysis/wipe_time_domain.py": "b603a198db4e9999f96b470e7e420fb123ff16356db63f129d1b13ef8e4a7c8d",
+  "preregistrations/wipe_stage_transfer.md": "e4c0002b4fa2c2a189a8bd7b12fa1a3b0cc2e96f01969bd8078e80e0c05def42",
+  "dusk_audit/risk_curve.py": "68d0cc45c5734bf840a1a6c5467daf0462d3b63e57457a98b16e88525acf1f18",
+  "simulators/robosuite_replay/wipe_factorial_development/qualify.py": "94bcdbb3a4a252d07857bba387e12fea97520ee75dff6cbeb33d5be71c116adf",
+  "simulators/robosuite_replay/wipe_rate_development/qualify.py": "ea1076d0849d25960fe3feea4a4421ebf148af9cc933ffa5450eac33a747ae98",
+  "candidate_generators/direct_force_e9_v2/transport.generated.mjs": "9f3a46da2c8a90b13f5382b7dd960dfdf34d311fba9602bb9556aa168bab68f2",
+  "execution_harnesses/build_b57_bundle_collector.mjs": "bbc85dd9648dfe3a79282dcf0c98a8847a60b41b41c14dcffff0a1beac2ee44f",
+  "execution_harnesses/native_b57_bundle.generated.mjs": "2ca6cfa6e607a6ac689e172dbb39f0ca188448b748d187ca480f9daebdca5e2c",
+  "execution_harnesses/native_fixed_panel.mjs": "640694c38a9000e375ef52bc067324eba713a5a4a44511268b5f49ec0b114d66",
+  "experiments/wipe_stage_roster.py": "3bcaf273ba104ecf36a409e6d0597ab1dbc5f31d43c5329de551efc5eec95529",
+  "simulators/robosuite_replay/wipe_stage_transfer/collection_spec.json": "2b63949b06cb8ea385f8f065b449c3959b0edbfff3babe8ae898d79880307323",
+  "simulators/robosuite_replay/wipe_stage_transfer/instructions.txt": "8d42a0a7df21ace9b61bc673c7f55640c58d8d757a806dbcfe12b62bc287c967",
+  "simulators/robosuite_replay/wipe_stage_transfer/private.json": "4dd8250cfd208e17068ed9fbc4dc75bce7baa9db5f74faaddacd065890bb52e0",
+  "simulators/robosuite_replay/wipe_stage_transfer/prompts/wipe_stage_01.txt": "1345b3269502e527a44f2bb99085db75e313453957e184544221ffe6a03bcbb4",
+  "simulators/robosuite_replay/wipe_stage_transfer/prompts/wipe_stage_02.txt": "604e6f5187f0765b0de9c57c416ec5b6ff188ecbb1c19250accb4783a8fab7f3",
+  "simulators/robosuite_replay/wipe_stage_transfer/prompts/wipe_stage_03.txt": "665200999e3fc4f949155eae365697ef06655f6cf6790bdb486b92866f4da120",
+  "simulators/robosuite_replay/wipe_stage_transfer/prompts/wipe_stage_04.txt": "aa4aa4ea3de5d65ecd514622ee63620600870d35edc187fe0043414602e7af8e",
+  "simulators/robosuite_replay/wipe_stage_transfer/prompts/wipe_stage_05.txt": "383ac90a1ac988318869c86ba57772a04b4f27368aba4c75cef38ea47241852f",
+  "simulators/robosuite_replay/wipe_stage_transfer/prompts/wipe_stage_06.txt": "bccea14cbdb52c7ce8c87153f6a72f4258718c97939a7f5a66b8827eeb183f11",
+  "simulators/robosuite_replay/wipe_stage_transfer/prompts/wipe_stage_07.txt": "bc5b6fbbcf25cbdfa7c65b273e1ff9a307703d56147d999add6f892a53770185",
+  "simulators/robosuite_replay/wipe_stage_transfer/prompts/wipe_stage_08.txt": "17cf67cfa94e1d55cad6723021608ace7f6c8ee8949ecf2590f99078fcc3d6d2",
+  "simulators/robosuite_replay/wipe_stage_transfer/public.json": "7768607ba67927b018cc4f687b8949e561333dcf3eb272141dd609ad92824882"
+ },
+ "planes_relative_m": {
+  "stock": null,
+  "low": 0.0008,
+  "high": 0.0035
+ }
+}

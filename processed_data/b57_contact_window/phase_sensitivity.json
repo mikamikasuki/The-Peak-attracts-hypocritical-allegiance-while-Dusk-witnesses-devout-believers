@@ -1,0 +1,936 @@
+{
+  "kind": "secondary retrospective phase sensitivity",
+  "locked_replays_sha256": "56f31549d1f722d520a8793f6538469acaf498cc554080732510927562d89c33",
+  "summary": {
+    "0": {
+      "phase_sensitive_scene_count": {
+        "plain": 0,
+        "interaction": 0
+      },
+      "mean_missed_exposure": 0.170565304004085,
+      "phase_zero_missed_exposure": 0.1776427589695811
+    },
+    "1": {
+      "phase_sensitive_scene_count": {
+        "plain": 0,
+        "interaction": 0
+      },
+      "mean_missed_exposure": 0.17024070851485162,
+      "phase_zero_missed_exposure": 0.1664015533713022
+    }
+  },
+  "scenes": [
+    {
+      "scene": "window_insert_01",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": 0,
+            "interaction": 0
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "0": 50
+            },
+            "interaction": {
+              "0": 50
+            }
+          },
+          "mean_missed_exposure": 0.0,
+          "phase_zero_missed_exposure": 0.0
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": 0,
+            "interaction": 0
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "0": 100
+            },
+            "interaction": {
+              "0": 100
+            }
+          },
+          "mean_missed_exposure": 0.0,
+          "phase_zero_missed_exposure": 0.0
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_02",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.31704425810715303,
+          "phase_zero_missed_exposure": 0.34469209815376994
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.3357693991089107,
+          "phase_zero_missed_exposure": 0.3353207092482354
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_03",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.29846886540321926,
+          "phase_zero_missed_exposure": 0.3202672944847094
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.29745480265514096,
+          "phase_zero_missed_exposure": 0.3000246851804706
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_04",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.05436977713302598,
+          "phase_zero_missed_exposure": 0.05675077396563822
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": -1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "-1": 100
+            }
+          },
+          "mean_missed_exposure": 0.06238161893390563,
+          "phase_zero_missed_exposure": 0.06731247899830695
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_05",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.3171973420188586,
+          "phase_zero_missed_exposure": 0.31944879809335897
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.30715317900769684,
+          "phase_zero_missed_exposure": 0.31230005866641775
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_06",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.32257407609213756,
+          "phase_zero_missed_exposure": 0.34509486052608074
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.32274074449339996,
+          "phase_zero_missed_exposure": 0.294439487084919
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_07",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.28929230858407257,
+          "phase_zero_missed_exposure": 0.30459142078795015
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.2872995052280827,
+          "phase_zero_missed_exposure": 0.28779640535803097
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_08",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.08680839432869675,
+          "phase_zero_missed_exposure": 0.10516800517722533
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.08010488373823796,
+          "phase_zero_missed_exposure": 0.08447207491528053
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_09",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.3365739791118762,
+          "phase_zero_missed_exposure": 0.324390509000732
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.3339461358668716,
+          "phase_zero_missed_exposure": 0.3196590259218016
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_10",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": 0,
+            "interaction": 0
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "0": 50
+            },
+            "interaction": {
+              "0": 50
+            }
+          },
+          "mean_missed_exposure": 0.0,
+          "phase_zero_missed_exposure": 0.0
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": 0,
+            "interaction": 0
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "0": 100
+            },
+            "interaction": {
+              "0": 100
+            }
+          },
+          "mean_missed_exposure": 0.0,
+          "phase_zero_missed_exposure": 0.0
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_11",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.05602761303383973,
+          "phase_zero_missed_exposure": 0.06751145668321859
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.05039498485987398,
+          "phase_zero_missed_exposure": 0.06045932830557728
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_12",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.2795423869709549,
+          "phase_zero_missed_exposure": 0.2929311038880503
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.2828420033833965,
+          "phase_zero_missed_exposure": 0.2742193084832245
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_13",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.32939779340637354,
+          "phase_zero_missed_exposure": 0.3225451239416546
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.3282851971327334,
+          "phase_zero_missed_exposure": 0.28847532648092045
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_14",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": 0,
+            "interaction": 0
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "0": 50
+            },
+            "interaction": {
+              "0": 50
+            }
+          },
+          "mean_missed_exposure": 0.0,
+          "phase_zero_missed_exposure": 0.0
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": 0,
+            "interaction": 0
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "0": 100
+            },
+            "interaction": {
+              "0": 100
+            }
+          },
+          "mean_missed_exposure": 0.0,
+          "phase_zero_missed_exposure": 0.0
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_15",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "1": 50
+            }
+          },
+          "mean_missed_exposure": 0.026317913665512595,
+          "phase_zero_missed_exposure": 0.020123473490351502
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": 1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "1": 100
+            }
+          },
+          "mean_missed_exposure": 0.02200804972109666,
+          "phase_zero_missed_exposure": 0.0229957637987564
+        }
+      ]
+    },
+    {
+      "scene": "window_insert_16",
+      "summaries": [
+        {
+          "grid": 0,
+          "phases": 50,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": -1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 50,
+            "interaction": 50
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 50
+            },
+            "interaction": {
+              "-1": 50
+            }
+          },
+          "mean_missed_exposure": 0.015430156209639573,
+          "phase_zero_missed_exposure": 0.018769225320557657
+        },
+        {
+          "grid": 1,
+          "phases": 100,
+          "dense_signs": {
+            "plain": -1,
+            "interaction": -1
+          },
+          "phase_sensitive": {
+            "plain": false,
+            "interaction": false
+          },
+          "phase_matches_full": {
+            "plain": 100,
+            "interaction": 100
+          },
+          "sign_histograms": {
+            "plain": {
+              "-1": 100
+            },
+            "interaction": {
+              "-1": 100
+            }
+          },
+          "mean_missed_exposure": 0.013470832108278914,
+          "phase_zero_missed_exposure": 0.014950201498893683
+        }
+      ]
+    }
+  ]
+}

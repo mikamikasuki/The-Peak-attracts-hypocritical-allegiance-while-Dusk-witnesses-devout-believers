@@ -1,0 +1,8 @@
+{
+  "files": {
+    "fixtures.json": "dbe026ac51003d57dcf677eaba02b367f51a5533b4ebc652b6c676ed03656992",
+    "public_prompts.json": "cb102ebbf303b1b4a0e25b8f471c33131c3fd98649ae82dd8cb716b81a11c5f6",
+    "schedule.json": "4f04704a8dac8db4314101992374d7856eba84f606fd4c1293b4049405be2591"
+  },
+  "generator_sha256": "0bb3e795f32a39fed0dc9adc2dc9efb7780e523ae1eb51aa834dbc647cc8fe4b"
+}

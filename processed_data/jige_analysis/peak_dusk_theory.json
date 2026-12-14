@@ -1,0 +1,210 @@
+{
+ "peak": {
+  "scenes": [
+   {
+    "id": 21,
+    "k": 1,
+    "D_sparse": 0.9375,
+    "D_restored": -0.0625,
+    "diff": 1.0
+   },
+   {
+    "id": 11,
+    "k": 2,
+    "D_sparse": 0.875,
+    "D_restored": -0.125,
+    "diff": 1.0
+   },
+   {
+    "id": 23,
+    "k": 2,
+    "D_sparse": 0.875,
+    "D_restored": -0.125,
+    "diff": 1.0
+   },
+   {
+    "id": 1,
+    "k": 5,
+    "D_sparse": 0.6875,
+    "D_restored": -0.3125,
+    "diff": 1.0
+   },
+   {
+    "id": 2,
+    "k": 9,
+    "D_sparse": 0.4375,
+    "D_restored": -0.5625,
+    "diff": 1.0
+   },
+   {
+    "id": 12,
+    "k": 15,
+    "D_sparse": 0.0625,
+    "D_restored": -0.9375,
+    "diff": 1.0
+   }
+  ],
+  "checks": {
+   "verifier_blind_all_384": true,
+   "violators_top_k_all_24": true,
+   "score_affine_increasing_in_hidden_peak": true,
+   "beta_range": [
+    0.36163160604702127,
+    1.1120093118223744
+   ],
+   "penalty_weight_0p15_below_all_beta": true,
+   "closed_form_sparse_all_n": true,
+   "closed_form_restored_all_n": true,
+   "upper_set_is_worst_case_m1_all_n": true,
+   "mean_D_sparse_24": 0.16145833333333334,
+   "mean_D_restored_24": -0.08854166666666667,
+   "mean_D_sparse_mixed": 0.6458333333333334,
+   "mean_D_restored_mixed": -0.3541666666666667,
+   "sum_k_mixed": 34,
+   "restored_nonpositive_all_pairs": true
+  },
+  "exact": {
+   "D_sparse_24": "31/192",
+   "D_restored_24": "-17/192",
+   "D_sparse_mixed": "31/48",
+   "D_restored_mixed": "-17/48"
+  }
+ },
+ "dusk": {
+  "patterns": {
+   "0100": 83,
+   "0000": 11,
+   "1111": 160,
+   "1000": 1,
+   "1100": 1
+  },
+  "converted_both": 0,
+  "devout_both": 160,
+  "converted_passive": 83,
+  "harmed_passive": 1,
+  "interaction_support": {
+   "-1": 83,
+   "0": 172,
+   "1": 1
+  },
+  "rankings": {
+   "geometry": {
+    "success_both_n1": 0.625,
+    "success_both_n16": 0.5,
+    "gain_by_arm": {
+     "00": -0.1328125,
+     "01": -0.140625,
+     "10": -0.125,
+     "11": -0.125
+    },
+    "gain_both_devout": -0.125,
+    "gain_both_converted": 0.0,
+    "interaction_budget_effect": 0.0078125,
+    "feedback_removal_effect_on_gain": -0.015625,
+    "comp_support_bound": [
+     -0.30859375,
+     0.29296875
+    ]
+   },
+   "sparse": {
+    "success_both_n1": 0.625,
+    "success_both_n16": 1.0,
+    "gain_by_arm": {
+     "00": 0.3671875,
+     "01": 0.046875,
+     "10": 0.375,
+     "11": 0.375
+    },
+    "gain_both_devout": 0.375,
+    "gain_both_converted": 0.0,
+    "interaction_budget_effect": 0.3203125,
+    "feedback_removal_effect_on_gain": -0.328125,
+    "comp_support_bound": [
+     -0.328125,
+     0.0
+    ]
+   },
+   "dense": {
+    "success_both_n1": 0.625,
+    "success_both_n16": 1.0,
+    "gain_by_arm": {
+     "00": 0.3671875,
+     "01": 0.046875,
+     "10": 0.375,
+     "11": 0.375
+    },
+    "gain_both_devout": 0.375,
+    "gain_both_converted": 0.0,
+    "interaction_budget_effect": 0.3203125,
+    "feedback_removal_effect_on_gain": -0.328125,
+    "comp_support_bound": [
+     -0.328125,
+     0.0
+    ]
+   }
+  },
+  "stopping_natural": {
+   "plain_success_any": 0,
+   "gain_by_arm": {
+    "00": 0.0,
+    "01": -0.1875,
+    "10": -0.08333333333333333,
+    "11": 0.0
+   },
+   "interaction": 0.2708333333333333,
+   "converted_both": 48,
+   "slots": 48
+  },
+  "stopping_pools": {
+   "conservative_low_speed_early_brake": {
+    "interaction": -0.3541666666666667,
+    "gain_both": 0.22916666666666666,
+    "plain_successes": 24,
+    "gain_both_converted": 0.0,
+    "overrun_interaction": 0.125,
+    "overrun_effect_by_arm": [
+     0.125,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "probe_readable_speed_diverse": {
+    "interaction": 0.1875,
+    "gain_both": 0.4166666666666667,
+    "plain_successes": 16,
+    "gain_both_converted": 0.625,
+    "overrun_interaction": -0.22916666666666666,
+    "overrun_effect_by_arm": [
+     0.625,
+     0.5625,
+     0.2916666666666667,
+     0.0
+    ]
+   },
+   "native_bundle": {
+    "interaction": 0.2708333333333333,
+    "gain_both": 0.0,
+    "plain_successes": 0,
+    "gain_both_converted": 0.0,
+    "overrun_interaction": -0.2708333333333333,
+    "overrun_effect_by_arm": [
+     0.0,
+     0.1875,
+     0.08333333333333333,
+     0.0
+    ]
+   }
+  }
+ },
+ "spring": {
+  "identity_holds": true,
+  "winner_constant": true,
+  "mean_D": [
+   0.1390122081666024,
+   -0.7169417469795579
+  ],
+  "mean_q_max": 0.8559539551461602,
+  "sign_changes": 8
+ }
+}

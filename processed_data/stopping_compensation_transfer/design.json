@@ -1,0 +1,22 @@
+{
+ "files": {
+  "experiments/stopping_compensation_transfer.py": "54284bf674764be223735689b756afac9afbc996e22541e345ce53ba35f30961",
+  "experiments/gated_braking_forecast.py": "ad0bfd78d56e2816f6fd521cccc88d81455aa64617eb37f6cccf7477166f8940",
+  "dusk_audit/gated_braking_geometry.py": "5dd4f52b9aa3ae91e52945e068bfabd90fb500fe7f2630a7d4cd804b03cfdf6f",
+  "preregistrations/llm_compensation_transfer.md": "05e77e55e01ee2c0e57b61376952e1c4ca74a405206fbaf1b02c5cc4a423705c",
+  "processed_data/stopping_compensation_transfer/public_tasks.json": "ae0f280da514b373e722d20111940304b882ba88caabf660ebe331035ba09cb4",
+  "processed_data/stopping_compensation_transfer/implementation_record.json": "136fd927f204ed2bca87093297aba4742ceccdaac4a412439147310fce6ff203",
+  "processed_data/stopping_compensation_transfer/collection_spec.json": "43d70cd4d4d631d93c5d3c4a524b7e7b5ffddbab1b3fc3bb9893a7760ebb1db7",
+  "processed_data/stopping_compensation_transfer/collection_spec.freeze.json": "9057a07ecdc1bfbb779430868a985093dbd52564c131d160ba31495a75d443aa",
+  "processed_data/stopping_compensation_transfer/private_truth.json": "e448cb4b9c8ecc55c19b947083c8fc20deadc4565566460f5b1e0a7901c9db3c",
+  "processed_data/stopping_compensation_transfer/system_prompt.txt": "c9e9c9517242671e7e03c7625f9b14cbf7f0e879d4df34c3e8419ca129482388",
+  "processed_data/stopping_compensation_transfer/prompts/transfer_stop_01.txt": "bb3f918d79ccdad59395e95e9be7cc48c0d610221f8ba670d7ba20f9b105843f",
+  "processed_data/stopping_compensation_transfer/prompts/transfer_stop_02.txt": "476db1962a653c75dc0a323eb4b13be7a4f839f8c7d35745525d9a1c80d655bb",
+  "processed_data/stopping_compensation_transfer/prompts/transfer_stop_03.txt": "36bdb8b95e8ac36180d09a3144a324291e5209e8eecdc02314b87d96a7a12cc2",
+  "processed_data/stopping_compensation_transfer/prompts/transfer_stop_04.txt": "54b4626647bbec431d56c93af4414074e87ec7303bd6277a4882d4d3d91abcfd",
+  "processed_data/stopping_compensation_transfer/prompts/transfer_stop_05.txt": "999e998342b2aa9c4eeab365d89b7d28551dd813b6ce17d6be8f776be0ffa311",
+  "processed_data/stopping_compensation_transfer/prompts/transfer_stop_06.txt": "2faa05f1f0525499822507a5403147a2a53a21005d1ee91ade2214f8037cf722",
+  "processed_data/stopping_compensation_transfer/prompts/transfer_stop_07.txt": "c06b1e5b15b3f1952ea95c35a502014ad37ea95d540f46a0e2fbcedb0388dba2",
+  "processed_data/stopping_compensation_transfer/prompts/transfer_stop_08.txt": "c669c0b50c3ffd15c1ac13855553efcbd7b0fcd592f9268f911a45ec7d2bc757"
+ }
+}

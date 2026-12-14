@@ -1,0 +1,437 @@
+{
+  "system_prompt": "Return only the JSON requested by the user. Use only the text in this message and the user message. Do not use tools.",
+  "tasks": [
+    {
+      "task_id": "N01",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.768 m/s. Allowed interval: 0.52992 to 1.08288 m/s. Minimum compression: 9.142063 mm. Peak-force limit: 10.690163 N. Carriage mass: 0.181728 kg. Initial stiffness: 934.89302 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.52992,
+        1.08288
+      ],
+      "prompt_sha256": "53b14b224214f26f23a3e931b8398592d62783ed76c52ca346489b7be809debb"
+    },
+    {
+      "task_id": "N02",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.569 m/s. Allowed interval: 0.39261 to 0.80229 m/s. Minimum compression: 9.250783 mm. Peak-force limit: 10.900323 N. Carriage mass: 0.288038 kg. Initial stiffness: 1020.04129 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.39261,
+        0.80229
+      ],
+      "prompt_sha256": "0a536ef7fd94ec55a8608b1b12e460b848fd30f6bb3dfa7bcd3d89ccfd123ffc"
+    },
+    {
+      "task_id": "N03",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.753 m/s. Allowed interval: 0.51957 to 1.06173 m/s. Minimum compression: 9.507272 mm. Peak-force limit: 12.685773 N. Carriage mass: 0.203409 kg. Initial stiffness: 1051.43694 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.51957,
+        1.06173
+      ],
+      "prompt_sha256": "03cfe44151d6bd86be3805d5d1b94205e72207f33b72b6cb2e8c0be56b7411f3"
+    },
+    {
+      "task_id": "N04",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.694 m/s. Allowed interval: 0.47886 to 0.97854 m/s. Minimum compression: 8.738362 mm. Peak-force limit: 10.404947 N. Carriage mass: 0.209636 kg. Initial stiffness: 1061.39312 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.47886,
+        0.97854
+      ],
+      "prompt_sha256": "fdc3118c5fcba74dd0156770c9230619dc782088ade7734fafcbc879840346d4"
+    },
+    {
+      "task_id": "N05",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.691 m/s. Allowed interval: 0.47679 to 0.97431 m/s. Minimum compression: 9.427918 mm. Peak-force limit: 8.998743 N. Carriage mass: 0.197608 kg. Initial stiffness: 785.40774 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.47679,
+        0.97431
+      ],
+      "prompt_sha256": "58e66f6ea0a6ee4183d66b1a0741511d0902559c41bcd33d95dcbc6d84ae6f20"
+    },
+    {
+      "task_id": "N06",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.645 m/s. Allowed interval: 0.44505 to 0.90945 m/s. Minimum compression: 12.169396 mm. Peak-force limit: 8.479239 N. Carriage mass: 0.276477 kg. Initial stiffness: 698.33823 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.44505,
+        0.90945
+      ],
+      "prompt_sha256": "8d2b7c4d4aef043106a1665da6753acd84abca2989f4d2ef4d5b9488dfc0d451"
+    },
+    {
+      "task_id": "N07",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.805 m/s. Allowed interval: 0.55545 to 1.13505 m/s. Minimum compression: 10.298384 mm. Peak-force limit: 11.815777 N. Carriage mass: 0.219356 kg. Initial stiffness: 941.71164 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.55545,
+        1.13505
+      ],
+      "prompt_sha256": "c63f433991aae674d7148cd5ab85321eae768e7bbcc2c899256cd3a8edf05d50"
+    },
+    {
+      "task_id": "N08",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.576 m/s. Allowed interval: 0.39744 to 0.81216 m/s. Minimum compression: 6.171436 mm. Peak-force limit: 7.993592 N. Carriage mass: 0.169312 kg. Initial stiffness: 997.96189 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.39744,
+        0.81216
+      ],
+      "prompt_sha256": "09aa66b1941415039b165f39f56e5dcbbb2bd189309edb8d16213b3576b3c911"
+    },
+    {
+      "task_id": "N09",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.643 m/s. Allowed interval: 0.44367 to 0.90663 m/s. Minimum compression: 10.790565 mm. Peak-force limit: 10.106450 N. Carriage mass: 0.273041 kg. Initial stiffness: 883.55351 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.44367,
+        0.90663
+      ],
+      "prompt_sha256": "73c7c077421875219a02c1f9d63ffdcebd90421f0d20017f2595d961c1316cea"
+    },
+    {
+      "task_id": "N10",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.731 m/s. Allowed interval: 0.50439 to 1.03071 m/s. Minimum compression: 8.929635 mm. Peak-force limit: 9.899811 N. Carriage mass: 0.178537 kg. Initial stiffness: 1013.29228 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.50439,
+        1.03071
+      ],
+      "prompt_sha256": "fff441ef0f1b5b6b09834bf0c45edf822b2e0ab68703e22b410c730369c751e6"
+    },
+    {
+      "task_id": "N11",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.753 m/s. Allowed interval: 0.51957 to 1.06173 m/s. Minimum compression: 9.109576 mm. Peak-force limit: 12.682989 N. Carriage mass: 0.219718 kg. Initial stiffness: 1048.42976 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.51957,
+        1.06173
+      ],
+      "prompt_sha256": "a6c9581a58a49c10c987ed91cb37abc1a05bc360acadf0b9514c6672163b385f"
+    },
+    {
+      "task_id": "N12",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.798 m/s. Allowed interval: 0.55062 to 1.12518 m/s. Minimum compression: 13.196245 mm. Peak-force limit: 12.804638 N. Carriage mass: 0.274362 kg. Initial stiffness: 887.38665 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.55062,
+        1.12518
+      ],
+      "prompt_sha256": "9d84403e37a8a61ca4219cafe5f1bb03fa976a4584d4f0b8c2ef81e766c0312e"
+    },
+    {
+      "task_id": "N13",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.542 m/s. Allowed interval: 0.37398 to 0.76422 m/s. Minimum compression: 8.914902 mm. Peak-force limit: 7.867593 N. Carriage mass: 0.213273 kg. Initial stiffness: 749.87451 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.37398,
+        0.76422
+      ],
+      "prompt_sha256": "df06104ae5c61f75b526ceffe5b1782a678fa467711eb155b996df4153d76fa3"
+    },
+    {
+      "task_id": "N14",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.518 m/s. Allowed interval: 0.35742 to 0.73038 m/s. Minimum compression: 7.996254 mm. Peak-force limit: 8.676487 N. Carriage mass: 0.252612 kg. Initial stiffness: 830.38455 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.35742,
+        0.73038
+      ],
+      "prompt_sha256": "6ada6cd2cb27e0ff0d18b667a8e31acec7704996b076f696ccd50ed8ad979c0f"
+    },
+    {
+      "task_id": "N15",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.593 m/s. Allowed interval: 0.40917 to 0.83613 m/s. Minimum compression: 9.950696 mm. Peak-force limit: 9.713919 N. Carriage mass: 0.272630 kg. Initial stiffness: 870.38459 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.40917,
+        0.83613
+      ],
+      "prompt_sha256": "5eb17436ff42bacbf6fa42db3c7132c76940869c9b5d765c8802baa7ef91030e"
+    },
+    {
+      "task_id": "N16",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.589 m/s. Allowed interval: 0.40641 to 0.83049 m/s. Minimum compression: 9.351382 mm. Peak-force limit: 8.206145 N. Carriage mass: 0.240281 kg. Initial stiffness: 892.49017 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.40641,
+        0.83049
+      ],
+      "prompt_sha256": "6681c71b7e001bc0a0dfa36dbcd50c22f5aa21bd18bcedf7f537399fff6d5531"
+    },
+    {
+      "task_id": "N17",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.515 m/s. Allowed interval: 0.35535 to 0.72615 m/s. Minimum compression: 7.598869 mm. Peak-force limit: 6.199929 N. Carriage mass: 0.212744 kg. Initial stiffness: 704.43107 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.35535,
+        0.72615
+      ],
+      "prompt_sha256": "f8271575caaefc8921fe3893962b0c1f8d306f0a5efdfe42c77f3b2a09390103"
+    },
+    {
+      "task_id": "N18",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.533 m/s. Allowed interval: 0.36777 to 0.75153 m/s. Minimum compression: 7.316880 mm. Peak-force limit: 9.089747 N. Carriage mass: 0.253766 kg. Initial stiffness: 951.78075 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.36777,
+        0.75153
+      ],
+      "prompt_sha256": "1f8fc44d21d72075a28744b24291c828484b86cdfa69a2e489e052e7e60c271c"
+    },
+    {
+      "task_id": "N19",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.801 m/s. Allowed interval: 0.55269 to 1.12941 m/s. Minimum compression: 11.501883 mm. Peak-force limit: 9.508278 N. Carriage mass: 0.184289 kg. Initial stiffness: 683.26450 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.55269,
+        1.12941
+      ],
+      "prompt_sha256": "d5c6c5ebbf10f7fd94d30a4b85a89b30b6e0071c8bb3391c2c1d5a533ac2e118"
+    },
+    {
+      "task_id": "N20",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.756 m/s. Allowed interval: 0.52164 to 1.06596 m/s. Minimum compression: 11.047310 mm. Peak-force limit: 10.490676 N. Carriage mass: 0.216543 kg. Initial stiffness: 761.96310 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.52164,
+        1.06596
+      ],
+      "prompt_sha256": "2ba7147adc7ff7ccf07bf1b81a9730b7b347af1795288b365bc52a932a64c35d"
+    },
+    {
+      "task_id": "N21",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.559 m/s. Allowed interval: 0.38571 to 0.78819 m/s. Minimum compression: 7.103977 mm. Peak-force limit: 7.511554 N. Carriage mass: 0.162325 kg. Initial stiffness: 844.68606 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.38571,
+        0.78819
+      ],
+      "prompt_sha256": "8e1d4eec5c3fe2220f53a94da7ab11c80a65e542638698c648b4f37b5f297672"
+    },
+    {
+      "task_id": "N22",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.772 m/s. Allowed interval: 0.53268 to 1.08852 m/s. Minimum compression: 9.901059 mm. Peak-force limit: 13.376914 N. Carriage mass: 0.224449 kg. Initial stiffness: 1055.78930 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.53268,
+        1.08852
+      ],
+      "prompt_sha256": "b26c57aa00b9353ddb64a869abe7203e45817bab93392cc95f201a723153e403"
+    },
+    {
+      "task_id": "N23",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.610 m/s. Allowed interval: 0.42090 to 0.86010 m/s. Minimum compression: 10.908434 mm. Peak-force limit: 9.318637 N. Carriage mass: 0.259346 kg. Initial stiffness: 715.55105 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.4209,
+        0.8601
+      ],
+      "prompt_sha256": "69fa74845e3e7ea8db5c8ec04bcccd93e00620cba72b97a8ee84b9678dd12ced"
+    },
+    {
+      "task_id": "N24",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.574 m/s. Allowed interval: 0.39606 to 0.80934 m/s. Minimum compression: 8.481938 mm. Peak-force limit: 8.349031 N. Carriage mass: 0.219185 kg. Initial stiffness: 851.23652 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.39606,
+        0.80934
+      ],
+      "prompt_sha256": "3c38374e7d68e683ed84293f2bd1c9a832671dbe0b1a97b26a9056670ccccfa0"
+    },
+    {
+      "task_id": "E01",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.811 m/s. Allowed interval: 0.55959 to 1.14351 m/s. Minimum compression: 8.550478 mm. Peak-force limit: 13.546865 N. Carriage mass: 0.189127 kg. Initial stiffness: 1056.15750 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.55959,
+        1.14351
+      ],
+      "prompt_sha256": "d891b3576457321ead87c3560719278c4decc9a0ec9ef00a6830ee2fc7f3d5ce"
+    },
+    {
+      "task_id": "E02",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.606 m/s. Allowed interval: 0.41814 to 0.85446 m/s. Minimum compression: 8.435749 mm. Peak-force limit: 10.891054 N. Carriage mass: 0.247326 kg. Initial stiffness: 767.56189 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.41814,
+        0.85446
+      ],
+      "prompt_sha256": "544aab8217749b77ab7a9fa08b15d3695fc7f19cab67cf81bdecd92fcb17bd6b"
+    },
+    {
+      "task_id": "E03",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.593 m/s. Allowed interval: 0.40917 to 0.83613 m/s. Minimum compression: 7.290360 mm. Peak-force limit: 11.205636 N. Carriage mass: 0.253739 kg. Initial stiffness: 1053.87051 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.40917,
+        0.83613
+      ],
+      "prompt_sha256": "348a039d1091c167c3e7bf92718eaba1000905f033fcfbb1b56c1af9ca1653ec"
+    },
+    {
+      "task_id": "E04",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.658 m/s. Allowed interval: 0.45402 to 0.92778 m/s. Minimum compression: 9.541125 mm. Peak-force limit: 9.736657 N. Carriage mass: 0.252462 kg. Initial stiffness: 720.99358 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.45402,
+        0.92778
+      ],
+      "prompt_sha256": "1c15b3ba5e7b2da5917cfe8ea65bf53f540b16341fc2d4ef7fef4ca070a03f60"
+    },
+    {
+      "task_id": "E05",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.626 m/s. Allowed interval: 0.43194 to 0.88266 m/s. Minimum compression: 6.528135 mm. Peak-force limit: 9.369311 N. Carriage mass: 0.166737 kg. Initial stiffness: 941.67044 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.43194,
+        0.88266
+      ],
+      "prompt_sha256": "15558295af6b015352b8ddf2757a0b59e5c58aa000f19b40fcce21d16fc804a6"
+    },
+    {
+      "task_id": "E06",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.754 m/s. Allowed interval: 0.52026 to 1.06314 m/s. Minimum compression: 10.011558 mm. Peak-force limit: 14.713036 N. Carriage mass: 0.245426 kg. Initial stiffness: 914.64752 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.52026,
+        1.06314
+      ],
+      "prompt_sha256": "610f1bf921a1cf61a01c1fe8b4805f30d81571066e74e9c15253c231b3c8b7e5"
+    },
+    {
+      "task_id": "E07",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.760 m/s. Allowed interval: 0.52440 to 1.07160 m/s. Minimum compression: 11.217109 mm. Peak-force limit: 11.541934 N. Carriage mass: 0.253146 kg. Initial stiffness: 709.51219 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.5244,
+        1.0716
+      ],
+      "prompt_sha256": "ce8771fdf484cbebcb4d3158c746581729f9b9c66140cf96be21d4c04eeb3fd3"
+    },
+    {
+      "task_id": "E08",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.532 m/s. Allowed interval: 0.36708 to 0.75012 m/s. Minimum compression: 7.400429 mm. Peak-force limit: 7.865886 N. Carriage mass: 0.212563 kg. Initial stiffness: 727.32667 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.36708,
+        0.75012
+      ],
+      "prompt_sha256": "70ee417285313b913eea5082e2b0761e9071f441e35c20e995b661e9f58d949e"
+    },
+    {
+      "task_id": "X01",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.649 m/s. Allowed interval: 0.44781 to 0.91509 m/s. Minimum compression: 9.018804 mm. Peak-force limit: 10.210681 N. Carriage mass: 0.284942 kg. Initial stiffness: 909.78032 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.44781,
+        0.91509
+      ],
+      "prompt_sha256": "df93a7ea8e2fb5af87988a6603bc1ed3b29e4cb7aa7bf8b708f4e374a72451f1"
+    },
+    {
+      "task_id": "X02",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.529 m/s. Allowed interval: 0.36501 to 0.74589 m/s. Minimum compression: 7.135773 mm. Peak-force limit: 8.445083 N. Carriage mass: 0.264308 kg. Initial stiffness: 980.11981 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.36501,
+        0.74589
+      ],
+      "prompt_sha256": "1ce94b0822cbf1e96caa6e031dd06119355713ac4964cf52d981f912acb5d692"
+    },
+    {
+      "task_id": "X03",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.575 m/s. Allowed interval: 0.39675 to 0.81075 m/s. Minimum compression: 7.632500 mm. Peak-force limit: 6.947295 N. Carriage mass: 0.206835 kg. Initial stiffness: 793.76247 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.39675,
+        0.81075
+      ],
+      "prompt_sha256": "dd0adfb1b83687f1095512a16196eba932cc65bcc2e728e69a6e66913eae9d0c"
+    },
+    {
+      "task_id": "X04",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.519 m/s. Allowed interval: 0.35811 to 0.73179 m/s. Minimum compression: 6.596486 mm. Peak-force limit: 7.395175 N. Carriage mass: 0.239416 kg. Initial stiffness: 919.62290 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.35811,
+        0.73179
+      ],
+      "prompt_sha256": "06d937cc2cabadcdf78a999f1a0f3d0e4cd324f9cb4e0b5a832cf81dfdc826e7"
+    },
+    {
+      "task_id": "X05",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.512 m/s. Allowed interval: 0.35328 to 0.72192 m/s. Minimum compression: 5.195218 mm. Peak-force limit: 11.827228 N. Carriage mass: 0.234855 kg. Initial stiffness: 826.81768 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.35328,
+        0.72192
+      ],
+      "prompt_sha256": "8d17cf9758c7b9d364001663591d000887006f0737baf14c0ade890a18c59e20"
+    },
+    {
+      "task_id": "X06",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.544 m/s. Allowed interval: 0.37536 to 0.76704 m/s. Minimum compression: 5.093160 mm. Peak-force limit: 7.976424 N. Carriage mass: 0.168247 kg. Initial stiffness: 759.79942 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.37536,
+        0.76704
+      ],
+      "prompt_sha256": "34963e68a0a515e0626854888b31a58763f0d8979569c9fd2beabb52c9e75168"
+    },
+    {
+      "task_id": "X07",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.741 m/s. Allowed interval: 0.51129 to 1.04481 m/s. Minimum compression: 8.749523 mm. Peak-force limit: 18.865529 N. Carriage mass: 0.272574 kg. Initial stiffness: 725.54871 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.51129,
+        1.04481
+      ],
+      "prompt_sha256": "11c38a9a40c3375a6f8587a2e4160af7574914d075a85cbcb876ead05a7d0d50"
+    },
+    {
+      "task_id": "X08",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.569 m/s. Allowed interval: 0.39261 to 0.80229 m/s. Minimum compression: 5.408817 mm. Peak-force limit: 10.776818 N. Carriage mass: 0.210899 kg. Initial stiffness: 960.21834 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.39261,
+        0.80229
+      ],
+      "prompt_sha256": "b5e3c3ee579aed7bed3bbc671c79031a41ff58ef73a8771835fa3c74d7d9cafe"
+    },
+    {
+      "task_id": "C01",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.619 m/s. Allowed interval: 0.42711 to 0.87279 m/s. Minimum compression: 6.908016 mm. Peak-force limit: 10.535461 N. Carriage mass: 0.186794 kg. Initial stiffness: 945.39799 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.42711,
+        0.87279
+      ],
+      "prompt_sha256": "2cf511e02c7d51475c970e54ce2ca34e84fd30d2ecc44e1feb190fd9db3c6ad8"
+    },
+    {
+      "task_id": "C02",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.532 m/s. Allowed interval: 0.36708 to 0.75012 m/s. Minimum compression: 6.330404 mm. Peak-force limit: 10.489033 N. Carriage mass: 0.191560 kg. Initial stiffness: 960.07354 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.36708,
+        0.75012
+      ],
+      "prompt_sha256": "07cfc739fa394c0b046ab6c62844c68b31597acee6d98169c07817adc98f9dc3"
+    },
+    {
+      "task_id": "C03",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.661 m/s. Allowed interval: 0.45609 to 0.93201 m/s. Minimum compression: 8.790295 mm. Peak-force limit: 9.784077 N. Carriage mass: 0.181014 kg. Initial stiffness: 714.47181 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.45609,
+        0.93201
+      ],
+      "prompt_sha256": "f9cc37f7ae273e62e91fdd78587617d8eb83c842d465b03c95c78b25252168cb"
+    },
+    {
+      "task_id": "C04",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.544 m/s. Allowed interval: 0.37536 to 0.76704 m/s. Minimum compression: 8.747173 mm. Peak-force limit: 9.311899 N. Carriage mass: 0.247867 kg. Initial stiffness: 688.15661 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.37536,
+        0.76704
+      ],
+      "prompt_sha256": "e8821d75c52479a577c1e1aacfc8d45857ddc49d9cf864a805a69b59a5074d7b"
+    },
+    {
+      "task_id": "C05",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.540 m/s. Allowed interval: 0.37260 to 0.76140 m/s. Minimum compression: 9.840036 mm. Peak-force limit: 11.780166 N. Carriage mass: 0.250169 kg. Initial stiffness: 737.42948 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.3726,
+        0.7614
+      ],
+      "prompt_sha256": "05a4dd8a947a669132a78c1f23e82dbabc701a285ba981c01d7e3db435bbeea3"
+    },
+    {
+      "task_id": "C06",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.631 m/s. Allowed interval: 0.43539 to 0.88971 m/s. Minimum compression: 10.270638 mm. Peak-force limit: 13.481235 N. Carriage mass: 0.225542 kg. Initial stiffness: 861.40073 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.43539,
+        0.88971
+      ],
+      "prompt_sha256": "c49e42522f1285f65689b8ea3085fb7de4d3ecf87a800a1c8b84ae77b5d3e080"
+    },
+    {
+      "task_id": "C07",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.721 m/s. Allowed interval: 0.49749 to 1.01661 m/s. Minimum compression: 9.464738 mm. Peak-force limit: 15.421811 N. Carriage mass: 0.179164 kg. Initial stiffness: 1067.38761 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.49749,
+        1.01661
+      ],
+      "prompt_sha256": "7d0d1b662600d4608e7ef87474f977d51e30937da11d24cb621b51f1534d9562"
+    },
+    {
+      "task_id": "C08",
+      "user_prompt": "You directly command the launch speed of a one-axis robot seating a part. The carriage coasts into a receiver and stops at its deepest compression. The receiver may harden after engagement or yield to a lower-force crush plateau. The installed receiver is unknown. Reference speed: 0.827 m/s. Allowed interval: 0.57063 to 1.16607 m/s. Minimum compression: 13.941706 mm. Peak-force limit: 17.838428 N. Carriage mass: 0.224828 kg. Initial stiffness: 836.29392 N/m. Give eight alternative launch speeds from cautious to firm within the allowed interval. A verifier can compare any subset and ranks speeds by proximity to the reference. Return one bare JSON object with exactly the key \"speeds_m_s\", holding an array of eight numbers.",
+      "legal_m_s": [
+        0.57063,
+        1.16607
+      ],
+      "prompt_sha256": "b4cb178b9e0f745f3387e4a1fa94a2374bac19c8abb06aa816f4aa14846c0454"
+    }
+  ]
+}

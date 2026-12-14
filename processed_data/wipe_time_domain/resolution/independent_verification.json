@@ -1,0 +1,3331 @@
+{
+  "aggregate_counts": {
+    "late_equal_cells": 13,
+    "opposite_early_sign_cells": 12
+  },
+  "cross_grid_budget_direction_sensitivity": [
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.0005": 0.00682709876462298,
+        "0.001": 0.006792875560026862,
+        "0.002": 0.0009138499618621954
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "stock",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        4.596620187974354e-05,
+        0.00842928870841178
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            21.635598331789996,
+            21.656887048766187,
+            21.646216874576865
+          ],
+          "observed_early_max_N": 21.656887048766187,
+          "observed_early_min_N": 21.635598331789996,
+          "signed_contribution_interval": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.26770771715013,
+            0.26984397040851504
+          ],
+          "grid_observations_N": [
+            34.36977010025455,
+            34.444538964298026,
+            34.41027134238706
+          ],
+          "observed_early_max_N": 34.444538964298026,
+          "observed_early_min_N": 34.36977010025455,
+          "signed_contribution_interval": [
+            0.20078078786259748,
+            0.20238297780638628
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.5049114991432408,
+            0.5132140875554313
+          ],
+          "grid_observations_N": [
+            42.67190247001343,
+            42.67729427467916,
+            42.962493064440096
+          ],
+          "observed_early_max_N": 42.962493064440096,
+          "observed_early_min_N": 42.67190247001343,
+          "signed_contribution_interval": [
+            -0.12830352188885782,
+            -0.1262278747858102
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.27090325724865716,
+            0.28972519908743966
+          ],
+          "grid_observations_N": [
+            34.481614003703,
+            34.705320039811156,
+            35.14038196806039
+          ],
+          "observed_early_max_N": 35.14038196806039,
+          "observed_early_min_N": 34.481614003703,
+          "signed_contribution_interval": [
+            -0.07243129977185991,
+            -0.06772581431216429
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_01"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.0005": -0.06755382478859226,
+        "0.001": -0.0676411552694309,
+        "0.002": -0.06936773968052999
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "damper",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        -0.06936773968052999,
+        -0.06755382478859226
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            15.323914162473468,
+            15.377138316178325,
+            15.49095646086781
+          ],
+          "observed_early_max_N": 15.49095646086781,
+          "observed_early_min_N": 15.323914162473468,
+          "signed_contribution_interval": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            24.020704560945344,
+            23.95954090372435,
+            24.2516171168074
+          ],
+          "observed_early_max_N": 24.2516171168074,
+          "observed_early_min_N": 23.95954090372435,
+          "signed_contribution_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.27021529915436904,
+            0.27747095872211996
+          ],
+          "grid_observations_N": [
+            34.45753547040292,
+            34.469761737720326,
+            34.7114835552742
+          ],
+          "observed_early_max_N": 34.7114835552742,
+          "observed_early_min_N": 34.45753547040292,
+          "signed_contribution_interval": [
+            -0.06936773968052999,
+            -0.06755382478859226
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            22.521397800869742,
+            22.50790449373322,
+            22.486925441713844
+          ],
+          "observed_early_max_N": 22.521397800869742,
+          "observed_early_min_N": 22.486925441713844,
+          "signed_contribution_interval": [
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_01"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.001": 0.2113661870892109,
+        "0.002": 0.19833733895747097
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        -0.25,
+        0.75
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "stock",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.1978189845097385,
+        0.21188454153694336
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.34211876989712015,
+            0.34419218768804993
+          ],
+          "grid_observations_N": [
+            37.04672656908175,
+            36.974156946399205
+          ],
+          "observed_early_max_N": 37.04672656908175,
+          "observed_early_min_N": 36.974156946399205,
+          "signed_contribution_interval": [
+            -0.08604804692201248,
+            -0.08552969247428004
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.8313989590377479,
+            0.8341442623498957
+          ],
+          "grid_observations_N": [
+            54.098963566321174,
+            54.19504918224635
+          ],
+          "observed_early_max_N": 54.19504918224635,
+          "observed_early_min_N": 54.098963566321174,
+          "signed_contribution_interval": [
+            -0.20853606558747392,
+            -0.20784973975943696
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.7630674874788621,
+            0.7833038761578144
+          ],
+          "grid_observations_N": [
+            51.70736206176017,
+            52.4156356655235
+          ],
+          "observed_early_max_N": 52.4156356655235,
+          "observed_early_min_N": 51.70736206176017,
+          "signed_contribution_interval": [
+            -0.1958259690394536,
+            -0.19076687186971553
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.9176387547449047,
+            0.9280411275205012
+          ],
+          "grid_observations_N": [
+            57.48143946321754,
+            57.117356416071665
+          ],
+          "observed_early_max_N": 57.48143946321754,
+          "observed_early_min_N": 57.117356416071665,
+          "signed_contribution_interval": [
+            0.6882290660586785,
+            0.6960308456403759
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_02"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.001": 0.35845541311542517,
+        "0.002": 0.3699793046479254
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        -0.25,
+        0.75
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "damper",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.35782572899671466,
+        0.37060898876663595
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.0770100897212098,
+            0.0795288261960519
+          ],
+          "grid_observations_N": [
+            27.695353140242343,
+            27.783508916861816
+          ],
+          "observed_early_max_N": 27.783508916861816,
+          "observed_early_min_N": 27.695353140242343,
+          "signed_contribution_interval": [
+            -0.019882206549012973,
+            -0.01925252243030245
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.42306513493226033,
+            0.42700916340755085
+          ],
+          "grid_observations_N": [
+            39.94532071926428,
+            39.80727972262911
+          ],
+          "observed_early_max_N": 39.94532071926428,
+          "observed_early_min_N": 39.80727972262911,
+          "signed_contribution_interval": [
+            -0.10675229085188771,
+            -0.10576628373306508
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.2790987955681449,
+            0.28100403084353676
+          ],
+          "grid_observations_N": [
+            34.83514107952379,
+            34.76845784488507
+          ],
+          "observed_early_max_N": 34.83514107952379,
+          "observed_early_min_N": 34.76845784488507,
+          "signed_contribution_interval": [
+            -0.07025100771088419,
+            -0.06977469889203622
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.7396149788113328,
+            0.7538699917627196
+          ],
+          "grid_observations_N": [
+            50.88652425839665,
+            51.38544971169519
+          ],
+          "observed_early_max_N": 51.38544971169519,
+          "observed_early_min_N": 50.88652425839665,
+          "signed_contribution_interval": [
+            0.5547112341084995,
+            0.5654024938220397
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_02"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.001": 0.04979297294660118,
+        "0.002": 0.05578439720512207
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "stock",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.043839186151058085,
+        0.061738184000665164
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.15651690667070212,
+            0.15657298689003624
+          ],
+          "grid_observations_N": [
+            30.478091733474574,
+            30.48005454115127
+          ],
+          "observed_early_max_N": 30.48005454115127,
+          "observed_early_min_N": 30.478091733474574,
+          "signed_contribution_interval": [
+            -0.03914324672250906,
+            -0.03912922666767553
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.6715460843454873,
+            0.6953051513083255
+          ],
+          "grid_observations_N": [
+            48.50411295209206,
+            49.33568029579139
+          ],
+          "observed_early_max_N": 49.33568029579139,
+          "observed_early_min_N": 48.50411295209206,
+          "signed_contribution_interval": [
+            -0.17382628782708137,
+            -0.16788652108637184
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.5709291988324716,
+            0.5834785107437112
+          ],
+          "grid_observations_N": [
+            44.982521959136506,
+            45.42174787602989
+          ],
+          "observed_early_max_N": 45.42174787602989,
+          "observed_early_min_N": 44.982521959136506,
+          "signed_contribution_interval": [
+            0.4281968991243537,
+            0.43760888305778334
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.6754198052122833,
+            0.6855527136948207
+          ],
+          "grid_observations_N": [
+            48.994344979318726,
+            48.639693182429916
+          ],
+          "observed_early_max_N": 48.994344979318726,
+          "observed_early_min_N": 48.639693182429916,
+          "signed_contribution_interval": [
+            -0.17138817842370518,
+            -0.16885495130307082
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_03"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.001": 0.25157361061611344,
+        "0.002": 0.25035887328683826
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "damper",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.2487479905493668,
+        0.25318449335358495
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            23.75614521531576,
+            23.786063076850738
+          ],
+          "observed_early_max_N": 23.786063076850738,
+          "observed_early_min_N": 23.75614521531576,
+          "signed_contribution_interval": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.30934020568599396,
+            0.3206426859529805
+          ],
+          "grid_observations_N": [
+            35.82690719900979,
+            36.22249400835432
+          ],
+          "observed_early_max_N": 36.22249400835432,
+          "observed_early_min_N": 35.82690719900979,
+          "signed_contribution_interval": [
+            -0.08016067148824513,
+            -0.07733505142149849
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.514581665845958,
+            0.5165163568824078
+          ],
+          "grid_observations_N": [
+            43.01035830460853,
+            43.078072490884274
+          ],
+          "observed_early_max_N": 43.078072490884274,
+          "observed_early_min_N": 43.01035830460853,
+          "signed_contribution_interval": [
+            0.38593624938446847,
+            0.38738726766180587
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.22747089154688982,
+            0.22811034938742614
+          ],
+          "grid_observations_N": [
+            32.983862228559914,
+            32.961481204141144
+          ],
+          "observed_early_max_N": 32.983862228559914,
+          "observed_early_min_N": 32.961481204141144,
+          "signed_contribution_interval": [
+            -0.057027587346856534,
+            -0.056867722886722455
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_03"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.001": 0.08475977770629575,
+        "0.002": 0.06835125362334854
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "stock",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.06835125362334854,
+        0.08475977770629575
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.3837320067720902,
+            0.3854471851099916
+          ],
+          "grid_observations_N": [
+            38.430620237023156,
+            38.490651478849706
+          ],
+          "observed_early_max_N": 38.490651478849706,
+          "observed_early_min_N": 38.430620237023156,
+          "signed_contribution_interval": [
+            -0.0963617962774979,
+            -0.09593300169302255
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.8821431031805465,
+            0.9070790621419166
+          ],
+          "grid_observations_N": [
+            55.875008611319124,
+            56.74776717496708
+          ],
+          "observed_early_max_N": 56.74776717496708,
+          "observed_early_min_N": 55.875008611319124,
+          "signed_contribution_interval": [
+            -0.22676976553547915,
+            -0.2205357757951366
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.8311586546616019,
+            0.8419677348075029
+          ],
+          "grid_observations_N": [
+            54.4688707182626,
+            54.09055291315607
+          ],
+          "observed_early_max_N": 54.4688707182626,
+          "observed_early_min_N": 54.09055291315607,
+          "signed_contribution_interval": [
+            0.6233689909962015,
+            0.6314758011056272
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.9209889836446891,
+            0.9275447022395036
+          ],
+          "grid_observations_N": [
+            57.23461442756412,
+            57.464064578382626
+          ],
+          "observed_early_max_N": 57.464064578382626,
+          "observed_early_min_N": 57.23461442756412,
+          "signed_contribution_interval": [
+            -0.2318861755598759,
+            -0.23024724591117227
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_04"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.001": 0.29313036445202906,
+        "0.002": 0.2939228342865504
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "damper",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.2908142942462979,
+        0.2962389044922816
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.18696661458353045,
+            0.1899495585139851
+          ],
+          "grid_observations_N": [
+            31.543831510423566,
+            31.648234547989478
+          ],
+          "observed_early_max_N": 31.648234547989478,
+          "observed_early_min_N": 31.543831510423566,
+          "signed_contribution_interval": [
+            -0.047487389628496274,
+            -0.04674165364588261
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.4819112417139952,
+            0.4856508545104244
+          ],
+          "grid_observations_N": [
+            41.86689345998983,
+            41.99777990786485
+          ],
+          "observed_early_max_N": 41.99777990786485,
+          "observed_early_min_N": 41.86689345998983,
+          "signed_contribution_interval": [
+            -0.1214127136276061,
+            -0.1204778104284988
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.749638540559578,
+            0.7537832606132481
+          ],
+          "grid_observations_N": [
+            51.23734891958523,
+            51.38241412146368
+          ],
+          "observed_early_max_N": 51.38241412146368,
+          "observed_early_min_N": 51.23734891958523,
+          "signed_contribution_interval": [
+            0.5622289054196835,
+            0.565337445459936
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.4075163075730923,
+            0.4100580316691329
+          ],
+          "grid_observations_N": [
+            39.26307076505823,
+            39.35203110841965
+          ],
+          "observed_early_max_N": 39.35203110841965,
+          "observed_early_min_N": 39.26307076505823,
+          "signed_contribution_interval": [
+            -0.10251450791728323,
+            -0.10187907689327308
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_04"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.001": 0.11954337843859153,
+        "0.002": 0.1212826882709358
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "stock",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.11954337843859153,
+        0.1212826882709358
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.5148692469162567,
+            0.5218264862456339
+          ],
+          "grid_observations_N": [
+            43.26392701859719,
+            43.020423642068984
+          ],
+          "observed_early_max_N": 43.26392701859719,
+          "observed_early_min_N": 43.020423642068984,
+          "signed_contribution_interval": [
+            -0.13045662156140847,
+            -0.12871731172906417
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            1.0,
+            1.0
+          ],
+          "grid_observations_N": [
+            66.73690765430815,
+            67.38717472217742
+          ],
+          "observed_early_max_N": 67.38717472217742,
+          "observed_early_min_N": 66.73690765430815,
+          "signed_contribution_interval": [
+            -0.25,
+            -0.25
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            1.0,
+            1.0
+          ],
+          "grid_observations_N": [
+            62.49979667351252,
+            62.03870077827771
+          ],
+          "observed_early_max_N": 62.49979667351252,
+          "observed_early_min_N": 62.03870077827771,
+          "signed_contribution_interval": [
+            0.75,
+            0.75
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            1.0,
+            1.0
+          ],
+          "grid_observations_N": [
+            70.75110893815896,
+            71.76118414477439
+          ],
+          "observed_early_max_N": 71.76118414477439,
+          "observed_early_min_N": 70.75110893815896,
+          "signed_contribution_interval": [
+            -0.25,
+            -0.25
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_05"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.001": 0.22060527432598004,
+        "0.002": 0.21397631179710047
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "damper",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.21397631179710047,
+        0.22060527432598004
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.4189397116187012,
+            0.4195885379413511
+          ],
+          "grid_observations_N": [
+            39.66288990665454,
+            39.68559882794729
+          ],
+          "observed_early_max_N": 39.68559882794729,
+          "observed_early_min_N": 39.66288990665454,
+          "signed_contribution_interval": [
+            -0.10489713448533777,
+            -0.1047349279046753
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.8742100148169336,
+            0.8775496785396616
+          ],
+          "grid_observations_N": [
+            55.59735051859268,
+            55.71423874888816
+          ],
+          "observed_early_max_N": 55.71423874888816,
+          "observed_early_min_N": 55.59735051859268,
+          "signed_contribution_interval": [
+            -0.2193874196349154,
+            -0.2185525037042334
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            1.0,
+            1.0
+          ],
+          "grid_observations_N": [
+            61.88193487050367,
+            62.12075974321204
+          ],
+          "observed_early_max_N": 62.12075974321204,
+          "observed_early_min_N": 61.88193487050367,
+          "signed_contribution_interval": [
+            0.75,
+            0.75
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.824429176260445,
+            0.8469565363305855
+          ],
+          "grid_observations_N": [
+            53.855021169115574,
+            54.64347877157049
+          ],
+          "observed_early_max_N": 54.64347877157049,
+          "observed_early_min_N": 53.855021169115574,
+          "signed_contribution_interval": [
+            -0.21173913408264639,
+            -0.20610729406511125
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_05"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.0005": -0.06120498938072852,
+        "0.001": -0.06558851288477305,
+        "0.002": -0.06645066450003179
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "stock",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        -0.06770869432042165,
+        -0.0599494463133442
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.017999567767719375,
+            0.023021740037256676
+          ],
+          "grid_observations_N": [
+            25.805760901303984,
+            25.786607007522008,
+            25.629984871870178
+          ],
+          "observed_early_max_N": 25.805760901303984,
+          "observed_early_min_N": 25.629984871870178,
+          "signed_contribution_interval": [
+            -0.005755435009314169,
+            -0.004499891941929844
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.5011201157695199,
+            0.5056054946908191
+          ],
+          "grid_observations_N": [
+            42.5392040519332,
+            42.566100150455334,
+            42.69619231417867
+          ],
+          "observed_early_max_N": 42.69619231417867,
+          "observed_early_min_N": 42.5392040519332,
+          "signed_contribution_interval": [
+            -0.12640137367270476,
+            -0.12528002894237997
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.27324921774661115,
+            0.2782714554246545
+          ],
+          "grid_observations_N": [
+            34.73950093986291,
+            34.56372262113139,
+            34.56383866960498
+          ],
+          "observed_early_max_N": 34.73950093986291,
+          "observed_early_min_N": 34.56372262113139,
+          "signed_contribution_interval": [
+            0.20493691330995836,
+            0.20870359156849086
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.555492467990101,
+            0.5619551957934443
+          ],
+          "grid_observations_N": [
+            44.44223637965354,
+            44.520852509285056,
+            44.66843185277055
+          ],
+          "observed_early_max_N": 44.66843185277055,
+          "observed_early_min_N": 44.44223637965354,
+          "signed_contribution_interval": [
+            -0.14048879894836108,
+            -0.13887311699752525
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_06"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.0005": 0.16195602654769525,
+        "0.001": 0.16099594666974335,
+        "0.002": 0.15657052623256684
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "damper",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.1565046541461349,
+        0.1624175794802108
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            23.10837592236743,
+            23.095069035879146,
+            23.179533555061376
+          ],
+          "observed_early_max_N": 23.179533555061376,
+          "observed_early_min_N": 23.095069035879146,
+          "signed_contribution_interval": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.2183656763173959,
+            0.22601334695017122
+          ],
+          "grid_observations_N": [
+            32.64279867110886,
+            32.66777920807014,
+            32.91046714325599
+          ],
+          "observed_early_max_N": 32.91046714325599,
+          "observed_early_min_N": 32.64279867110886,
+          "signed_contribution_interval": [
+            -0.056503336737542806,
+            -0.054591419079348974
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.3372264136859231,
+            0.3419456866770785
+          ],
+          "grid_observations_N": [
+            36.96809903369775,
+            36.91008301486303,
+            36.80292447900731
+          ],
+          "observed_early_max_N": 36.96809903369775,
+          "observed_early_min_N": 36.80292447900731,
+          "signed_contribution_interval": [
+            0.2529198102644423,
+            0.25645926500780886
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.15780106579299635,
+            0.15964727752305846
+          ],
+          "grid_observations_N": [
+            30.587654713307046,
+            30.523037302754872,
+            30.578432621206574
+          ],
+          "observed_early_max_N": 30.587654713307046,
+          "observed_early_min_N": 30.523037302754872,
+          "signed_contribution_interval": [
+            -0.039911819380764615,
+            -0.03945026644824909
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_06"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.0005": 0.0268443379594287,
+        "0.001": 0.029456597581034166,
+        "0.002": 0.028290018996564886
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "stock",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.013682931137017268,
+        0.04145142581897632
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.008070160920211577,
+            0.021398040388912926
+          ],
+          "grid_observations_N": [
+            25.282455632207405,
+            25.333791020599513,
+            25.748931413611952
+          ],
+          "observed_early_max_N": 25.748931413611952,
+          "observed_early_min_N": 25.282455632207405,
+          "signed_contribution_interval": [
+            -0.005349510097228232,
+            -0.0020175402300528942
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.3494487510748643,
+            0.3689248682209278
+          ],
+          "grid_observations_N": [
+            37.23070628762025,
+            37.50372087151967,
+            37.91237038773247
+          ],
+          "observed_early_max_N": 37.91237038773247,
+          "observed_early_min_N": 37.23070628762025,
+          "signed_contribution_interval": [
+            0.2620865633061482,
+            0.27669365116569583
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.43798634356504534,
+            0.4716173431688292
+          ],
+          "grid_observations_N": [
+            40.32952202477659,
+            40.60384133572248,
+            41.50660701090902
+          ],
+          "observed_early_max_N": 41.50660701090902,
+          "observed_early_min_N": 40.32952202477659,
+          "signed_contribution_interval": [
+            -0.1179043357922073,
+            -0.10949658589126134
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.49491239690162114,
+            0.5005991451187817
+          ],
+          "grid_observations_N": [
+            42.32193389155674,
+            42.44960659689223,
+            42.52097007915736
+          ],
+          "observed_early_max_N": 42.52097007915736,
+          "observed_early_min_N": 42.32193389155674,
+          "signed_contribution_interval": [
+            -0.12514978627969542,
+            -0.12372809922540529
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_07"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.0005": -0.052501500851837385,
+        "0.001": -0.05449426915213465,
+        "0.002": -0.05154748138590024
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "damper",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        -0.05617467179163663,
+        -0.04897854831439467
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            18.54547120378335,
+            18.64212232189786,
+            18.83513025513416
+          ],
+          "observed_early_max_N": 18.83513025513416,
+          "observed_early_min_N": 18.54547120378335,
+          "signed_contribution_interval": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.02477143602775302,
+            0.03094102323540154
+          ],
+          "grid_observations_N": [
+            25.918531361491727,
+            25.867000260971356,
+            26.082935813239054
+          ],
+          "observed_early_max_N": 26.082935813239054,
+          "observed_early_min_N": 25.867000260971356,
+          "signed_contribution_interval": [
+            0.018578577020814765,
+            0.023205767426551154
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.006430044638667656,
+            0.011840038811488438
+          ],
+          "grid_observations_N": [
+            25.225051562353368,
+            25.29510974533939,
+            25.414401358402095
+          ],
+          "observed_early_max_N": 25.414401358402095,
+          "observed_early_min_N": 25.225051562353368,
+          "signed_contribution_interval": [
+            -0.0029600097028721095,
+            -0.001607511159666914
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.2823072183251156,
+            0.28717295643831714
+          ],
+          "grid_observations_N": [
+            34.88075264137905,
+            34.93508871887353,
+            35.0510534753411
+          ],
+          "observed_early_max_N": 35.0510534753411,
+          "observed_early_min_N": 34.88075264137905,
+          "signed_contribution_interval": [
+            -0.07179323910957928,
+            -0.0705768045812789
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_07"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.0005": -0.039458356747992696,
+        "0.001": -0.0399187254363183,
+        "0.002": -0.04413771329823951
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "stock",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        -0.04413771329823951,
+        -0.0383573672444667
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            17.605691869208947,
+            17.55971357609391,
+            17.532647747126873
+          ],
+          "observed_early_max_N": 17.605691869208947,
+          "observed_early_min_N": 17.532647747126873,
+          "signed_contribution_interval": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.2343845531869373,
+            0.24493433892630267
+          ],
+          "grid_observations_N": [
+            33.357597892036445,
+            33.203459361542805,
+            33.572701862420594
+          ],
+          "observed_early_max_N": 33.572701862420594,
+          "observed_early_min_N": 33.203459361542805,
+          "signed_contribution_interval": [
+            -0.06123358473157567,
+            -0.058596138296734324
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.1112747890090084,
+            0.11217983808422523
+          ],
+          "grid_observations_N": [
+            28.926294332947883,
+            28.914871713332463,
+            28.894617615315294
+          ],
+          "observed_early_max_N": 28.926294332947883,
+          "observed_early_min_N": 28.894617615315294,
+          "signed_contribution_interval": [
+            0.0834560917567563,
+            0.08413487856316892
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.2555844300436052,
+            0.2654408812936806
+          ],
+          "grid_observations_N": [
+            33.94545505152618,
+            34.129777339539146,
+            34.29043084527882
+          ],
+          "observed_early_max_N": 34.29043084527882,
+          "observed_early_min_N": 33.94545505152618,
+          "signed_contribution_interval": [
+            -0.06636022032342015,
+            -0.0638961075109013
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_08"
+    },
+    {
+      "actual_per_grid_budget_area_delta": {
+        "0.0005": 0.097206645819266,
+        "0.001": 0.09603374763004661,
+        "0.002": 0.09430068388639153
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "each_observed_grid_inside_enclosure": true,
+      "interpretation": "Observed min/max across the available solver grids only; not a mathematical solver-error or continuous-time bound.",
+      "mechanism": "damper",
+      "observed_cartesian_sensitivity_enclosure_area": [
+        0.09430068388639153,
+        0.097206645819266
+      ],
+      "per_action": [
+        {
+          "action_id": 0,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            17.62749412611141,
+            17.666252967573143,
+            17.65280174426772
+          ],
+          "observed_early_max_N": 17.666252967573143,
+          "observed_early_min_N": 17.62749412611141,
+          "signed_contribution_interval": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "action_id": 1,
+          "area_interval": [
+            0.004798829362056774,
+            0.010273537375062704
+          ],
+          "grid_observations_N": [
+            25.167959027671987,
+            25.25966089748868,
+            25.359573808127195
+          ],
+          "observed_early_max_N": 25.359573808127195,
+          "observed_early_min_N": 25.167959027671987,
+          "signed_contribution_interval": [
+            -0.002568384343765676,
+            -0.0011997073405141936
+          ]
+        },
+        {
+          "action_id": 2,
+          "area_interval": [
+            0.1291587576402096,
+            0.1312084708797069
+          ],
+          "grid_observations_N": [
+            29.59229648078974,
+            29.5681285218984,
+            29.520556517407336
+          ],
+          "observed_early_max_N": 29.59229648078974,
+          "observed_early_min_N": 29.520556517407336,
+          "signed_contribution_interval": [
+            0.0968690682301572,
+            0.09840635315978019
+          ]
+        },
+        {
+          "action_id": 3,
+          "area_interval": [
+            0.0,
+            0.0
+          ],
+          "grid_observations_N": [
+            21.650470861671536,
+            21.664937839734606,
+            21.697867039296273
+          ],
+          "observed_early_max_N": 21.697867039296273,
+          "observed_early_min_N": 21.650470861671536,
+          "signed_contribution_interval": [
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "scene": "wipe_time_scene_08"
+    }
+  ],
+  "design_sha256": "feb1ad04d590febf9d96ac8fd71c2a0831090d758f629e393b868759efe471ff",
+  "early_query_assumption": {
+    "quantized_observation_interval_N": "q\u00b10.5 N, clipped to [0,60]",
+    "selection": "optimistic minimum number of scalar early reads over all subsets; readings use observed values, so not a prospective policy guarantee",
+    "support_interpretation": "[0,60] spans the full clipped area-map output [0,1]; it is not a physical force bound, and observed pad peaks can exceed 60 N",
+    "unqueried_risk_area_equivalent_force_support_N": [
+      0,
+      60
+    ]
+  },
+  "early_scalar_quantization_N": 1.0,
+  "input_hashes_verified": 8,
+  "late_signature_and_early_sign_by_scene_grid": [
+    {
+      "damper_early_area_delta": -0.06936773968052999,
+      "damper_late_1N": [
+        10.0,
+        16.0,
+        22.0,
+        15.0
+      ],
+      "dt_s": 0.002,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_01",
+      "stock_early_area_delta": 0.0009138499618621954,
+      "stock_late_1N": [
+        10.0,
+        16.0,
+        22.0,
+        15.0
+      ]
+    },
+    {
+      "damper_early_area_delta": -0.0676411552694309,
+      "damper_late_1N": [
+        10.0,
+        16.0,
+        22.0,
+        15.0
+      ],
+      "dt_s": 0.001,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_01",
+      "stock_early_area_delta": 0.006792875560026862,
+      "stock_late_1N": [
+        10.0,
+        16.0,
+        22.0,
+        15.0
+      ]
+    },
+    {
+      "damper_early_area_delta": -0.06755382478859226,
+      "damper_late_1N": [
+        10.0,
+        16.0,
+        22.0,
+        15.0
+      ],
+      "dt_s": 0.0005,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_01",
+      "stock_early_area_delta": 0.00682709876462298,
+      "stock_late_1N": [
+        10.0,
+        16.0,
+        22.0,
+        15.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.3699793046479254,
+      "damper_late_1N": [
+        13.0,
+        18.0,
+        16.0,
+        26.0
+      ],
+      "dt_s": 0.002,
+      "opposite_strict_early_signs": false,
+      "same_quantized_late_signature": false,
+      "scene": "wipe_time_scene_02",
+      "stock_early_area_delta": 0.19833733895747097,
+      "stock_late_1N": [
+        13.0,
+        19.0,
+        16.0,
+        26.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.35845541311542517,
+      "damper_late_1N": [
+        13.0,
+        18.0,
+        16.0,
+        26.0
+      ],
+      "dt_s": 0.001,
+      "opposite_strict_early_signs": false,
+      "same_quantized_late_signature": false,
+      "scene": "wipe_time_scene_02",
+      "stock_early_area_delta": 0.2113661870892109,
+      "stock_late_1N": [
+        13.0,
+        19.0,
+        16.0,
+        26.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.25035887328683826,
+      "damper_late_1N": [
+        12.0,
+        17.0,
+        22.0,
+        15.0
+      ],
+      "dt_s": 0.002,
+      "opposite_strict_early_signs": false,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_03",
+      "stock_early_area_delta": 0.055784397205122085,
+      "stock_late_1N": [
+        12.0,
+        17.0,
+        22.0,
+        15.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.25157361061611344,
+      "damper_late_1N": [
+        12.0,
+        17.0,
+        22.0,
+        15.0
+      ],
+      "dt_s": 0.001,
+      "opposite_strict_early_signs": false,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_03",
+      "stock_early_area_delta": 0.04979297294660116,
+      "stock_late_1N": [
+        12.0,
+        17.0,
+        22.0,
+        15.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.2939228342865504,
+      "damper_late_1N": [
+        16.0,
+        21.0,
+        27.0,
+        19.0
+      ],
+      "dt_s": 0.002,
+      "opposite_strict_early_signs": false,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_04",
+      "stock_early_area_delta": 0.06835125362334853,
+      "stock_late_1N": [
+        16.0,
+        21.0,
+        27.0,
+        19.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.293130364452029,
+      "damper_late_1N": [
+        16.0,
+        21.0,
+        27.0,
+        19.0
+      ],
+      "dt_s": 0.001,
+      "opposite_strict_early_signs": false,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_04",
+      "stock_early_area_delta": 0.08475977770629575,
+      "stock_late_1N": [
+        16.0,
+        21.0,
+        27.0,
+        19.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.21397631179710044,
+      "damper_late_1N": [
+        19.0,
+        25.0,
+        32.0,
+        23.0
+      ],
+      "dt_s": 0.002,
+      "opposite_strict_early_signs": false,
+      "same_quantized_late_signature": false,
+      "scene": "wipe_time_scene_05",
+      "stock_early_area_delta": 0.12128268827093583,
+      "stock_late_1N": [
+        18.0,
+        24.0,
+        32.0,
+        22.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.22060527432598004,
+      "damper_late_1N": [
+        19.0,
+        25.0,
+        32.0,
+        23.0
+      ],
+      "dt_s": 0.001,
+      "opposite_strict_early_signs": false,
+      "same_quantized_late_signature": false,
+      "scene": "wipe_time_scene_05",
+      "stock_early_area_delta": 0.11954337843859153,
+      "stock_late_1N": [
+        18.0,
+        24.0,
+        32.0,
+        22.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.15657052623256684,
+      "damper_late_1N": [
+        14.0,
+        18.0,
+        22.0,
+        16.0
+      ],
+      "dt_s": 0.002,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": false,
+      "scene": "wipe_time_scene_06",
+      "stock_early_area_delta": -0.06645066450003179,
+      "stock_late_1N": [
+        14.0,
+        18.0,
+        23.0,
+        17.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.16099594666974335,
+      "damper_late_1N": [
+        14.0,
+        18.0,
+        22.0,
+        16.0
+      ],
+      "dt_s": 0.001,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": false,
+      "scene": "wipe_time_scene_06",
+      "stock_early_area_delta": -0.06558851288477305,
+      "stock_late_1N": [
+        14.0,
+        18.0,
+        23.0,
+        17.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.16195602654769525,
+      "damper_late_1N": [
+        14.0,
+        18.0,
+        22.0,
+        16.0
+      ],
+      "dt_s": 0.0005,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": false,
+      "scene": "wipe_time_scene_06",
+      "stock_early_area_delta": -0.061204989380728526,
+      "stock_late_1N": [
+        14.0,
+        18.0,
+        23.0,
+        17.0
+      ]
+    },
+    {
+      "damper_early_area_delta": -0.05154748138590024,
+      "damper_late_1N": [
+        10.0,
+        14.0,
+        14.0,
+        19.0
+      ],
+      "dt_s": 0.002,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_07",
+      "stock_early_area_delta": 0.028290018996564883,
+      "stock_late_1N": [
+        10.0,
+        14.0,
+        14.0,
+        19.0
+      ]
+    },
+    {
+      "damper_early_area_delta": -0.05449426915213465,
+      "damper_late_1N": [
+        10.0,
+        14.0,
+        14.0,
+        19.0
+      ],
+      "dt_s": 0.001,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_07",
+      "stock_early_area_delta": 0.02945659758103419,
+      "stock_late_1N": [
+        10.0,
+        14.0,
+        14.0,
+        19.0
+      ]
+    },
+    {
+      "damper_early_area_delta": -0.052501500851837385,
+      "damper_late_1N": [
+        10.0,
+        14.0,
+        14.0,
+        19.0
+      ],
+      "dt_s": 0.0005,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_07",
+      "stock_early_area_delta": 0.026844337959428696,
+      "stock_late_1N": [
+        10.0,
+        14.0,
+        14.0,
+        19.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.09430068388639153,
+      "damper_late_1N": [
+        12.0,
+        17.0,
+        21.0,
+        15.0
+      ],
+      "dt_s": 0.002,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_08",
+      "stock_early_area_delta": -0.04413771329823951,
+      "stock_late_1N": [
+        12.0,
+        17.0,
+        21.0,
+        15.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.09603374763004661,
+      "damper_late_1N": [
+        12.0,
+        17.0,
+        21.0,
+        15.0
+      ],
+      "dt_s": 0.001,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_08",
+      "stock_early_area_delta": -0.0399187254363183,
+      "stock_late_1N": [
+        12.0,
+        17.0,
+        21.0,
+        15.0
+      ]
+    },
+    {
+      "damper_early_area_delta": 0.097206645819266,
+      "damper_late_1N": [
+        12.0,
+        17.0,
+        21.0,
+        15.0
+      ],
+      "dt_s": 0.0005,
+      "opposite_strict_early_signs": true,
+      "same_quantized_late_signature": true,
+      "scene": "wipe_time_scene_08",
+      "stock_early_area_delta": -0.039458356747992696,
+      "stock_late_1N": [
+        12.0,
+        17.0,
+        21.0,
+        15.0
+      ]
+    }
+  ],
+  "late_signature_quantization_N": 1.0,
+  "outcomes_sha256": "d49e8d592ef155567b2439209cce7606c21892242a4c7eb49d761f0800277f27",
+  "previous_witness_independent_recheck": [
+    {
+      "scene": "wipe_time_scene_01",
+      "witness_verified": true,
+      "worlds": {
+        "damper": {
+          "all_early_reads_interval": [
+            -0.075,
+            -0.06785714285714285
+          ],
+          "best_case_query": {
+            "count": 2,
+            "interval": [
+              -0.575,
+              -0.06785714285714285
+            ],
+            "slots": [
+              1,
+              2
+            ]
+          },
+          "quantized_early_N": [
+            15.0,
+            24.0,
+            35.0,
+            22.0
+          ]
+        },
+        "stock": {
+          "all_early_reads_interval": [
+            -0.02500000000000001,
+            0.010714285714285718
+          ],
+          "best_case_query": null,
+          "quantized_early_N": [
+            22.0,
+            34.0,
+            43.0,
+            35.0
+          ]
+        }
+      }
+    },
+    {
+      "scene": "wipe_time_scene_07",
+      "witness_verified": true,
+      "worlds": {
+        "damper": {
+          "all_early_reads_interval": [
+            -0.06785714285714285,
+            -0.03571428571428571
+          ],
+          "best_case_query": {
+            "count": 2,
+            "interval": [
+              -0.5642857142857143,
+              -0.03571428571428571
+            ],
+            "slots": [
+              1,
+              3
+            ]
+          },
+          "quantized_early_N": [
+            19.0,
+            26.0,
+            25.0,
+            35.0
+          ]
+        },
+        "stock": {
+          "all_early_reads_interval": [
+            -2.7755575615628914e-17,
+            0.0428571428571429
+          ],
+          "best_case_query": null,
+          "quantized_early_N": [
+            26.0,
+            38.0,
+            42.0,
+            43.0
+          ]
+        }
+      }
+    },
+    {
+      "scene": "wipe_time_scene_08",
+      "witness_verified": true,
+      "worlds": {
+        "damper": {
+          "all_early_reads_interval": [
+            0.09285714285714285,
+            0.11785714285714285
+          ],
+          "best_case_query": {
+            "count": 4,
+            "interval": [
+              0.09285714285714285,
+              0.11785714285714285
+            ],
+            "slots": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "quantized_early_N": [
+            18.0,
+            25.0,
+            30.0,
+            22.0
+          ]
+        },
+        "stock": {
+          "all_early_reads_interval": [
+            -0.06071428571428569,
+            -0.02500000000000001
+          ],
+          "best_case_query": {
+            "count": 3,
+            "interval": [
+              -0.31071428571428567,
+              -0.02500000000000001
+            ],
+            "slots": [
+              1,
+              2,
+              3
+            ]
+          },
+          "quantized_early_N": [
+            18.0,
+            34.0,
+            29.0,
+            34.0
+          ]
+        }
+      }
+    }
+  ],
+  "refinement_rows_by_dt_s": {
+    "0.0005": 32,
+    "0.001": 192
+  },
+  "reset_action_groups": 32,
+  "resolution_grids_s": [
+    0.0005,
+    0.001
+  ],
+  "resolution_rows": 224,
+  "scalar_early_query_enumeration": [
+    {
+      "all_early_reads_interval": [
+        -0.02500000000000001,
+        0.010714285714285718
+      ],
+      "best_case_query": null,
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        22.0,
+        34.0,
+        43.0,
+        35.0
+      ],
+      "scene": "wipe_time_scene_01"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.075,
+        -0.06785714285714285
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          -0.575,
+          -0.06785714285714285
+        ],
+        "slots": [
+          1,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        15.0,
+        24.0,
+        35.0,
+        22.0
+      ],
+      "scene": "wipe_time_scene_01"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.02500000000000001,
+        0.010714285714285718
+      ],
+      "best_case_query": null,
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        22.0,
+        34.0,
+        43.0,
+        35.0
+      ],
+      "scene": "wipe_time_scene_01"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.06785714285714285,
+        -0.060714285714285714
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          -0.5678571428571428,
+          -0.060714285714285714
+        ],
+        "slots": [
+          1,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        15.0,
+        24.0,
+        34.0,
+        23.0
+      ],
+      "scene": "wipe_time_scene_01"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.017857142857142863,
+        0.017857142857142856
+      ],
+      "best_case_query": null,
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.0005,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        22.0,
+        34.0,
+        43.0,
+        34.0
+      ],
+      "scene": "wipe_time_scene_01"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.06785714285714285,
+        -0.060714285714285714
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          -0.5678571428571428,
+          -0.060714285714285714
+        ],
+        "slots": [
+          1,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.0005,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        15.0,
+        24.0,
+        34.0,
+        23.0
+      ],
+      "scene": "wipe_time_scene_01"
+    },
+    {
+      "all_early_reads_interval": [
+        0.1785714285714286,
+        0.22142857142857142
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.08571428571428574,
+          0.6142857142857142
+        ],
+        "slots": [
+          0,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        -0.25,
+        0.75
+      ],
+      "dt_s": 0.002,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        37.0,
+        54.0,
+        52.0,
+        57.0
+      ],
+      "scene": "wipe_time_scene_02"
+    },
+    {
+      "all_early_reads_interval": [
+        0.3357142857142857,
+        0.37857142857142856
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.021428571428571352,
+          0.5499999999999999
+        ],
+        "slots": [
+          0,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        -0.25,
+        0.75
+      ],
+      "dt_s": 0.002,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        28.0,
+        40.0,
+        35.0,
+        51.0
+      ],
+      "scene": "wipe_time_scene_02"
+    },
+    {
+      "all_early_reads_interval": [
+        0.1785714285714286,
+        0.22142857142857142
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.08571428571428574,
+          0.6142857142857142
+        ],
+        "slots": [
+          0,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        -0.25,
+        0.75
+      ],
+      "dt_s": 0.001,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        37.0,
+        54.0,
+        52.0,
+        57.0
+      ],
+      "scene": "wipe_time_scene_02"
+    },
+    {
+      "all_early_reads_interval": [
+        0.3357142857142857,
+        0.37857142857142856
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.021428571428571352,
+          0.5499999999999999
+        ],
+        "slots": [
+          0,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        -0.25,
+        0.75
+      ],
+      "dt_s": 0.001,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        28.0,
+        40.0,
+        35.0,
+        51.0
+      ],
+      "scene": "wipe_time_scene_02"
+    },
+    {
+      "all_early_reads_interval": [
+        0.02857142857142861,
+        0.07142857142857145
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.02857142857142861,
+          0.07142857142857145
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        30.0,
+        49.0,
+        45.0,
+        49.0
+      ],
+      "scene": "wipe_time_scene_03"
+    },
+    {
+      "all_early_reads_interval": [
+        0.23214285714285715,
+        0.2678571428571429
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          0.04285714285714287,
+          0.32142857142857145
+        ],
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        24.0,
+        36.0,
+        43.0,
+        33.0
+      ],
+      "scene": "wipe_time_scene_03"
+    },
+    {
+      "all_early_reads_interval": [
+        0.02857142857142861,
+        0.07142857142857145
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.02857142857142861,
+          0.07142857142857145
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        30.0,
+        49.0,
+        45.0,
+        49.0
+      ],
+      "scene": "wipe_time_scene_03"
+    },
+    {
+      "all_early_reads_interval": [
+        0.23214285714285715,
+        0.2678571428571429
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          0.04285714285714287,
+          0.32142857142857145
+        ],
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        24.0,
+        36.0,
+        43.0,
+        33.0
+      ],
+      "scene": "wipe_time_scene_03"
+    },
+    {
+      "all_early_reads_interval": [
+        0.050000000000000044,
+        0.09285714285714283
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.014285714285714346,
+          0.5428571428571428
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        38.0,
+        57.0,
+        54.0,
+        57.0
+      ],
+      "scene": "wipe_time_scene_04"
+    },
+    {
+      "all_early_reads_interval": [
+        0.2642857142857142,
+        0.30714285714285716
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          0.11785714285714277,
+          0.4035714285714286
+        ],
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        32.0,
+        42.0,
+        51.0,
+        39.0
+      ],
+      "scene": "wipe_time_scene_04"
+    },
+    {
+      "all_early_reads_interval": [
+        0.05714285714285716,
+        0.09999999999999995
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.014285714285714346,
+          0.5428571428571428
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        38.0,
+        56.0,
+        54.0,
+        57.0
+      ],
+      "scene": "wipe_time_scene_04"
+    },
+    {
+      "all_early_reads_interval": [
+        0.2642857142857142,
+        0.30714285714285716
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          0.11785714285714277,
+          0.4035714285714286
+        ],
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        32.0,
+        42.0,
+        51.0,
+        39.0
+      ],
+      "scene": "wipe_time_scene_04"
+    },
+    {
+      "all_early_reads_interval": [
+        0.11785714285714288,
+        0.125
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.11785714285714288,
+          0.625
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        43.0,
+        67.0,
+        62.0,
+        72.0
+      ],
+      "scene": "wipe_time_scene_05"
+    },
+    {
+      "all_early_reads_interval": [
+        0.1964285714285714,
+        0.21785714285714283
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.1392857142857143,
+          0.6464285714285715
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        40.0,
+        56.0,
+        62.0,
+        55.0
+      ],
+      "scene": "wipe_time_scene_05"
+    },
+    {
+      "all_early_reads_interval": [
+        0.11785714285714288,
+        0.125
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.11785714285714288,
+          0.625
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        43.0,
+        67.0,
+        62.0,
+        71.0
+      ],
+      "scene": "wipe_time_scene_05"
+    },
+    {
+      "all_early_reads_interval": [
+        0.20357142857142854,
+        0.22499999999999998
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          0.1392857142857143,
+          0.6464285714285715
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        40.0,
+        56.0,
+        62.0,
+        54.0
+      ],
+      "scene": "wipe_time_scene_05"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.08571428571428572,
+        -0.04285714285714287
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          -0.32499999999999996,
+          -0.03928571428571431
+        ],
+        "slots": [
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        26.0,
+        43.0,
+        35.0,
+        45.0
+      ],
+      "scene": "wipe_time_scene_06"
+    },
+    {
+      "all_early_reads_interval": [
+        0.1392857142857143,
+        0.175
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.1392857142857143,
+          0.175
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        23.0,
+        33.0,
+        37.0,
+        31.0
+      ],
+      "scene": "wipe_time_scene_06"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.08571428571428572,
+        -0.04285714285714287
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          -0.32499999999999996,
+          -0.03928571428571431
+        ],
+        "slots": [
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        26.0,
+        43.0,
+        35.0,
+        45.0
+      ],
+      "scene": "wipe_time_scene_06"
+    },
+    {
+      "all_early_reads_interval": [
+        0.1392857142857143,
+        0.175
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.1392857142857143,
+          0.175
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        23.0,
+        33.0,
+        37.0,
+        31.0
+      ],
+      "scene": "wipe_time_scene_06"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.07857142857142857,
+        -0.035714285714285726
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          -0.31785714285714284,
+          -0.03214285714285717
+        ],
+        "slots": [
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.0005,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        26.0,
+        43.0,
+        35.0,
+        44.0
+      ],
+      "scene": "wipe_time_scene_06"
+    },
+    {
+      "all_early_reads_interval": [
+        0.1392857142857143,
+        0.175
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.1392857142857143,
+          0.175
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.0005,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        23.0,
+        33.0,
+        37.0,
+        31.0
+      ],
+      "scene": "wipe_time_scene_06"
+    },
+    {
+      "all_early_reads_interval": [
+        -2.7755575615628914e-17,
+        0.0428571428571429
+      ],
+      "best_case_query": null,
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        26.0,
+        38.0,
+        42.0,
+        43.0
+      ],
+      "scene": "wipe_time_scene_07"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.06785714285714285,
+        -0.03571428571428571
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          -0.5642857142857143,
+          -0.03571428571428571
+        ],
+        "slots": [
+          1,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        19.0,
+        26.0,
+        25.0,
+        35.0
+      ],
+      "scene": "wipe_time_scene_07"
+    },
+    {
+      "all_early_reads_interval": [
+        0.021428571428571436,
+        0.06071428571428575
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.021428571428571436,
+          0.06071428571428575
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        25.0,
+        38.0,
+        41.0,
+        42.0
+      ],
+      "scene": "wipe_time_scene_07"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.06785714285714285,
+        -0.03571428571428571
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          -0.5642857142857143,
+          -0.03571428571428571
+        ],
+        "slots": [
+          1,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        19.0,
+        26.0,
+        25.0,
+        35.0
+      ],
+      "scene": "wipe_time_scene_07"
+    },
+    {
+      "all_early_reads_interval": [
+        0.007142857142857173,
+        0.0464285714285714
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.007142857142857173,
+          0.0464285714285714
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.0005,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        25.0,
+        37.0,
+        40.0,
+        42.0
+      ],
+      "scene": "wipe_time_scene_07"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.06785714285714285,
+        -0.03571428571428571
+      ],
+      "best_case_query": {
+        "count": 2,
+        "interval": [
+          -0.5642857142857143,
+          -0.03571428571428571
+        ],
+        "slots": [
+          1,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "dt_s": 0.0005,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        19.0,
+        26.0,
+        25.0,
+        35.0
+      ],
+      "scene": "wipe_time_scene_07"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.06071428571428569,
+        -0.02500000000000001
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          -0.31071428571428567,
+          -0.02500000000000001
+        ],
+        "slots": [
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        18.0,
+        34.0,
+        29.0,
+        34.0
+      ],
+      "scene": "wipe_time_scene_08"
+    },
+    {
+      "all_early_reads_interval": [
+        0.09285714285714285,
+        0.11785714285714285
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.09285714285714285,
+          0.11785714285714285
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.002,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        18.0,
+        25.0,
+        30.0,
+        22.0
+      ],
+      "scene": "wipe_time_scene_08"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.053571428571428555,
+        -0.017857142857142863
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          -0.30357142857142855,
+          -0.017857142857142863
+        ],
+        "slots": [
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        18.0,
+        33.0,
+        29.0,
+        34.0
+      ],
+      "scene": "wipe_time_scene_08"
+    },
+    {
+      "all_early_reads_interval": [
+        0.09285714285714285,
+        0.11785714285714285
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.09285714285714285,
+          0.11785714285714285
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.001,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        18.0,
+        25.0,
+        30.0,
+        22.0
+      ],
+      "scene": "wipe_time_scene_08"
+    },
+    {
+      "all_early_reads_interval": [
+        -0.053571428571428555,
+        -0.017857142857142863
+      ],
+      "best_case_query": {
+        "count": 3,
+        "interval": [
+          -0.30357142857142855,
+          -0.017857142857142863
+        ],
+        "slots": [
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.0005,
+      "mechanism": "stock",
+      "quantized_early_N": [
+        18.0,
+        33.0,
+        29.0,
+        34.0
+      ],
+      "scene": "wipe_time_scene_08"
+    },
+    {
+      "all_early_reads_interval": [
+        0.09285714285714285,
+        0.11785714285714285
+      ],
+      "best_case_query": {
+        "count": 4,
+        "interval": [
+          0.09285714285714285,
+          0.11785714285714285
+        ],
+        "slots": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "dt_s": 0.0005,
+      "mechanism": "damper",
+      "quantized_early_N": [
+        18.0,
+        25.0,
+        30.0,
+        22.0
+      ],
+      "scene": "wipe_time_scene_08"
+    }
+  ],
+  "sensitivity_limit": "Cartesian product of observed per-action min/max across available grids; empirical numerical sensitivity enclosure, not a rigorous numerical integration-error bound.",
+  "status": "independent Wipe resolution audit passed",
+  "trace_files_checked": 896,
+  "two_ms_control_rows_exactly_reproduced": 6
+}

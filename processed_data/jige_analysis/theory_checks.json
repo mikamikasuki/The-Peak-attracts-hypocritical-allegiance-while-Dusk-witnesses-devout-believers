@@ -1,0 +1,293 @@
+{
+ "closed_form": {
+  "true": 999
+ },
+ "monotone": {
+  "contrasts": 21420,
+  "reversals": 468,
+  "reversal_with_required_nonmonotone": 468
+ },
+ "flip": {
+  "menus": 765,
+  "agree_with_task_majority": 740,
+  "unanimous_tasks": 35,
+  "tasks": 48
+ },
+ "sweep": {
+  "box": {
+   "0.25": {
+    "0.0|exact": 1528,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1529,
+    "0.01|exact": 1507,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1517,
+    "0.045|exact": 1507,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1519
+   },
+   "0.5": {
+    "0.0|exact": 1523,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1526,
+    "0.01|exact": 1489,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1505,
+    "0.045|exact": 1490,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1509
+   },
+   "1": {
+    "0.0|exact": 1504,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1509,
+    "0.01|exact": 1454,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1473,
+    "0.045|exact": 1458,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1483
+   },
+   "2": {
+    "0.0|exact": 1464,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1474,
+    "0.01|exact": 1365,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1410,
+    "0.045|exact": 1386,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1435
+   },
+   "4": {
+    "0.0|exact": 1399,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1418,
+    "0.01|exact": 1251,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1314,
+    "0.045|exact": 1285,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1377
+   },
+   "8": {
+    "0.0|exact": 1253,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1309,
+    "0.01|exact": 1078,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1170,
+    "0.045|exact": 1124,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1265
+   },
+   "16": {
+    "0.0|exact": 1011,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1168,
+    "0.01|exact": 844,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1019,
+    "0.045|exact": 886,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1132
+   },
+   "32": {
+    "0.0|exact": 838,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1079,
+    "0.01|exact": 614,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 800,
+    "0.045|exact": 690,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 901
+   }
+  },
+  "window": {
+   "0.25": {
+    "0.0|exact": 1529,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1529,
+    "0.01|exact": 1510,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1519,
+    "0.045|exact": 1510,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1521
+   },
+   "0.5": {
+    "0.0|exact": 1528,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1529,
+    "0.01|exact": 1500,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1511,
+    "0.045|exact": 1501,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1515
+   },
+   "1": {
+    "0.0|exact": 1523,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1525,
+    "0.01|exact": 1488,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1503,
+    "0.045|exact": 1491,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1508
+   },
+   "2": {
+    "0.0|exact": 1479,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1492,
+    "0.01|exact": 1403,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1439,
+    "0.045|exact": 1424,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1461
+   },
+   "4": {
+    "0.0|exact": 1442,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1457,
+    "0.01|exact": 1315,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1368,
+    "0.045|exact": 1351,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1414
+   },
+   "8": {
+    "0.0|exact": 1373,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1406,
+    "0.01|exact": 1191,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1264,
+    "0.045|exact": 1237,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1330
+   },
+   "16": {
+    "0.0|exact": 1150,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1259,
+    "0.01|exact": 978,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1131,
+    "0.045|exact": 1038,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1213
+   },
+   "32": {
+    "0.0|exact": 953,
+    "0.0|wrong": 0,
+    "0.0|selected_optimal": 1189,
+    "0.01|exact": 796,
+    "0.01|wrong": 0,
+    "0.01|selected_optimal": 1017,
+    "0.045|exact": 877,
+    "0.045|wrong": 0,
+    "0.045|selected_optimal": 1108
+   }
+  }
+ },
+ "dip": {
+  "general": {
+   "0.0|0.25": 1529,
+   "0.01|0.25": 1510,
+   "0.0|0.5": 1528,
+   "0.01|0.5": 1500,
+   "0.0|1": 1523,
+   "0.01|1": 1488,
+   "0.0|2": 1479,
+   "0.01|2": 1403,
+   "0.0|4": 1442,
+   "0.01|4": 1315,
+   "0.0|8": 1373,
+   "0.01|8": 1191,
+   "0.0|16": 1150,
+   "0.01|16": 978,
+   "0.0|32": 953,
+   "0.01|32": 796
+  },
+  "window|0.25": {
+   "top_sure_pass": 999,
+   "top_sure_pass_and_t_pinned": 981,
+   "certified_0.01_given_top_sure": 981
+  },
+  "window|0.5": {
+   "top_sure_pass": 999,
+   "top_sure_pass_and_t_pinned": 972,
+   "certified_0.01_given_top_sure": 972
+  },
+  "window|1": {
+   "top_sure_pass": 996,
+   "top_sure_pass_and_t_pinned": 962,
+   "certified_0.01_given_top_sure": 962
+  },
+  "window|2": {
+   "top_sure_pass": 969,
+   "top_sure_pass_and_t_pinned": 899,
+   "certified_0.01_given_top_sure": 899
+  },
+  "window|4": {
+   "top_sure_pass": 968,
+   "top_sure_pass_and_t_pinned": 855,
+   "certified_0.01_given_top_sure": 855
+  },
+  "window|8": {
+   "top_sure_pass": 939,
+   "top_sure_pass_and_t_pinned": 773,
+   "certified_0.01_given_top_sure": 773
+  },
+  "window|16": {
+   "top_sure_pass": 828,
+   "top_sure_pass_and_t_pinned": 687,
+   "certified_0.01_given_top_sure": 687
+  },
+  "window|32": {
+   "top_sure_pass": 686,
+   "top_sure_pass_and_t_pinned": 573,
+   "certified_0.01_given_top_sure": 573
+  }
+ },
+ "window_consistency": {
+  "true": 1530
+ },
+ "corner": {
+  "true": 12240
+ },
+ "per_decision_monotone": {
+  "box": 4590,
+  "window": 4590,
+  "decisions": 4590
+ },
+ "coarsest_sufficient": {
+  "box": {
+   "32": 690,
+   "16": 196,
+   "8": 238,
+   "0.5": 32,
+   "4": 161,
+   "1": 72,
+   "0.25": 17,
+   "None": 23,
+   "2": 101
+  },
+  "window": {
+   "32": 877,
+   "8": 199,
+   "16": 161,
+   "0.5": 10,
+   "4": 114,
+   "2": 73,
+   "1": 67,
+   "None": 20,
+   "0.25": 9
+  }
+ }
+}

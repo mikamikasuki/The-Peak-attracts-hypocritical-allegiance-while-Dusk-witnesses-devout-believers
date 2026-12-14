@@ -1,0 +1,40 @@
+{
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "slots": [
+    "progressive_01",
+    "progressive_02",
+    "progressive_03",
+    "progressive_04",
+    "progressive_05",
+    "progressive_06",
+    "progressive_07",
+    "progressive_08",
+    "progressive_09",
+    "progressive_10",
+    "progressive_11",
+    "progressive_12"
+  ],
+  "frozenAt": "2026-12-11T11:32:27.792Z",
+  "sha256": {
+    "candidate_generators/direct_force_e9_v2/transport.generated.mjs": "9f3a46da2c8a90b13f5382b7dd960dfdf34d311fba9602bb9556aa168bab68f2",
+    "execution_harnesses/build_b57_bundle_collector.mjs": "bbc85dd9648dfe3a79282dcf0c98a8847a60b41b41c14dcffff0a1beac2ee44f",
+    "execution_harnesses/native_b57_bundle.generated.mjs": "2ca6cfa6e607a6ac689e172dbb39f0ca188448b748d187ca480f9daebdca5e2c",
+    "execution_harnesses/native_fixed_panel.mjs": "640694c38a9000e375ef52bc067324eba713a5a4a44511268b5f49ec0b114d66",
+    "simulators/progressive_contact_switch/collection_spec.json": "af441e5e69b9d2f4787a2f47459b935359e01aa86af431ef289cabbec479e4f4",
+    "simulators/progressive_contact_switch/instructions.txt": "5613e9ce8951f6d55f4983a6a83af20f07454bce4d4b1aafe87992436e44d39b",
+    "simulators/progressive_contact_switch/prompts/progressive_01.txt": "180ad4daa66838e88281883f3c47f760c9bb2d8611d5eba8adc8dcf3f3b42b1b",
+    "simulators/progressive_contact_switch/prompts/progressive_02.txt": "87cd88dd634606e3681fb82513b0b8df520bc9eb950f4c52dd416ccd0582e97b",
+    "simulators/progressive_contact_switch/prompts/progressive_03.txt": "05d690e8dc1530164fe9d59b8329522168ca67a437d5d4a1205d7a6f1eaf569f",
+    "simulators/progressive_contact_switch/prompts/progressive_04.txt": "6f456917f4aad96eb749d0b5ea186cff4e5f0f2cacb0389c30ddbece5a4ea41c",
+    "simulators/progressive_contact_switch/prompts/progressive_05.txt": "6b2b415a42c91ba35c0ce7adc895fb00055e857e5f7cad05a987502ad285bdf4",
+    "simulators/progressive_contact_switch/prompts/progressive_06.txt": "da81adcae6661a84463efa59d690113f9b9ffaa7fd6fda97a21c91cef1749541",
+    "simulators/progressive_contact_switch/prompts/progressive_07.txt": "1ac0a4eb126ac6f35fc78e22622a88305ae8b23f232a209e68f094ddc0affe84",
+    "simulators/progressive_contact_switch/prompts/progressive_08.txt": "fd4c2a4ca8a3ee7a07684c91a6a62178125b18d74aa6cdc47bebd4c159d6d281",
+    "simulators/progressive_contact_switch/prompts/progressive_09.txt": "552084d61870e5277679674e421ef201a2b6c27fafee2c35d1f508e88a181215",
+    "simulators/progressive_contact_switch/prompts/progressive_10.txt": "bd0c8f0e2338343365b5ec064e3f6146fa9bdd217716e083d37ceed8f840445b",
+    "simulators/progressive_contact_switch/prompts/progressive_11.txt": "8c6e9a39b712489e628d55b4ff405838d5e0c2d00f294727616f9b4073a58f1a",
+    "simulators/progressive_contact_switch/prompts/progressive_12.txt": "e07211ee9de318ba0774048ff7831a6c2c0ae6660a7dbe42af91f34a03b1710b",
+    "simulators/progressive_contact_switch/public.json": "7374ce7579b039a71e31e20bc34c10f6eec0a168cabac8ecd977c6a3aa9a15e7"
+  }
+}

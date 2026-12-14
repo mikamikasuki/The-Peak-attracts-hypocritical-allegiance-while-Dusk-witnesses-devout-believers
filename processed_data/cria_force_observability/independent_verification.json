@@ -1,0 +1,42 @@
+{
+  "status": "independent verification passed",
+  "source_files": 114,
+  "source_bytes": 26662637,
+  "tasks": {
+    "insert/insert_ni": {
+      "calibration_episodes": 12,
+      "heldout_episodes": 24,
+      "calibration_frames": 6164,
+      "heldout_frames": 17070,
+      "heldout_frame_opportunities": 1044,
+      "point_sample_missed_frames": 34,
+      "heldout_episodes_with_any_missed_frame": 13
+    },
+    "press/press_switch1": {
+      "calibration_episodes": 12,
+      "heldout_episodes": 24,
+      "calibration_frames": 4688,
+      "heldout_frames": 8873,
+      "heldout_frame_opportunities": 907,
+      "point_sample_missed_frames": 56,
+      "heldout_episodes_with_any_missed_frame": 21
+    },
+    "wipe/wipe_board": {
+      "calibration_episodes": 12,
+      "heldout_episodes": 24,
+      "calibration_frames": 7309,
+      "heldout_frames": 14736,
+      "heldout_frame_opportunities": 346,
+      "point_sample_missed_frames": 14,
+      "heldout_episodes_with_any_missed_frame": 5
+    }
+  },
+  "episodes_by_recorded_source_id": {
+    "0": 78,
+    "1": 30
+  },
+  "episodes_by_recorded_episode_label": {
+    "0": 53,
+    "1": 55
+  }
+}

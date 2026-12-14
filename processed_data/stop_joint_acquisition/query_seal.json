@@ -1,0 +1,3656 @@
+{
+  "time": "2026-12-11T11:22:13.384596+00:00",
+  "files": {
+    "processed_data/stop_joint_acquisition/masked.json": "412e612df700b2d81ace2086ea6cd427c29452ebf8b6f183e346c2b90a1944af",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_01.jsonl": "37c21cf62652ff819bddabb0a2af55642192fc68620393c061e5954020df0ce7",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_02.jsonl": "60a2c7ea25d38737261ca1853a6fa705ecee4533be18ac8e15626d7fcb18665e",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_03.jsonl": "eb4719a23ff0baa720cae56b43b3f9fef4eeeda851764f5308d3771f919dbe41",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_04.jsonl": "814153e49b2c91af3eb2bbb0156f67e569f1a05a41f46c935bc9ebf9db6f53d7",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_05.jsonl": "3ff5d55019cd27551445fa8ea5a65ee8d46085fe0e087eefea6575dc514df725",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_06.jsonl": "ef8a8a53c3337a6942f6e361f90539db7ba78929ca8a1b9676dadec33f6d627f",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_07.jsonl": "2d05ee216e7ff4f9eb62f3ceae73b5caa5d4e54fde3c94ec96002abf7b950205",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_08.jsonl": "dfa564eaefc62f063957a299e9ec62f834149dfb837a6f0b9eb18e30f76a5350",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_09.jsonl": "ff11163395b61a190c2e6e82d19d62ad8b5ad8a1ac1ffc74c3fc87e80e872de9",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_10.jsonl": "b3b202827d795c7848323d2e3cb7947a8e3991f8fa6eed1ece0df469cdbf942f",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_11.jsonl": "e3ff9cdd8d0de20ddf020b0cb6d3d6328452f5ad8c1bfeb74f284f87da207ebc",
+    "processed_data/stop_joint_acquisition/queries/joint_stop_12.jsonl": "66a21c27600bb9601fda9d5ceb6c014b08934e185f7fa300f1b5f5a058409b9c"
+  },
+  "rows": [
+    {
+      "scene": "joint_stop_01",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.926729412914245,
+            7.270058611332034
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.464836409761798,
+            5.846120167186936
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -8.464836409761798,
+            3.7389898777983683
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -8.382422808116846,
+            1.8576388020908627
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -7.157259428717595,
+            1.1790780978129467
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.24931849261520547,
+              "equal_to": null
+            },
+            {
+              "value": 0.24931847368879242,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.2985137616722841,
+              "equal_to": null
+            },
+            {
+              "value": 0.29851357066585904,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "readings": [
+            {
+              "value": 0.2816407101132534,
+              "equal_to": null
+            },
+            {
+              "value": 0.28164043477141987,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.24631289118092783,
+              "equal_to": null
+            },
+            {
+              "value": 0.24631258589670807,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_01",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.926729412914245,
+            7.270058611332034
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.464836409761798,
+            5.846120167186936
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -8.464836409761798,
+            3.7389898777983683
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -8.382422808116846,
+            1.8576388020908627
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -7.157259428717595,
+            1.1790780978129467
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.24931849261520547,
+              "equal_to": null
+            },
+            {
+              "value": 0.24931847368879242,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.2985137616722841,
+              "equal_to": null
+            },
+            {
+              "value": 0.29851357066585904,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "readings": [
+            {
+              "value": 0.2816407101132534,
+              "equal_to": null
+            },
+            {
+              "value": 0.28164043477141987,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.24631289118092783,
+              "equal_to": null
+            },
+            {
+              "value": 0.24631258589670807,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_01",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.926729412914245,
+            7.270058611332034
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.464836409761798,
+            5.846120167186936
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -8.464836409761798,
+            3.7389898777983683
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -8.382422808116846,
+            1.8576388020908627
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -7.157259428717595,
+            1.1790780978129467
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.24931849261520547,
+              "equal_to": null
+            },
+            {
+              "value": 0.24931847368879242,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.2985137616722841,
+              "equal_to": null
+            },
+            {
+              "value": 0.29851357066585904,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "readings": [
+            {
+              "value": 0.2816407101132534,
+              "equal_to": null
+            },
+            {
+              "value": 0.28164043477141987,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.24631289118092783,
+              "equal_to": null
+            },
+            {
+              "value": 0.24631258589670807,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_02",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -9.037742612240237,
+            7.215400872021121
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.796811645767252,
+            4.4742840401586665
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.455146687890816,
+            2.9907124708082353
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.470534712668949,
+            2.0204166109847463
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.6417547984378102,
+            1.039624537538019
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.2839725522682161,
+              "equal_to": null
+            },
+            {
+              "value": 0.28397251122647466,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.267157468486938,
+              "equal_to": null
+            },
+            {
+              "value": 0.26715732410408105,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.27061289936423627,
+              "equal_to": null
+            },
+            {
+              "value": 0.27061273705667127,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.2417909677418187,
+              "equal_to": null
+            },
+            {
+              "value": 0.24179071794154733,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_02",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -9.037742612240237,
+            7.215400872021121
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.796811645767252,
+            4.4742840401586665
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.455146687890816,
+            2.9907124708082353
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.470534712668949,
+            2.0204166109847463
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.6417547984378102,
+            1.039624537538019
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.2839725522682161,
+              "equal_to": null
+            },
+            {
+              "value": 0.28397251122647466,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.267157468486938,
+              "equal_to": null
+            },
+            {
+              "value": 0.26715732410408105,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.27061289936423627,
+              "equal_to": null
+            },
+            {
+              "value": 0.27061273705667127,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.2417909677418187,
+              "equal_to": null
+            },
+            {
+              "value": 0.24179071794154733,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_02",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -9.037742612240237,
+            7.215400872021121
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.796811645767252,
+            4.4742840401586665
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.455146687890816,
+            2.9907124708082353
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.470534712668949,
+            2.0204166109847463
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.6417547984378102,
+            1.039624537538019
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.2839725522682161,
+              "equal_to": null
+            },
+            {
+              "value": 0.28397251122647466,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.267157468486938,
+              "equal_to": null
+            },
+            {
+              "value": 0.26715732410408105,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.27061289936423627,
+              "equal_to": null
+            },
+            {
+              "value": 0.27061273705667127,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.2417909677418187,
+              "equal_to": null
+            },
+            {
+              "value": 0.24179071794154733,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_03",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.5103066585033,
+            10.417496521881578
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.498132917045524,
+            8.18943774472083
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.410644305037835,
+            5.058483338150082
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.649668554027716,
+            4.039741138869896
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.8958488483580145,
+            3.0141830824323335
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.2543025878845376,
+              "equal_to": null
+            },
+            {
+              "value": 0.25430261006833776,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.24802325960593669,
+              "equal_to": null
+            },
+            {
+              "value": 0.2480232782978378,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.2470710613603271,
+              "equal_to": null
+            },
+            {
+              "value": 0.24707101923124453,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.2354608399481228,
+              "equal_to": null
+            },
+            {
+              "value": 0.23546072498144238,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_03",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.5103066585033,
+            10.417496521881578
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.498132917045524,
+            8.18943774472083
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.410644305037835,
+            5.058483338150082
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.649668554027716,
+            4.039741138869896
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.8958488483580145,
+            3.0141830824323335
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.2543025878845376,
+              "equal_to": null
+            },
+            {
+              "value": 0.25430261006833776,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.24802325960593669,
+              "equal_to": null
+            },
+            {
+              "value": 0.2480232782978378,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.2470710613603271,
+              "equal_to": null
+            },
+            {
+              "value": 0.24707101923124453,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.2354608399481228,
+              "equal_to": null
+            },
+            {
+              "value": 0.23546072498144238,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_03",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.5103066585033,
+            10.417496521881578
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.498132917045524,
+            8.18943774472083
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.410644305037835,
+            5.058483338150082
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.649668554027716,
+            4.039741138869896
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.8958488483580145,
+            3.0141830824323335
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.2543025878845376,
+              "equal_to": null
+            },
+            {
+              "value": 0.25430261006833776,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.24802325960593669,
+              "equal_to": null
+            },
+            {
+              "value": 0.2480232782978378,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.2470710613603271,
+              "equal_to": null
+            },
+            {
+              "value": 0.24707101923124453,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.2354608399481228,
+              "equal_to": null
+            },
+            {
+              "value": 0.23546072498144238,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_04",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.265242258442091,
+            3.442347734007825
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.082702892126742,
+            2.9536498682630263
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -6.646359557913187,
+            2.2943390720130914
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -5.461711780943424,
+            1.6346996668809473
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.515489818777598,
+            1.069536694349229
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.27717961707404165,
+              "equal_to": null
+            },
+            {
+              "value": 0.27717905725941505,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.31397654089000154,
+              "equal_to": null
+            },
+            {
+              "value": 0.31397175427642854,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "readings": [
+            {
+              "value": 0.2938542766056854,
+              "equal_to": null
+            },
+            {
+              "value": 0.293850825128792,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "readings": [
+            {
+              "value": 0.3232495336696181,
+              "equal_to": null
+            },
+            {
+              "value": 0.3232488803010741,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_04",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.265242258442091,
+            3.442347734007825
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.082702892126742,
+            2.9536498682630263
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -6.646359557913187,
+            2.2943390720130914
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -5.461711780943424,
+            1.6346996668809473
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.515489818777598,
+            1.069536694349229
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.27717961707404165,
+              "equal_to": null
+            },
+            {
+              "value": 0.27717905725941505,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.31397654089000154,
+              "equal_to": null
+            },
+            {
+              "value": 0.31397175427642854,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "readings": [
+            {
+              "value": 0.2938542766056854,
+              "equal_to": null
+            },
+            {
+              "value": 0.293850825128792,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "readings": [
+            {
+              "value": 0.3232495336696181,
+              "equal_to": null
+            },
+            {
+              "value": 0.3232488803010741,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_04",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.265242258442091,
+            3.442347734007825
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.082702892126742,
+            2.9536498682630263
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -6.646359557913187,
+            2.2943390720130914
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -5.461711780943424,
+            1.6346996668809473
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.434527212144027,
+            1.6184457416937579
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.27717961707404165,
+              "equal_to": null
+            },
+            {
+              "value": 0.27717905725941505,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.31397654089000154,
+              "equal_to": null
+            },
+            {
+              "value": 0.31397175427642854,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "readings": [
+            {
+              "value": 0.2938542766056854,
+              "equal_to": null
+            },
+            {
+              "value": 0.293850825128792,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.25799504710224624,
+              "equal_to": null
+            },
+            {
+              "value": 0.25799190940220135,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_05",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -11.040492461350127,
+            12.095564206775354
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.286235882526212,
+            8.506450774816859
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -6.253535045869276,
+            5.349148721493145
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.518575985341497,
+            4.434040643247373
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.0124585508652566,
+            3.32713860026486
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.3096755941263548,
+              "equal_to": null
+            },
+            {
+              "value": 0.3096755612607948,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.3251384261723045,
+              "equal_to": null
+            },
+            {
+              "value": 0.32513764702590536,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.30782843519296565,
+              "equal_to": null
+            },
+            {
+              "value": 0.3078259018733529,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.31052453022501164,
+              "equal_to": null
+            },
+            {
+              "value": 0.3105244567784529,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_05",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -11.040492461350127,
+            12.095564206775354
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.286235882526212,
+            8.506450774816859
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -6.253535045869276,
+            5.349148721493145
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.518575985341497,
+            4.434040643247373
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.0124585508652566,
+            3.32713860026486
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.3096755941263548,
+              "equal_to": null
+            },
+            {
+              "value": 0.3096755612607948,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.3251384261723045,
+              "equal_to": null
+            },
+            {
+              "value": 0.32513764702590536,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.30782843519296565,
+              "equal_to": null
+            },
+            {
+              "value": 0.3078259018733529,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.31052453022501164,
+              "equal_to": null
+            },
+            {
+              "value": 0.3105244567784529,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_05",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -11.040492461350127,
+            12.095564206775354
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.286235882526212,
+            8.506450774816859
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -6.253535045869276,
+            5.349148721493145
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.747417611393034,
+            4.242246678510631
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.0124585508652566,
+            3.32713860026486
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.3096755941263548,
+              "equal_to": null
+            },
+            {
+              "value": 0.3096755612607948,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.3251384261723045,
+              "equal_to": null
+            },
+            {
+              "value": 0.32513764702590536,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.31052453022501164,
+              "equal_to": null
+            },
+            {
+              "value": 0.3105244567784529,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.30782843519296565,
+              "equal_to": null
+            },
+            {
+              "value": 0.3078259018733529,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_06",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -9.861770057367606,
+            12.267712166986033
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.371481015866126,
+            9.110946248845575
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -4.404133765924337,
+            7.057226554960752
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -3.360730319092731,
+            6.241443607162651
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -2.516904476192121,
+            5.306149997757973
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.2501458726548763,
+              "equal_to": null
+            },
+            {
+              "value": 0.25014281085492873,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.23639622283305328,
+              "equal_to": null
+            },
+            {
+              "value": 0.236394070527939,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.23710595173980006,
+              "equal_to": null
+            },
+            {
+              "value": 0.23710470373771234,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "readings": [
+            {
+              "value": 0.25514825105017974,
+              "equal_to": null
+            },
+            {
+              "value": 0.25514817977038534,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_06",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -9.861770057367606,
+            12.267712166986033
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.371481015866126,
+            9.110946248845575
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -4.404133765924337,
+            7.057226554960752
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -3.360730319092731,
+            6.241443607162651
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -2.516904476192121,
+            5.306149997757973
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.2501458726548763,
+              "equal_to": null
+            },
+            {
+              "value": 0.25014281085492873,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.23639622283305328,
+              "equal_to": null
+            },
+            {
+              "value": 0.236394070527939,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.23710595173980006,
+              "equal_to": null
+            },
+            {
+              "value": 0.23710470373771234,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "readings": [
+            {
+              "value": 0.25514825105017974,
+              "equal_to": null
+            },
+            {
+              "value": 0.25514817977038534,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_06",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -9.861770057367606,
+            12.267712166986033
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.371481015866126,
+            9.110946248845575
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -4.404133765924337,
+            7.057226554960752
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -3.360730319092731,
+            6.241443607162651
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -2.516904476192121,
+            5.306149997757973
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.2501458726548763,
+              "equal_to": null
+            },
+            {
+              "value": 0.25014281085492873,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.23639622283305328,
+              "equal_to": null
+            },
+            {
+              "value": 0.236394070527939,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.23710595173980006,
+              "equal_to": null
+            },
+            {
+              "value": 0.23710470373771234,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "readings": [
+            {
+              "value": 0.25514825105017974,
+              "equal_to": null
+            },
+            {
+              "value": 0.25514817977038534,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_07",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -11.234592370574955,
+            8.35443520455222
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.429149362024594,
+            7.156142387734192
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.439878413143737,
+            6.693975845397302
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -5.078933064141225,
+            4.6910953083508815
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.37207674166011,
+            3.809118787847904
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 13,
+          "readings": [
+            {
+              "value": 0.18087816836459708,
+              "equal_to": null
+            },
+            {
+              "value": 0.18087803380526482,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.17410932416638283,
+              "equal_to": null
+            },
+            {
+              "value": 0.1741086536746166,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.15438903723753786,
+              "equal_to": null
+            },
+            {
+              "value": 0.1543867577409216,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "readings": [
+            {
+              "value": 0.18730382919658356,
+              "equal_to": null
+            },
+            {
+              "value": 0.18730217737541624,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_07",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -11.234592370574955,
+            8.35443520455222
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.429149362024594,
+            7.156142387734192
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.439878413143737,
+            6.693975845397302
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -5.078933064141225,
+            4.6910953083508815
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.37207674166011,
+            3.809118787847904
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 13,
+          "readings": [
+            {
+              "value": 0.18087816836459708,
+              "equal_to": null
+            },
+            {
+              "value": 0.18087803380526482,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.17410932416638283,
+              "equal_to": null
+            },
+            {
+              "value": 0.1741086536746166,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.15438903723753786,
+              "equal_to": null
+            },
+            {
+              "value": 0.1543867577409216,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "readings": [
+            {
+              "value": 0.18730382919658356,
+              "equal_to": null
+            },
+            {
+              "value": 0.18730217737541624,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_07",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -11.234592370574955,
+            8.35443520455222
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.245321421694097,
+            7.566201884509248
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.439878413143737,
+            6.693975845397302
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -5.078933064141225,
+            4.6910953083508815
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.37207674166011,
+            3.809118787847904
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.17410932416638283,
+              "equal_to": null
+            },
+            {
+              "value": 0.1741086536746166,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "readings": [
+            {
+              "value": 0.18087816836459708,
+              "equal_to": null
+            },
+            {
+              "value": 0.18087803380526482,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.15438903723753786,
+              "equal_to": null
+            },
+            {
+              "value": 0.1543867577409216,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "readings": [
+            {
+              "value": 0.18730382919658356,
+              "equal_to": null
+            },
+            {
+              "value": 0.18730217737541624,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_08",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -13.752235593998721,
+            9.78797798409805
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -11.039461474520628,
+            7.152093624248325
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -11.039461474520628,
+            3.7848562464542415
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -9.928709765088103,
+            3.0181395203981256
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -8.90575132617891,
+            2.383916099213562
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.22855538735976846,
+              "equal_to": null
+            },
+            {
+              "value": 0.22855382588023782,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.2738163115380945,
+              "equal_to": null
+            },
+            {
+              "value": 0.2738154424935809,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.2503767170535275,
+              "equal_to": null
+            },
+            {
+              "value": 0.2503740230878319,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.23709255437505486,
+              "equal_to": null
+            },
+            {
+              "value": 0.23709240856359262,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_08",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -13.752235593998721,
+            9.78797798409805
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -11.039461474520628,
+            7.152093624248325
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -11.039461474520628,
+            3.7848562464542415
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -9.928709765088103,
+            3.0181395203981256
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -8.90575132617891,
+            2.383916099213562
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.22855538735976846,
+              "equal_to": null
+            },
+            {
+              "value": 0.22855382588023782,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.2738163115380945,
+              "equal_to": null
+            },
+            {
+              "value": 0.2738154424935809,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.2503767170535275,
+              "equal_to": null
+            },
+            {
+              "value": 0.2503740230878319,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.23709255437505486,
+              "equal_to": null
+            },
+            {
+              "value": 0.23709240856359262,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_08",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -13.752235593998721,
+            9.78797798409805
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -11.039461474520628,
+            7.152093624248325
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -11.039461474520628,
+            3.7848562464542415
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -9.928709765088103,
+            3.0181395203981256
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -8.90575132617891,
+            2.383916099213562
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.22855538735976846,
+              "equal_to": null
+            },
+            {
+              "value": 0.22855382588023782,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.2738163115380945,
+              "equal_to": null
+            },
+            {
+              "value": 0.2738154424935809,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.2503767170535275,
+              "equal_to": null
+            },
+            {
+              "value": 0.2503740230878319,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.23709255437505486,
+              "equal_to": null
+            },
+            {
+              "value": 0.23709240856359262,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_09",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -11.887776396587697,
+            11.92460518437031
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.843131964801898,
+            9.50721546478454
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -7.843131964801898,
+            5.259806053166232
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -6.086270282766955,
+            3.8206762489796757
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.5921620316161755,
+            2.598579522593451
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.3048608822433138,
+              "equal_to": null
+            },
+            {
+              "value": 0.30485986039904994,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.32993935279161185,
+              "equal_to": null
+            },
+            {
+              "value": 0.32993866276568334,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.2844465550140858,
+              "equal_to": null
+            },
+            {
+              "value": 0.2844429796654255,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.2890360239141505,
+              "equal_to": null
+            },
+            {
+              "value": 0.28903592873076833,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_09",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -11.887776396587697,
+            11.92460518437031
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.843131964801898,
+            9.50721546478454
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -7.843131964801898,
+            5.259806053166232
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -6.086270282766955,
+            3.8206762489796757
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.5921620316161755,
+            2.598579522593451
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.3048608822433138,
+              "equal_to": null
+            },
+            {
+              "value": 0.30485986039904994,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.32993935279161185,
+              "equal_to": null
+            },
+            {
+              "value": 0.32993866276568334,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.2844465550140858,
+              "equal_to": null
+            },
+            {
+              "value": 0.2844429796654255,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.2890360239141505,
+              "equal_to": null
+            },
+            {
+              "value": 0.28903592873076833,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_09",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -11.887776396587697,
+            11.92460518437031
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -7.843131964801898,
+            9.50721546478454
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -7.843131964801898,
+            5.259806053166232
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -6.086270282766955,
+            3.8206762489796757
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.5921620316161755,
+            2.598579522593451
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.3048608822433138,
+              "equal_to": null
+            },
+            {
+              "value": 0.30485986039904994,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.32993935279161185,
+              "equal_to": null
+            },
+            {
+              "value": 0.32993866276568334,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.2844465550140858,
+              "equal_to": null
+            },
+            {
+              "value": 0.2844429796654255,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.2890360239141505,
+              "equal_to": null
+            },
+            {
+              "value": 0.28903592873076833,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_10",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.180926283887272,
+            8.934364239290186
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -6.618879686771274,
+            7.686142455359875
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.326993217010237,
+            6.270199299364169
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.00188781258308,
+            5.229947492063637
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.1937029322302317,
+            4.096466471704706
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.3622142257285575,
+              "equal_to": null
+            },
+            {
+              "value": 0.36221414067894225,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.3341648146432343,
+              "equal_to": null
+            },
+            {
+              "value": 0.33416474711951266,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.3336901043407024,
+              "equal_to": null
+            },
+            {
+              "value": 0.33368776608276735,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.35280356287153164,
+              "equal_to": null
+            },
+            {
+              "value": 0.3528026759215713,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_10",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.180926283887272,
+            8.934364239290186
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -6.618879686771274,
+            7.686142455359875
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.326993217010237,
+            6.270199299364169
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.00188781258308,
+            5.229947492063637
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.1937029322302317,
+            4.096466471704706
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.3622142257285575,
+              "equal_to": null
+            },
+            {
+              "value": 0.36221414067894225,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.3341648146432343,
+              "equal_to": null
+            },
+            {
+              "value": 0.33416474711951266,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.3336901043407024,
+              "equal_to": null
+            },
+            {
+              "value": 0.33368776608276735,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.35280356287153164,
+              "equal_to": null
+            },
+            {
+              "value": 0.3528026759215713,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_10",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.180926283887272,
+            8.934364239290186
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -6.618879686771274,
+            7.686142455359875
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.326993217010237,
+            6.270199299364169
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.00188781258308,
+            5.229947492063637
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.1937029322302317,
+            4.096466471704706
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.3622142257285575,
+              "equal_to": null
+            },
+            {
+              "value": 0.36221414067894225,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.3341648146432343,
+              "equal_to": null
+            },
+            {
+              "value": 0.33416474711951266,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.3336901043407024,
+              "equal_to": null
+            },
+            {
+              "value": 0.33368776608276735,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.35280356287153164,
+              "equal_to": null
+            },
+            {
+              "value": 0.3528026759215713,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_11",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -9.667934446915329,
+            7.999243226640931
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -6.836564600588233,
+            6.199827942864022
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.435778186280469,
+            4.0835227017778335
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.747906236693545,
+            2.661098183172398
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.696962007771577,
+            2.1313287653597657
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.2211337594731606,
+              "equal_to": null
+            },
+            {
+              "value": 0.22113172555610028,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.21386550274093757,
+              "equal_to": null
+            },
+            {
+              "value": 0.21386501289266935,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.22183834179061962,
+              "equal_to": null
+            },
+            {
+              "value": 0.22183804957932057,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.21442196354510562,
+              "equal_to": null
+            },
+            {
+              "value": 0.21442140746608693,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_11",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -9.667934446915329,
+            7.999243226640931
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -6.836564600588233,
+            6.199827942864022
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.435778186280469,
+            4.0835227017778335
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.747906236693545,
+            2.661098183172398
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -3.696962007771577,
+            2.1313287653597657
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.2211337594731606,
+              "equal_to": null
+            },
+            {
+              "value": 0.22113172555610028,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.21386550274093757,
+              "equal_to": null
+            },
+            {
+              "value": 0.21386501289266935,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.22183834179061962,
+              "equal_to": null
+            },
+            {
+              "value": 0.22183804957932057,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "readings": [
+            {
+              "value": 0.21442196354510562,
+              "equal_to": null
+            },
+            {
+              "value": 0.21442140746608693,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_11",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -9.667934446915329,
+            7.999243226640931
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -6.836564600588233,
+            6.199827942864022
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.435778186280469,
+            4.0835227017778335
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.541548225110059,
+            3.1637670430803446
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.08977391510315,
+            2.2093332349759534
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 2,
+          "readings": [
+            {
+              "value": 0.2211337594731606,
+              "equal_to": null
+            },
+            {
+              "value": 0.22113172555610028,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "readings": [
+            {
+              "value": 0.21386550274093757,
+              "equal_to": null
+            },
+            {
+              "value": 0.21386501289266935,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.21099575835045378,
+              "equal_to": null
+            },
+            {
+              "value": 0.2109956908226059,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "readings": [
+            {
+              "value": 0.22183834179061962,
+              "equal_to": null
+            },
+            {
+              "value": 0.22183804957932057,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_12",
+      "policy": "sign_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.930801703069463,
+            10.347588712445756
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.27530032696099,
+            7.694423980953786
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.779384292272595,
+            5.044813317876839
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.88785462730812,
+            4.207409121920009
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.053845791710799,
+            3.3160512980428813
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.2451385005340324,
+              "equal_to": null
+            },
+            {
+              "value": 0.2451382983170131,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.24963269168167698,
+              "equal_to": null
+            },
+            {
+              "value": 0.24963267172249284,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.23362765863967538,
+              "equal_to": null
+            },
+            {
+              "value": 0.23362763678393308,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.23861128055570544,
+              "equal_to": null
+            },
+            {
+              "value": 0.23861125583213855,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_12",
+      "policy": "width_pair",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.930801703069463,
+            10.347588712445756
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.27530032696099,
+            7.694423980953786
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.779384292272595,
+            5.044813317876839
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.88785462730812,
+            4.207409121920009
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.053845791710799,
+            3.3160512980428813
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.2451385005340324,
+              "equal_to": null
+            },
+            {
+              "value": 0.2451382983170131,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.24963269168167698,
+              "equal_to": null
+            },
+            {
+              "value": 0.24963267172249284,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.23362765863967538,
+              "equal_to": null
+            },
+            {
+              "value": 0.23362763678393308,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.23861128055570544,
+              "equal_to": null
+            },
+            {
+              "value": 0.23861125583213855,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    },
+    {
+      "scene": "joint_stop_12",
+      "policy": "minimax",
+      "prefixes": [
+        {
+          "budget": 0,
+          "count": 0,
+          "ordered": [
+            -10.930801703069463,
+            10.347588712445756
+          ]
+        },
+        {
+          "budget": 1,
+          "count": 1,
+          "ordered": [
+            -8.27530032696099,
+            7.694423980953786
+          ]
+        },
+        {
+          "budget": 2,
+          "count": 2,
+          "ordered": [
+            -5.779384292272595,
+            5.044813317876839
+          ]
+        },
+        {
+          "budget": 3,
+          "count": 3,
+          "ordered": [
+            -4.88785462730812,
+            4.207409121920009
+          ]
+        },
+        {
+          "budget": 4,
+          "count": 4,
+          "ordered": [
+            -4.053845791710799,
+            3.3160512980428813
+          ]
+        }
+      ],
+      "events": [
+        {
+          "index": 15,
+          "readings": [
+            {
+              "value": 0.2451385005340324,
+              "equal_to": null
+            },
+            {
+              "value": 0.2451382983170131,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "readings": [
+            {
+              "value": 0.24963269168167698,
+              "equal_to": null
+            },
+            {
+              "value": 0.24963267172249284,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "readings": [
+            {
+              "value": 0.23362765863967538,
+              "equal_to": null
+            },
+            {
+              "value": 0.23362763678393308,
+              "equal_to": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "readings": [
+            {
+              "value": 0.23861128055570544,
+              "equal_to": null
+            },
+            {
+              "value": 0.23861125583213855,
+              "equal_to": null
+            }
+          ]
+        }
+      ],
+      "measured_model_failures": []
+    }
+  ]
+}

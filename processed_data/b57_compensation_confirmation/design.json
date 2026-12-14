@@ -1,0 +1,36 @@
+{
+  "time": "2026-12-11T09:10:06.890864+00:00",
+  "files": {
+    "processed_data/b57_compensation_confirmation/private.json": "daad420deb0647e9e66d09efdd503bd5c6fce340b01d99183bf2900e47990f7a",
+    "processed_data/b57_compensation_confirmation/collection_spec.freeze.json": "7a10cd68800fe61c00ac9395f94c39c8b7b72ab53af43962da2afb63577c4714"
+  },
+  "native": {
+    "candidate_generators/direct_force_e9_v2/transport.generated.mjs": "9f3a46da2c8a90b13f5382b7dd960dfdf34d311fba9602bb9556aa168bab68f2",
+    "execution_harnesses/build_b57_bundle_collector.mjs": "bbc85dd9648dfe3a79282dcf0c98a8847a60b41b41c14dcffff0a1beac2ee44f",
+    "execution_harnesses/native_b57_bundle.generated.mjs": "2ca6cfa6e607a6ac689e172dbb39f0ca188448b748d187ca480f9daebdca5e2c",
+    "execution_harnesses/native_fixed_panel.mjs": "640694c38a9000e375ef52bc067324eba713a5a4a44511268b5f49ec0b114d66",
+    "experiments/b57_compensation_roster.py": "8139dd9088d336fc6027050687a0a8e712789f7dc9eaa2f805d8588a7ffb8ead",
+    "preregistrations/b57_compensation_confirmation.md": "4e1f9b2e21042d89f6e0027984ba413e37b3b86d36b8c19c135552bd96961aaa",
+    "preregistrations/llm_compensation_transfer.md": "05e77e55e01ee2c0e57b61376952e1c4ca74a405206fbaf1b02c5cc4a423705c",
+    "processed_data/b57_compensation_confirmation/collection_spec.json": "9554f842fc416e79d4c652f46eb6c2243ae9f843f6273c07d43d8cbb88f6d7ae",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_01.json": "ccbf2b370a79e28dc61b703438e693f00562f102a8445a94ee95c45557e42cf6",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_02.json": "983c972d9fb64dcfc582b3f03057ef77cac91cbb27f99821e86bf991991ca926",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_03.json": "ccce98d38789121fd5f9665dca4a40a4b430aa164c773bc721cfeaca024ccb68",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_04.json": "eb90ed35b6b3cf66dc7b12b80ef25bece532e095127d41eb79fc040846de169d",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_05.json": "6196004d06288859a3f4d835560504323770b0e7018e4fe85b1a634211f454a9",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_06.json": "59ca9b291b1f55607089c593f598bc2f4282a7fa4f4e7471f99674bf5e3e910c",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_07.json": "b06e9b344a457e6e10e6fcbc704b53adf055ec2fbfe90321ef1552257c17e682",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_08.json": "20b3e70e91ad79f2858d9273d2199e84628431dfbd9d402d2148d9090547763f",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_09.json": "24bd58231aee5761efbd57e424d1a78bed6ff73c5dc5348caceacd9de82001f1",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_10.json": "2419884c202f68e501d3216feff7d469e889ef24ef600a9d914467f1a4e6d729",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_11.json": "3af2b7cef26607667f0c44e47f4038c6e96b89074ec15d545e63eb8e0261fe08",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_12.json": "6a347da0d245fb775d4a60134202609d45c7fe4cfed577fa22491c49f085e9f9",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_13.json": "4faf70aada0bf091585ec24f8461e77fcf9d3f0e890c71d86150aa50bf64080e",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_14.json": "69dd9e4b19e52c458a9b28da9abbd5cd0aac43d03bad9039183d11ba32b1fe0f",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_15.json": "9b3f0534e78a709d301f23ab54ffcb373d005ed42e9af61bb968785b2bdc9007",
+    "processed_data/b57_compensation_confirmation/prompts/comp_insert_16.json": "4f4dff429249d7976bc13cd470f4e4069c16c03906224e481f406ca5ca68a9b9",
+    "processed_data/b57_compensation_confirmation/public.json": "a01bce7a6312755a6cc436c18df6ed45c10d7148617a79d0e9fa0334836ec52a",
+    "processed_data/b57_compensation_confirmation/system_prompt.txt": "f5ab31f40cea7557ac82f3b57d95dee68f3a86e8a9bf3dd9dadb81bc14e35f14",
+    "simulators/b57_oracle_natural_v2_seeded8/public_tasks.json": "828f2e1d38e3b9e9223f6fb0307c139b0463f869ad42cabde7cd6b3f0b456c06"
+  }
+}

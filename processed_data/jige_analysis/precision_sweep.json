@@ -1,0 +1,7751 @@
+{
+ "multipliers": [
+  0.25,
+  0.5,
+  1,
+  2,
+  4,
+  8,
+  16,
+  32
+ ],
+ "base_steps": {
+  "trigger": 0.006,
+  "hardness": 0.02,
+  "plateau": 0.01
+ },
+ "sweep": {
+  "0.25": {
+   "comparisons": 1530,
+   "exact": 1505,
+   "near": 1526,
+   "selected_optimal": 1516,
+   "wrong_bound": 0,
+   "sign_resolved": 1519,
+   "wrong_sign": 0,
+   "regret_sum": 0.49142857142857144
+  },
+  "0.5": {
+   "comparisons": 1530,
+   "exact": 1495,
+   "near": 1522,
+   "selected_optimal": 1511,
+   "wrong_bound": 0,
+   "sign_resolved": 1513,
+   "wrong_sign": 0,
+   "regret_sum": 1.137857142857143
+  },
+  "1": {
+   "comparisons": 1530,
+   "exact": 1437,
+   "near": 1482,
+   "selected_optimal": 1468,
+   "wrong_bound": 0,
+   "sign_resolved": 1468,
+   "wrong_sign": 0,
+   "regret_sum": 4.466428571428571
+  },
+  "2": {
+   "comparisons": 1530,
+   "exact": 1401,
+   "near": 1479,
+   "selected_optimal": 1438,
+   "wrong_bound": 0,
+   "sign_resolved": 1444,
+   "wrong_sign": 0,
+   "regret_sum": 5.680000000000001
+  },
+  "4": {
+   "comparisons": 1530,
+   "exact": 1271,
+   "near": 1387,
+   "selected_optimal": 1362,
+   "wrong_bound": 0,
+   "sign_resolved": 1332,
+   "wrong_sign": 0,
+   "regret_sum": 12.793571428571422
+  },
+  "8": {
+   "comparisons": 1530,
+   "exact": 1108,
+   "near": 1248,
+   "selected_optimal": 1273,
+   "wrong_bound": 0,
+   "sign_resolved": 1177,
+   "wrong_sign": 0,
+   "regret_sum": 23.221428571428568
+  },
+  "16": {
+   "comparisons": 1530,
+   "exact": 947,
+   "near": 1053,
+   "selected_optimal": 1120,
+   "wrong_bound": 0,
+   "sign_resolved": 990,
+   "wrong_sign": 0,
+   "regret_sum": 53.004285714285764
+  },
+  "32": {
+   "comparisons": 1530,
+   "exact": 744,
+   "near": 830,
+   "selected_optimal": 1014,
+   "wrong_bound": 0,
+   "sign_resolved": 783,
+   "wrong_sign": 0,
+   "regret_sum": 55.2242857142858
+  }
+ },
+ "coarsest": {
+  "n16-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n04-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n04-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n23-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n23-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n23-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n23-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n23-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x07-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 0.5
+  },
+  "x07-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x07-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 8
+  },
+  "x07-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 0.5
+  },
+  "x07-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x06-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x06-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x06-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x06-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "e02-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 0.5
+  },
+  "e02-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e03-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n15-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n15-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n15-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n07-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n11-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n11-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n11-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n11-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n10-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "c06-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c06-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c06-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c06-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c06-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n09-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n09-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n03-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n03-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n03-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n03-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n03-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n18-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n18-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n18-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n18-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n18-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n18-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "c08-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c08-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c08-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c08-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c08-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c08-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c08-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c08-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n12-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n12-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 0.25
+  },
+  "n12-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n12-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n12-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n01-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n01-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n01-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n17-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n08-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n08-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n08-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n08-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n05-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n05-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n05-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n05-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n05-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n05-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n05-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "x03-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c03-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c03-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "e05-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c05-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c05-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c05-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c05-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c05-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "x05-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x05-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 1
+  },
+  "x05-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 1
+  },
+  "x05-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 8
+  },
+  "x05-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "e01-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n21-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n21-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n21-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n21-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n21-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n24-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e07-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e07-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e07-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e07-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e07-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c07-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c07-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c07-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c07-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c07-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c07-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "n13-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n13-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x08-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 8
+  },
+  "x08-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n20-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n20-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n14-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 0.25
+  },
+  "n14-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n14-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n14-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n14-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "x02-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "e04-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e04-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 1
+  },
+  "e04-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e04-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e04-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c02-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c02-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 0.25
+  },
+  "c02-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n22-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n22-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n22-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n22-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n22-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x01-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n02-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n02-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n02-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n02-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n02-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n02-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e06-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 1
+  },
+  "e06-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c01-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c01-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c01-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c01-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c01-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "x04-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c04-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c04-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c04-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": null
+  },
+  "c04-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c04-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n19-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n19-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n19-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n19-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n19-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 0.25
+  },
+  "n19-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e08-r1-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r1-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r1-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r1-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r1-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e08-r1-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r1-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r1-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n06-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n20-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n22-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n22-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n22-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n22-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "x03-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c05-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c05-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c05-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c05-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c05-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c05-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c05-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c04-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c04-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c04-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c04-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c04-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c04-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n07-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n07-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n04-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "e03-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e03-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n15-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n15-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "e06-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c02-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c02-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c02-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 0.25
+  },
+  "c07-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c07-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c07-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c07-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "n10-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n10-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "e02-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n19-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 0.25
+  },
+  "n19-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n19-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n19-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n19-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n13-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e05-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n24-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n24-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e07-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e07-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e07-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 0.25
+  },
+  "e07-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e07-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "x06-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x06-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x06-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x06-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x06-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 0.5
+  },
+  "x08-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n09-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n09-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n23-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n23-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n23-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n23-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n23-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n21-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n21-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n21-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n21-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x04-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n02-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n02-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n02-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n02-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n02-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "c03-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 0.25
+  },
+  "c03-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c03-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c03-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c03-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "e04-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e04-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e04-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e04-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e04-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n17-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n17-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n05-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n05-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n05-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n05-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n05-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n05-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "x07-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 8
+  },
+  "x07-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 8
+  },
+  "x07-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x07-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 0.5
+  },
+  "x07-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c08-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c08-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c08-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c08-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c08-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c08-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c08-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c08-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "n11-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n11-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n11-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n11-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n18-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n18-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n18-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n18-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n18-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n14-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n14-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n14-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n14-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n14-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n12-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n12-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n12-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n12-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n12-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n12-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "x02-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": null
+  },
+  "x05-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 0.5
+  },
+  "x05-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x05-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x05-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n03-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n03-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n03-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n03-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n03-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n01-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n01-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n01-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n01-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n01-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n01-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x01-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c01-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c01-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c01-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c01-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c01-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n08-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n08-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n08-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n08-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n08-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n08-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "c06-r2-gpt-6.2-sol|hardening": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c06-r2-gpt-6.2-sol|crush": {
+   "model": "gpt-6.2-sol",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c06-r2-gpt-6-luna|hardening": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r2-gpt-6-luna|crush": {
+   "model": "gpt-6-luna",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c06-r2-gpt-6.1-terra|hardening": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r2-gpt-6.1-terra|crush": {
+   "model": "gpt-6.1-terra",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c06-r2-gpt-6.2-astra|hardening": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c06-r2-gpt-6.2-astra|crush": {
+   "model": "gpt-6.2-astra",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n16-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n04-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n04-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n23-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n23-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n23-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 0.25
+  },
+  "n23-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n23-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x07-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x07-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x07-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 0.5
+  },
+  "x07-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x07-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x06-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x06-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x06-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x06-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "e02-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e02-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 0.5
+  },
+  "e02-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e02-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 2
+  },
+  "e03-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e03-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n15-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n07-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n07-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n07-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n11-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n11-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n11-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n11-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n11-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n11-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n11-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n10-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n10-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n10-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "c06-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c06-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c06-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c06-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c06-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n09-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n03-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n03-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n03-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n03-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n03-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n03-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n18-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n18-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n18-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n18-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n18-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "c08-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c08-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c08-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c08-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c08-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c08-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c08-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c08-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n12-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 0.25
+  },
+  "n12-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n12-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n12-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n12-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n01-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n01-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n01-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n01-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n01-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n01-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n17-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n17-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n08-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n08-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n08-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n08-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n08-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n08-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n05-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n05-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n05-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "x03-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c03-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "e05-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c05-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c05-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c05-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c05-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c05-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "x05-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 1
+  },
+  "x05-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 0.5
+  },
+  "x05-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x05-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x05-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "e01-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e01-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e01-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 1
+  },
+  "e01-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n21-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n21-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n21-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n21-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n21-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e07-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e07-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e07-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e07-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e07-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c07-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c07-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c07-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c07-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c07-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c07-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n13-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n13-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n13-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n13-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x08-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 1
+  },
+  "x08-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n20-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n14-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n14-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n14-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n14-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n14-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 0.25
+  },
+  "n14-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x02-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "e04-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e04-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e04-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e04-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c02-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n22-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n22-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n22-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n22-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n22-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n22-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x01-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n02-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n02-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n02-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n02-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n02-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "e06-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e06-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 1
+  },
+  "e06-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c01-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c01-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c01-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c01-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c01-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "x04-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c04-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c04-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c04-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c04-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c04-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n19-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n19-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n19-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n19-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n19-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e08-r1-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r1-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r1-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 2
+  },
+  "e08-r1-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r1-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r1-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r1-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r1-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n06-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n06-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n20-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n20-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n22-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n22-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n22-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n22-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n22-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n22-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n22-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x03-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x03-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c05-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c05-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c05-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c05-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c05-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c05-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c04-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c04-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c04-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c04-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c04-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n07-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n07-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n07-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n07-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n04-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n04-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n04-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n04-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n04-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "e03-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e03-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e03-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n15-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n15-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e06-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e06-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 1
+  },
+  "e06-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e06-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e06-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 1
+  },
+  "e06-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 1
+  },
+  "e08-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e08-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e08-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "c02-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c02-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c02-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c07-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c07-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c07-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c07-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c07-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c07-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n10-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n10-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n10-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n10-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n10-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "e02-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e02-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e02-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n19-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n19-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n19-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n19-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n19-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n16-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n13-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n13-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n13-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n13-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n13-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e05-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e05-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e05-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e01-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e01-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n24-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n24-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n24-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "e07-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e07-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": null
+  },
+  "e07-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e07-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e07-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 4
+  },
+  "e07-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "x06-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x06-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x06-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x06-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x06-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x06-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 1
+  },
+  "x08-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x08-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x08-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n09-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n09-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n23-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n23-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n23-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n23-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n23-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n23-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n21-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n21-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n21-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n21-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n21-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x04-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x04-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n02-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n02-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n02-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n02-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n02-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n02-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n02-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "c03-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c03-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 0.5
+  },
+  "c03-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "e04-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e04-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e04-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 8
+  },
+  "e04-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "e04-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 16
+  },
+  "e04-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "reversal_support",
+   "coarsest": 32
+  },
+  "n17-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n17-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n17-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n17-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n05-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n05-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n05-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n05-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "x07-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 0.5
+  },
+  "x07-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x07-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": null
+  },
+  "x07-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x07-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": null
+  },
+  "x07-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c08-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c08-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 16
+  },
+  "c08-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c08-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c08-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c08-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c08-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c08-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n11-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n11-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n11-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n11-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n11-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n11-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n11-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n18-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n18-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n18-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n18-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n14-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n14-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n14-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n14-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n14-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n14-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n14-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n12-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n12-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n12-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n12-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n12-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n12-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "x02-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x02-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 1
+  },
+  "x05-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 0.5
+  },
+  "x05-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 4
+  },
+  "x05-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x05-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 2
+  },
+  "x05-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "n03-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 0.5
+  },
+  "n03-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n03-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n03-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n03-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n03-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n03-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n01-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 1
+  },
+  "n01-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 8
+  },
+  "n01-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": null
+  },
+  "n01-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n01-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n01-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "x01-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "x01-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "excluded",
+   "coarsest": 32
+  },
+  "c01-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c01-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c01-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 2
+  },
+  "c01-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c01-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 4
+  },
+  "c01-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "n08-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n08-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 4
+  },
+  "n08-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "natural",
+   "coarsest": 2
+  },
+  "n08-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "n08-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 16
+  },
+  "n08-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "natural",
+   "coarsest": 32
+  },
+  "c06-r2-claude-haiku-5-5|hardening": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c06-r2-claude-haiku-5-5|crush": {
+   "model": "claude-haiku-5-5",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c06-r2-claude-sonnet-5-5|hardening": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 8
+  },
+  "c06-r2-claude-sonnet-5-5|crush": {
+   "model": "claude-sonnet-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r2-claude-opus-5-5|hardening": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": null
+  },
+  "c06-r2-claude-opus-5-5|crush": {
+   "model": "claude-opus-5-5",
+   "role": "critical",
+   "coarsest": 32
+  },
+  "c06-r2-claude-fable-5-2|hardening": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 1
+  },
+  "c06-r2-claude-fable-5-2|crush": {
+   "model": "claude-fable-5-2",
+   "role": "critical",
+   "coarsest": 32
+  }
+ }
+}

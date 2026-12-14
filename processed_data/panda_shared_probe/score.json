@@ -1,0 +1,436 @@
+{
+ "cases": [
+  {
+   "oracle": {
+    "velocity": "early",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "early"
+      },
+      "depth": {
+       "preference": "early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "early",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "early"
+      },
+      "depth": {
+       "preference": "early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": "early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": null,
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": null
+      },
+      "depth": {
+       "preference": "early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": "early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": null
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "early",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": null
+      },
+      "depth": {
+       "preference": "early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": null,
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": null
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "early",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": null
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "early",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "early"
+      },
+      "depth": {
+       "preference": "early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": "late"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "early",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "early"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": null
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": "late"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": "late"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "early",
+    "depth": null
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "early"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": null,
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": null
+      },
+      "depth": {
+       "preference": "early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": "late"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "early",
+    "depth": null
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "early"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": null
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": "early"
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": null
+      },
+      "depth": {
+       "preference": "early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "early",
+    "depth": null
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "early"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": null
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "oracle": {
+    "velocity": "late",
+    "depth": null
+   },
+   "methods": {
+    "full_pilot": {
+     "ranks": {
+      "velocity": {
+       "preference": "late"
+      },
+      "depth": {
+       "preference": null
+      }
+     }
+    }
+   }
+  }
+ ]
+}

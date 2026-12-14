@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+/figures/
+/tmp/
+/processed_data/visual_atlas/
+/paper/jige/figs/
+/paper/jige/sections/
+/paper/workshop/art/

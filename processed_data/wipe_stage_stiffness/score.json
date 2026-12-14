@@ -1,0 +1,2697 @@
+{
+  "summary": {
+    "counts": {
+      "activated_response_pairs": 112,
+      "exact_dormant_pairs": 16
+    },
+    "native_commands": 32,
+    "probe_trajectories": 128,
+    "strong_trajectories": 128,
+    "force_mae_n": {
+      "linear": 0.16698497492618444,
+      "compliant": 1.3100951859209662
+    },
+    "all": {
+      "contrasts": 64,
+      "true_reversals": 0,
+      "structural_strict": 8,
+      "linear": {
+        "correct_sign": 64,
+        "point_mae": 3.0477217971558446e-12,
+        "coverage": 64,
+        "interval_strict_correct": 38,
+        "interval_strict_wrong": 0,
+        "predicted_true_reversals": 0,
+        "predicted_false_reversals": 0,
+        "certified_true_reversals": 0,
+        "certified_false_reversals": 0
+      },
+      "compliant": {
+        "correct_sign": 60,
+        "point_mae": 0.001046666789040491,
+        "coverage": 64,
+        "interval_strict_correct": 20,
+        "interval_strict_wrong": 0,
+        "predicted_true_reversals": 0,
+        "predicted_false_reversals": 0,
+        "certified_true_reversals": 0,
+        "certified_false_reversals": 0
+      }
+    },
+    "primary": {
+      "contrasts": 16,
+      "true_reversals": 0,
+      "structural_strict": 2,
+      "linear": {
+        "correct_sign": 16,
+        "point_mae": 3.0477217971558446e-12,
+        "coverage": 16,
+        "interval_strict_correct": 10,
+        "interval_strict_wrong": 0,
+        "predicted_true_reversals": 0,
+        "predicted_false_reversals": 0,
+        "certified_true_reversals": 0,
+        "certified_false_reversals": 0
+      },
+      "compliant": {
+        "correct_sign": 15,
+        "point_mae": 0.00132131653199689,
+        "coverage": 16,
+        "interval_strict_correct": 5,
+        "interval_strict_wrong": 0,
+        "predicted_true_reversals": 0,
+        "predicted_false_reversals": 0,
+        "certified_true_reversals": 0,
+        "certified_false_reversals": 0
+      }
+    },
+    "primary_curves": [
+      {
+        "scene": "wipe_stage_01",
+        "arm": "mid",
+        "stock": 0.3315305302628387,
+        "actual": 0.0,
+        "linear": 0.0,
+        "compliant": 0.0
+      },
+      {
+        "scene": "wipe_stage_01",
+        "arm": "strong",
+        "stock": 0.3315305302628387,
+        "actual": 0.0,
+        "linear": 0.0,
+        "compliant": 0.0
+      },
+      {
+        "scene": "wipe_stage_02",
+        "arm": "mid",
+        "stock": 0.013922290986804895,
+        "actual": 0.014813303301365547,
+        "linear": 0.01481330329319339,
+        "compliant": 0.014665715533088573
+      },
+      {
+        "scene": "wipe_stage_02",
+        "arm": "strong",
+        "stock": 0.013922290986804895,
+        "actual": 0.015704315640173303,
+        "linear": 0.015704315599581912,
+        "compliant": 0.015113236733438982
+      },
+      {
+        "scene": "wipe_stage_03",
+        "arm": "mid",
+        "stock": 0.22895058972680993,
+        "actual": 0.0,
+        "linear": 0.0,
+        "compliant": 0.020402397836938944
+      },
+      {
+        "scene": "wipe_stage_03",
+        "arm": "strong",
+        "stock": 0.22895058972680993,
+        "actual": 0.0,
+        "linear": 0.0,
+        "compliant": 0.0
+      },
+      {
+        "scene": "wipe_stage_04",
+        "arm": "mid",
+        "stock": -0.02226465822507931,
+        "actual": 0.0,
+        "linear": 0.0,
+        "compliant": 0.0
+      },
+      {
+        "scene": "wipe_stage_04",
+        "arm": "strong",
+        "stock": -0.02226465822507931,
+        "actual": 0.0,
+        "linear": 0.0,
+        "compliant": 0.0
+      },
+      {
+        "scene": "wipe_stage_05",
+        "arm": "mid",
+        "stock": 0.3598703018490182,
+        "actual": 0.3598703018490182,
+        "linear": 0.3598703018490182,
+        "compliant": 0.3598703018490182
+      },
+      {
+        "scene": "wipe_stage_05",
+        "arm": "strong",
+        "stock": 0.3598703018490182,
+        "actual": 0.3598703018490182,
+        "linear": 0.3598703018490182,
+        "compliant": 0.3598703018490182
+      },
+      {
+        "scene": "wipe_stage_06",
+        "arm": "mid",
+        "stock": -0.14383801093006157,
+        "actual": -0.14383801093006157,
+        "linear": -0.14383801093006157,
+        "compliant": -0.14383801093006157
+      },
+      {
+        "scene": "wipe_stage_06",
+        "arm": "strong",
+        "stock": -0.14383801093006157,
+        "actual": -0.14383801093006157,
+        "linear": -0.14383801093006157,
+        "compliant": -0.14383801093006157
+      },
+      {
+        "scene": "wipe_stage_07",
+        "arm": "mid",
+        "stock": 0.06383041761144455,
+        "actual": 0.06383041761144455,
+        "linear": 0.06383041761144455,
+        "compliant": 0.06383041761144455
+      },
+      {
+        "scene": "wipe_stage_07",
+        "arm": "strong",
+        "stock": 0.06383041761144455,
+        "actual": 0.06383041761144455,
+        "linear": 0.06383041761144455,
+        "compliant": 0.06383041761144455
+      },
+      {
+        "scene": "wipe_stage_08",
+        "arm": "mid",
+        "stock": 0.02283881415135679,
+        "actual": 0.02283881415135679,
+        "linear": 0.02283881415135679,
+        "compliant": 0.02283881415135679
+      },
+      {
+        "scene": "wipe_stage_08",
+        "arm": "strong",
+        "stock": 0.02283881415135679,
+        "actual": 0.02283881415135679,
+        "linear": 0.02283881415135679,
+        "compliant": 0.02283881415135679
+      }
+    ]
+  },
+  "scored_cases": [
+    {
+      "scene": "wipe_stage_01",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.3315305302628387,
+      "truth": 0.0,
+      "passive_effect": -0.3315305302628387,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_01",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.3315305302628387,
+      "truth": 0.0,
+      "passive_effect": -0.3315305302628387,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_01",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": -0.00011450870070682517,
+      "truth": 0.0,
+      "passive_effect": 0.00011450870070682517,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_01",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": -0.00011450870070682517,
+      "truth": 0.0,
+      "passive_effect": 0.00011450870070682517,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_01",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.3315305302628387,
+      "truth": 0.0,
+      "passive_effect": -0.3315305302628387,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_01",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.3315305302628387,
+      "truth": 0.0,
+      "passive_effect": -0.3315305302628387,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_01",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": -0.00011450870070682517,
+      "truth": 0.0,
+      "passive_effect": 0.00011450870070682517,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_01",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": -0.00011450870070682517,
+      "truth": 0.0,
+      "passive_effect": 0.00011450870070682517,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_02",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.013922290986804895,
+      "truth": 0.014813303301365547,
+      "passive_effect": 0.0008910123145606519,
+      "point": {
+        "linear": {
+          "interval": [
+            0.01072544952222744,
+            0.018901157064159284
+          ],
+          "point": 0.01481330329319339
+        },
+        "compliant": {
+          "interval": [
+            -0.056857197496774176,
+            0.08618862856295124
+          ],
+          "point": 0.014665715533088573
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_02",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.013922290986804895,
+      "truth": 0.015704315640173303,
+      "passive_effect": 0.001782024653368408,
+      "point": {
+        "linear": {
+          "interval": [
+            0.010478467313590173,
+            0.020930163885573623
+          ],
+          "point": 0.015704315599581912
+        },
+        "compliant": {
+          "interval": [
+            -0.16609613816890462,
+            0.19591868132675672
+          ],
+          "point": 0.015113236733438982
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_02",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.1583376711875781,
+      "truth": 0.15922868350213876,
+      "passive_effect": 0.0008910123145606519,
+      "point": {
+        "linear": {
+          "interval": [
+            0.15514082972300078,
+            0.16331653726493262
+          ],
+          "point": 0.1592286834939666
+        },
+        "compliant": {
+          "interval": [
+            0.087558182703999,
+            0.2306040087637247
+          ],
+          "point": 0.15908109573386178
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_02",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.1583376711875781,
+      "truth": 0.1601196958409465,
+      "passive_effect": 0.001782024653368408,
+      "point": {
+        "linear": {
+          "interval": [
+            0.15489384751436341,
+            0.16534554408634694
+          ],
+          "point": 0.16011969580035512
+        },
+        "compliant": {
+          "interval": [
+            -0.02168075796813128,
+            0.34033406152753004
+          ],
+          "point": 0.1595286169342122
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_02",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": -0.029261212155144958,
+      "truth": -0.028370199840584306,
+      "passive_effect": 0.0008910123145606519,
+      "point": {
+        "linear": {
+          "interval": [
+            -0.03245805361972236,
+            -0.02428234607779057
+          ],
+          "point": -0.028370199848756463
+        },
+        "compliant": {
+          "interval": [
+            -0.09847997681947677,
+            0.04144332917621528
+          ],
+          "point": -0.028518323821630717
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_02",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": -0.029261212155144958,
+      "truth": -0.02747918750177655,
+      "passive_effect": 0.001782024653368408,
+      "point": {
+        "linear": {
+          "interval": [
+            -0.03270503582835968,
+            -0.02225333925637623
+          ],
+          "point": -0.02747918754236794
+        },
+        "compliant": {
+          "interval": [
+            -0.20878048408029382,
+            0.152316062561498
+          ],
+          "point": -0.028071985280060854
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_02",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.17273217223489473,
+      "truth": 0.17362318454945538,
+      "passive_effect": 0.0008910123145606519,
+      "point": {
+        "linear": {
+          "interval": [
+            0.1695353307703174,
+            0.17771103831224924
+          ],
+          "point": 0.17362318454128323
+        },
+        "compliant": {
+          "interval": [
+            0.10351340757056297,
+            0.2434367135662551
+          ],
+          "point": 0.17347506056840897
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_02",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.17273217223489473,
+      "truth": 0.17451419688826314,
+      "passive_effect": 0.001782024653368408,
+      "point": {
+        "linear": {
+          "interval": [
+            0.16928834856168,
+            0.17974004513366357
+          ],
+          "point": 0.17451419684767175
+        },
+        "compliant": {
+          "interval": [
+            -0.006787099690254025,
+            0.3543094469515377
+          ],
+          "point": 0.17392139910997884
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_03",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.22895058972680993,
+      "truth": 0.0,
+      "passive_effect": -0.22895058972680993,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            -0.018950422619685218,
+            0.06319379146657843
+          ],
+          "point": 0.020402397836938944
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_03",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.22895058972680993,
+      "truth": 0.0,
+      "passive_effect": -0.22895058972680993,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_03",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.20946119293346027,
+      "truth": 0.0,
+      "passive_effect": -0.20946119293346027,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            -0.02106459715552614,
+            0.05685126785905566
+          ],
+          "point": 0.011945699693575255
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_03",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.20946119293346027,
+      "truth": 0.0,
+      "passive_effect": -0.20946119293346027,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_03",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.23570812768839208,
+      "truth": 0.0,
+      "passive_effect": -0.23570812768839208,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            -0.018767178535190228,
+            0.06117921754136518
+          ],
+          "point": 0.019091488006892934
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_03",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.23570812768839208,
+      "truth": 0.0,
+      "passive_effect": -0.23570812768839208,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_03",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.21621873089504243,
+      "truth": 0.0,
+      "passive_effect": -0.21621873089504243,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            -0.020393072513788395,
+            0.056301535605570684
+          ],
+          "point": 0.012587912092500275
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_03",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.21621873089504243,
+      "truth": 0.0,
+      "passive_effect": -0.21621873089504243,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_04",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": -0.02226465822507931,
+      "truth": 0.0,
+      "passive_effect": 0.02226465822507931,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_04",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": -0.02226465822507931,
+      "truth": 0.0,
+      "passive_effect": 0.02226465822507931,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_04",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": -0.013747730324908603,
+      "truth": 0.0,
+      "passive_effect": 0.013747730324908603,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_04",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": -0.013747730324908603,
+      "truth": 0.0,
+      "passive_effect": 0.013747730324908603,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_04",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": -0.02226465822507931,
+      "truth": 0.0,
+      "passive_effect": 0.02226465822507931,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_04",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": -0.02226465822507931,
+      "truth": 0.0,
+      "passive_effect": 0.02226465822507931,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_04",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": -0.013747730324908603,
+      "truth": 0.0,
+      "passive_effect": 0.013747730324908603,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_04",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": -0.013747730324908603,
+      "truth": 0.0,
+      "passive_effect": 0.013747730324908603,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "compliant": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_05",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.3598703018490182,
+      "truth": 0.3598703018490182,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.35782637496353525,
+            0.3619142287345012
+          ],
+          "point": 0.3598703018490182
+        },
+        "compliant": {
+          "interval": [
+            0.3241088453340868,
+            0.3956317583639496
+          ],
+          "point": 0.3598703018490182
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_05",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.3598703018490182,
+      "truth": 0.3598703018490182,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.35725737770602234,
+            0.36248322599201405
+          ],
+          "point": 0.3598703018490182
+        },
+        "compliant": {
+          "interval": [
+            0.2171252385271737,
+            0.45047498930019
+          ],
+          "point": 0.3598703018490182
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_05",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.3598703018490182,
+      "truth": 0.3598703018490182,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.35782637496353525,
+            0.3619142287345012
+          ],
+          "point": 0.3598703018490182
+        },
+        "compliant": {
+          "interval": [
+            0.3241088453340868,
+            0.3956317583639496
+          ],
+          "point": 0.3598703018490182
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_05",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.3598703018490182,
+      "truth": 0.3598703018490182,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.35725737770602234,
+            0.36248322599201405
+          ],
+          "point": 0.3598703018490182
+        },
+        "compliant": {
+          "interval": [
+            0.2171252385271737,
+            0.45047498930019
+          ],
+          "point": 0.3598703018490182
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_05",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.39052285550086696,
+      "truth": 0.39052285550086696,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.388478928615384,
+            0.39256678238634996
+          ],
+          "point": 0.39052285550086696
+        },
+        "compliant": {
+          "interval": [
+            0.355542029001944,
+            0.42550368199979
+          ],
+          "point": 0.39052285550086696
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_05",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.39052285550086696,
+      "truth": 0.39052285550086696,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.3879099313578711,
+            0.39313577964386287
+          ],
+          "point": 0.39052285550086696
+        },
+        "compliant": {
+          "interval": [
+            0.24827866828113304,
+            0.48087710490098345
+          ],
+          "point": 0.39052285550086696
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_05",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.39052285550086696,
+      "truth": 0.39052285550086696,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.388478928615384,
+            0.39256678238634996
+          ],
+          "point": 0.39052285550086696
+        },
+        "compliant": {
+          "interval": [
+            0.355542029001944,
+            0.42550368199979
+          ],
+          "point": 0.39052285550086696
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_05",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.39052285550086696,
+      "truth": 0.39052285550086696,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.3879099313578711,
+            0.39313577964386287
+          ],
+          "point": 0.39052285550086696
+        },
+        "compliant": {
+          "interval": [
+            0.24827866828113304,
+            0.48087710490098345
+          ],
+          "point": 0.39052285550086696
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_06",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": -0.14383801093006157,
+      "truth": -0.14383801093006157,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            -0.14383801093006157,
+            -0.14383801093006157
+          ],
+          "point": -0.14383801093006157
+        },
+        "compliant": {
+          "interval": [
+            -0.14383801093006157,
+            -0.14383801093006157
+          ],
+          "point": -0.14383801093006157
+        }
+      },
+      "structural": [
+        -0.14383801093006157,
+        -0.14383801093006157
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scene": "wipe_stage_06",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": -0.14383801093006157,
+      "truth": -0.14383801093006157,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            -0.14383801093006157,
+            -0.14383801093006157
+          ],
+          "point": -0.14383801093006157
+        },
+        "compliant": {
+          "interval": [
+            -0.14383801093006157,
+            -0.14383801093006157
+          ],
+          "point": -0.14383801093006157
+        }
+      },
+      "structural": [
+        -0.14383801093006157,
+        -0.14383801093006157
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scene": "wipe_stage_06",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.24934974635835616,
+      "truth": 0.24934974635835616,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.24934974635835616,
+            0.24934974635835616
+          ],
+          "point": 0.24934974635835616
+        },
+        "compliant": {
+          "interval": [
+            0.24934974635835616,
+            0.24934974635835616
+          ],
+          "point": 0.24934974635835616
+        }
+      },
+      "structural": [
+        0.24934974635835616,
+        0.24934974635835616
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scene": "wipe_stage_06",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.24934974635835616,
+      "truth": 0.24934974635835616,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.24934974635835616,
+            0.24934974635835616
+          ],
+          "point": 0.24934974635835616
+        },
+        "compliant": {
+          "interval": [
+            0.24934974635835616,
+            0.24934974635835616
+          ],
+          "point": 0.24934974635835616
+        }
+      },
+      "structural": [
+        0.24934974635835616,
+        0.24934974635835616
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scene": "wipe_stage_06",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": -0.14383801093006157,
+      "truth": -0.14383801093006157,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            -0.14383801093006157,
+            -0.14383801093006157
+          ],
+          "point": -0.14383801093006157
+        },
+        "compliant": {
+          "interval": [
+            -0.14383801093006157,
+            -0.14383801093006157
+          ],
+          "point": -0.14383801093006157
+        }
+      },
+      "structural": [
+        -0.14383801093006157,
+        -0.14383801093006157
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scene": "wipe_stage_06",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": -0.14383801093006157,
+      "truth": -0.14383801093006157,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            -0.14383801093006157,
+            -0.14383801093006157
+          ],
+          "point": -0.14383801093006157
+        },
+        "compliant": {
+          "interval": [
+            -0.14383801093006157,
+            -0.14383801093006157
+          ],
+          "point": -0.14383801093006157
+        }
+      },
+      "structural": [
+        -0.14383801093006157,
+        -0.14383801093006157
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scene": "wipe_stage_06",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.24934974635835616,
+      "truth": 0.24934974635835616,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.24934974635835616,
+            0.24934974635835616
+          ],
+          "point": 0.24934974635835616
+        },
+        "compliant": {
+          "interval": [
+            0.24934974635835616,
+            0.24934974635835616
+          ],
+          "point": 0.24934974635835616
+        }
+      },
+      "structural": [
+        0.24934974635835616,
+        0.24934974635835616
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scene": "wipe_stage_06",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.24934974635835616,
+      "truth": 0.24934974635835616,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.24934974635835616,
+            0.24934974635835616
+          ],
+          "point": 0.24934974635835616
+        },
+        "compliant": {
+          "interval": [
+            0.24934974635835616,
+            0.24934974635835616
+          ],
+          "point": 0.24934974635835616
+        }
+      },
+      "structural": [
+        0.24934974635835616,
+        0.24934974635835616
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scene": "wipe_stage_07",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.06383041761144455,
+      "truth": 0.06383041761144455,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.060423872802306273,
+            0.06723696242058283
+          ],
+          "point": 0.06383041761144455
+        },
+        "compliant": {
+          "interval": [
+            0.0042279900865589,
+            0.12343284513633027
+          ],
+          "point": 0.06383041761144455
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_07",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.06383041761144455,
+      "truth": 0.06383041761144455,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.059475544039784736,
+            0.06818529118310436
+          ],
+          "point": 0.06383041761144455
+        },
+        "compliant": {
+          "interval": [
+            -0.08717739480717504,
+            0.2148382300300642
+          ],
+          "point": 0.06383041761144455
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_07",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.028193772019491498,
+      "truth": 0.028193772019491498,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.02478722721035323,
+            0.03160031682862978
+          ],
+          "point": 0.028193772019491498
+        },
+        "compliant": {
+          "interval": [
+            -0.03140865550539417,
+            0.08779619954437713
+          ],
+          "point": 0.028193772019491498
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_07",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.028193772019491498,
+      "truth": 0.028193772019491498,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.02383889844783163,
+            0.03254864559115137
+          ],
+          "point": 0.028193772019491498
+        },
+        "compliant": {
+          "interval": [
+            -0.12281404039912812,
+            0.17920158443811104
+          ],
+          "point": 0.028193772019491498
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_07",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.04939373640606447,
+      "truth": 0.04939373640606447,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.045987191596926213,
+            0.052800281215202735
+          ],
+          "point": 0.04939373640606447
+        },
+        "compliant": {
+          "interval": [
+            -0.00890764109214058,
+            0.10769511390426953
+          ],
+          "point": 0.04939373640606447
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_07",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.04939373640606447,
+      "truth": 0.04939373640606447,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.04503886283440463,
+            0.05374860997772432
+          ],
+          "point": 0.04939373640606447
+        },
+        "compliant": {
+          "interval": [
+            -0.10119667926079631,
+            0.19998415207292533
+          ],
+          "point": 0.04939373640606447
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_07",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.02442542983432297,
+      "truth": 0.02442542983432297,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.021018885025184703,
+            0.02783197464346124
+          ],
+          "point": 0.02442542983432297
+        },
+        "compliant": {
+          "interval": [
+            -0.03387594766388207,
+            0.08272680733252802
+          ],
+          "point": 0.02442542983432297
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_07",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.02442542983432297,
+      "truth": 0.02442542983432297,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.020070556262663186,
+            0.028780303405982772
+          ],
+          "point": 0.02442542983432297
+        },
+        "compliant": {
+          "interval": [
+            -0.12616498583253782,
+            0.17501584550118374
+          ],
+          "point": 0.02442542983432297
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_08",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": 0.02283881415135679,
+      "truth": 0.02283881415135679,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.01875096038039084,
+            0.026926667922322685
+          ],
+          "point": 0.02283881415135679
+        },
+        "compliant": {
+          "interval": [
+            -0.04868409887850608,
+            0.09436172718121963
+          ],
+          "point": 0.02283881415135679
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_08",
+      "active": 0,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": 0.02283881415135679,
+      "truth": 0.02283881415135679,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.017612965865365055,
+            0.028064662437348526
+          ],
+          "point": 0.02283881415135679
+        },
+        "compliant": {
+          "interval": [
+            -0.15837056075098677,
+            0.18939072543283975
+          ],
+          "point": 0.02283881415135679
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_08",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.07926498223100144,
+      "truth": 0.07926498223100144,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.07517712846003555,
+            0.08335283600196734
+          ],
+          "point": 0.07926498223100144
+        },
+        "compliant": {
+          "interval": [
+            0.0077420692011387175,
+            0.15078789526086422
+          ],
+          "point": 0.07926498223100144
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_08",
+      "active": 0,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.07926498223100144,
+      "truth": 0.07926498223100144,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.0740391339450097,
+            0.08449083051699319
+          ],
+          "point": 0.07926498223100144
+        },
+        "compliant": {
+          "interval": [
+            -0.10194439267134213,
+            0.24581689351248442
+          ],
+          "point": 0.07926498223100144
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_08",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "mid",
+      "baseline": -0.001836131645828614,
+      "truth": -0.001836131645828614,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            -0.005923985416794564,
+            0.00225172212513732
+          ],
+          "point": -0.001836131645828614
+        },
+        "compliant": {
+          "interval": [
+            -0.07179778464367469,
+            0.06812552135201745
+          ],
+          "point": -0.001836131645828614
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_08",
+      "active": 1,
+      "rank": "geometry",
+      "arm": "strong",
+      "baseline": -0.001836131645828614,
+      "truth": -0.001836131645828614,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            -0.007061979931820377,
+            0.0033897166401631353
+          ],
+          "point": -0.001836131645828614
+        },
+        "compliant": {
+          "interval": [
+            -0.18254463044606156,
+            0.16429838288389548
+          ],
+          "point": -0.001836131645828614
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_08",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "mid",
+      "baseline": 0.05266026778395873,
+      "truth": 0.05266026778395873,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.04857241401299278,
+            0.056748121554924695
+          ],
+          "point": 0.05266026778395873
+        },
+        "compliant": {
+          "interval": [
+            -0.01730138521388734,
+            0.1226219207818048
+          ],
+          "point": 0.05266026778395873
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "scene": "wipe_stage_08",
+      "active": 1,
+      "rank": "fastest",
+      "arm": "strong",
+      "baseline": 0.05266026778395873,
+      "truth": 0.05266026778395873,
+      "passive_effect": 0.0,
+      "point": {
+        "linear": {
+          "interval": [
+            0.04743441949796694,
+            0.05788611606995048
+          ],
+          "point": 0.05266026778395873
+        },
+        "compliant": {
+          "interval": [
+            -0.12804823101627422,
+            0.21879478231368282
+          ],
+          "point": 0.05266026778395873
+        }
+      },
+      "structural": [
+        -0.75,
+        0.75
+      ],
+      "treated_task_success": [
+        0.0,
+        0.0
+      ],
+      "stage_dormant": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ]
+}

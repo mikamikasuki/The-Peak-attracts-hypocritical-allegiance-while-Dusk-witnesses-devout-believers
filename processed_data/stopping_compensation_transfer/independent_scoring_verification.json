@@ -1,0 +1,878 @@
+{
+  "verified": {
+    "shared_covered": 67392,
+    "independent_covered": 67392,
+    "subset_selections": 18874080,
+    "curve_cells": 59904,
+    "contrast_cells": 67392
+  },
+  "paired_tolerance_trace_conditions": 762,
+  "alignment_endpoints": [
+    {
+      "scene": "transfer_stop_01",
+      "policy": "gate",
+      "selection": "speed",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "gate",
+      "selection": "coarse00",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "gate",
+      "selection": "coarse01",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "gate",
+      "selection": "coarse10",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "gate",
+      "selection": "coarse11",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "gate",
+      "selection": "dense00",
+      "alignment_shift": -0.6875
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "gate",
+      "selection": "dense01",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "gate",
+      "selection": "dense10",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "gate",
+      "selection": "dense11",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "uniform",
+      "selection": "speed",
+      "alignment_shift": 0.6875
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "uniform",
+      "selection": "coarse00",
+      "alignment_shift": -0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "uniform",
+      "selection": "coarse01",
+      "alignment_shift": -0.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "uniform",
+      "selection": "coarse10",
+      "alignment_shift": 0.6875
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "uniform",
+      "selection": "coarse11",
+      "alignment_shift": 0.6875
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "uniform",
+      "selection": "dense00",
+      "alignment_shift": -1.3125
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "uniform",
+      "selection": "dense01",
+      "alignment_shift": 0.6875
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "uniform",
+      "selection": "dense10",
+      "alignment_shift": 0.6875
+    },
+    {
+      "scene": "transfer_stop_01",
+      "policy": "uniform",
+      "selection": "dense11",
+      "alignment_shift": 0.6875
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "gate",
+      "selection": "speed",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "gate",
+      "selection": "coarse00",
+      "alignment_shift": -0.625
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "gate",
+      "selection": "coarse01",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "gate",
+      "selection": "coarse10",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "gate",
+      "selection": "coarse11",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "gate",
+      "selection": "dense00",
+      "alignment_shift": -0.625
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "gate",
+      "selection": "dense01",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "gate",
+      "selection": "dense10",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "gate",
+      "selection": "dense11",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "uniform",
+      "selection": "speed",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "uniform",
+      "selection": "coarse00",
+      "alignment_shift": -0.625
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "uniform",
+      "selection": "coarse01",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "uniform",
+      "selection": "coarse10",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "uniform",
+      "selection": "coarse11",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "uniform",
+      "selection": "dense00",
+      "alignment_shift": -0.625
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "uniform",
+      "selection": "dense01",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "uniform",
+      "selection": "dense10",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_02",
+      "policy": "uniform",
+      "selection": "dense11",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "gate",
+      "selection": "speed",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "gate",
+      "selection": "coarse00",
+      "alignment_shift": -0.75
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "gate",
+      "selection": "coarse01",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "gate",
+      "selection": "coarse10",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "gate",
+      "selection": "coarse11",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "gate",
+      "selection": "dense00",
+      "alignment_shift": -0.75
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "gate",
+      "selection": "dense01",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "gate",
+      "selection": "dense10",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "gate",
+      "selection": "dense11",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "uniform",
+      "selection": "speed",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "uniform",
+      "selection": "coarse00",
+      "alignment_shift": -0.75
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "uniform",
+      "selection": "coarse01",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "uniform",
+      "selection": "coarse10",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "uniform",
+      "selection": "coarse11",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "uniform",
+      "selection": "dense00",
+      "alignment_shift": -0.75
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "uniform",
+      "selection": "dense01",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "uniform",
+      "selection": "dense10",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_03",
+      "policy": "uniform",
+      "selection": "dense11",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "gate",
+      "selection": "speed",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "gate",
+      "selection": "coarse00",
+      "alignment_shift": -0.6875
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "gate",
+      "selection": "coarse01",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "gate",
+      "selection": "coarse10",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "gate",
+      "selection": "coarse11",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "gate",
+      "selection": "dense00",
+      "alignment_shift": -0.6875
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "gate",
+      "selection": "dense01",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "gate",
+      "selection": "dense10",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "gate",
+      "selection": "dense11",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "uniform",
+      "selection": "speed",
+      "alignment_shift": 1.0
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "uniform",
+      "selection": "coarse00",
+      "alignment_shift": -1.0
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "uniform",
+      "selection": "coarse01",
+      "alignment_shift": 0.0
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "uniform",
+      "selection": "coarse10",
+      "alignment_shift": 0.0
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "uniform",
+      "selection": "coarse11",
+      "alignment_shift": 1.0
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "uniform",
+      "selection": "dense00",
+      "alignment_shift": -1.0
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "uniform",
+      "selection": "dense01",
+      "alignment_shift": 0.0
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "uniform",
+      "selection": "dense10",
+      "alignment_shift": 1.0
+    },
+    {
+      "scene": "transfer_stop_04",
+      "policy": "uniform",
+      "selection": "dense11",
+      "alignment_shift": 1.0
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "gate",
+      "selection": "speed",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "gate",
+      "selection": "coarse00",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "gate",
+      "selection": "coarse01",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "gate",
+      "selection": "coarse10",
+      "alignment_shift": -0.625
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "gate",
+      "selection": "coarse11",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "gate",
+      "selection": "dense00",
+      "alignment_shift": -0.625
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "gate",
+      "selection": "dense01",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "gate",
+      "selection": "dense10",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "gate",
+      "selection": "dense11",
+      "alignment_shift": 0.375
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "uniform",
+      "selection": "speed",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "uniform",
+      "selection": "coarse00",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "uniform",
+      "selection": "coarse01",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "uniform",
+      "selection": "coarse10",
+      "alignment_shift": 1.3125
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "uniform",
+      "selection": "coarse11",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "uniform",
+      "selection": "dense00",
+      "alignment_shift": -0.6875
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "uniform",
+      "selection": "dense01",
+      "alignment_shift": 0.3125
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "uniform",
+      "selection": "dense10",
+      "alignment_shift": 1.3125
+    },
+    {
+      "scene": "transfer_stop_05",
+      "policy": "uniform",
+      "selection": "dense11",
+      "alignment_shift": 1.3125
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "gate",
+      "selection": "speed",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "gate",
+      "selection": "coarse00",
+      "alignment_shift": -0.75
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "gate",
+      "selection": "coarse01",
+      "alignment_shift": -0.75
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "gate",
+      "selection": "coarse10",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "gate",
+      "selection": "coarse11",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "gate",
+      "selection": "dense00",
+      "alignment_shift": -0.75
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "gate",
+      "selection": "dense01",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "gate",
+      "selection": "dense10",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "gate",
+      "selection": "dense11",
+      "alignment_shift": 0.25
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "uniform",
+      "selection": "speed",
+      "alignment_shift": 0.125
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "uniform",
+      "selection": "coarse00",
+      "alignment_shift": -0.875
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "uniform",
+      "selection": "coarse01",
+      "alignment_shift": -0.875
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "uniform",
+      "selection": "coarse10",
+      "alignment_shift": 1.125
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "uniform",
+      "selection": "coarse11",
+      "alignment_shift": 1.125
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "uniform",
+      "selection": "dense00",
+      "alignment_shift": -0.875
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "uniform",
+      "selection": "dense01",
+      "alignment_shift": 0.125
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "uniform",
+      "selection": "dense10",
+      "alignment_shift": 1.125
+    },
+    {
+      "scene": "transfer_stop_06",
+      "policy": "uniform",
+      "selection": "dense11",
+      "alignment_shift": 1.125
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "gate",
+      "selection": "speed",
+      "alignment_shift": 0.75
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "gate",
+      "selection": "coarse00",
+      "alignment_shift": -0.25
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "gate",
+      "selection": "coarse01",
+      "alignment_shift": -0.25
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "gate",
+      "selection": "coarse10",
+      "alignment_shift": 0.75
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "gate",
+      "selection": "coarse11",
+      "alignment_shift": 0.75
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "gate",
+      "selection": "dense00",
+      "alignment_shift": -1.25
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "gate",
+      "selection": "dense01",
+      "alignment_shift": -0.25
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "gate",
+      "selection": "dense10",
+      "alignment_shift": 0.75
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "gate",
+      "selection": "dense11",
+      "alignment_shift": 0.75
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "uniform",
+      "selection": "speed",
+      "alignment_shift": 0.125
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "uniform",
+      "selection": "coarse00",
+      "alignment_shift": 0.125
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "uniform",
+      "selection": "coarse01",
+      "alignment_shift": 0.125
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "uniform",
+      "selection": "coarse10",
+      "alignment_shift": 1.125
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "uniform",
+      "selection": "coarse11",
+      "alignment_shift": 0.125
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "uniform",
+      "selection": "dense00",
+      "alignment_shift": -0.875
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "uniform",
+      "selection": "dense01",
+      "alignment_shift": 0.125
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "uniform",
+      "selection": "dense10",
+      "alignment_shift": 1.125
+    },
+    {
+      "scene": "transfer_stop_07",
+      "policy": "uniform",
+      "selection": "dense11",
+      "alignment_shift": 1.125
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "gate",
+      "selection": "speed",
+      "alignment_shift": 0.9375
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "gate",
+      "selection": "coarse00",
+      "alignment_shift": -1.0625
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "gate",
+      "selection": "coarse01",
+      "alignment_shift": -0.0625
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "gate",
+      "selection": "coarse10",
+      "alignment_shift": -0.0625
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "gate",
+      "selection": "coarse11",
+      "alignment_shift": 0.9375
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "gate",
+      "selection": "dense00",
+      "alignment_shift": -1.0625
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "gate",
+      "selection": "dense01",
+      "alignment_shift": -0.0625
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "gate",
+      "selection": "dense10",
+      "alignment_shift": 0.9375
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "gate",
+      "selection": "dense11",
+      "alignment_shift": 0.9375
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "uniform",
+      "selection": "speed",
+      "alignment_shift": 0.0
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "uniform",
+      "selection": "coarse00",
+      "alignment_shift": -1.0
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "uniform",
+      "selection": "coarse01",
+      "alignment_shift": 0.0
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "uniform",
+      "selection": "coarse10",
+      "alignment_shift": 1.0
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "uniform",
+      "selection": "coarse11",
+      "alignment_shift": 1.0
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "uniform",
+      "selection": "dense00",
+      "alignment_shift": -1.0
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "uniform",
+      "selection": "dense01",
+      "alignment_shift": 0.0
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "uniform",
+      "selection": "dense10",
+      "alignment_shift": 1.0
+    },
+    {
+      "scene": "transfer_stop_08",
+      "policy": "uniform",
+      "selection": "dense11",
+      "alignment_shift": 1.0
+    }
+  ],
+  "predisclosure_sha256": "ca79f87f8b2d5c8e5e43e6582fad044188499474211f5b0ee4ab3afe4f876d4e",
+  "trace_sha256": "5c53abc47e697c443cb53d669f12db3ac1ea4a92c5c8b3229e6420b57d59cef5"
+}

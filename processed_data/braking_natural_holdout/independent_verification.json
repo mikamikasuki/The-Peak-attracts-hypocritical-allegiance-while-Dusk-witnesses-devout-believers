@@ -1,0 +1,15 @@
+{
+  "file_hashes_verified": {
+    "seal": 3,
+    "design": 34,
+    "native": 63
+  },
+  "trajectories": 576,
+  "recomputed_intervals": 3024,
+  "recomputed_truth_values": 6048,
+  "max_independent_work_difference_m_by_grid": [
+    1.0562289273513548e-05,
+    3.762981708621549e-06
+  ],
+  "independent_work_label_disagreements": []
+}

@@ -1,0 +1,16 @@
+{
+  "files_checked": {
+    "design": 47,
+    "mask": 84,
+    "seal": 17,
+    "reveal": 17
+  },
+  "geometry_tests": 620,
+  "decoded_trajectories": 1240,
+  "success_grid_disagreements": 13,
+  "certified_exact_pairs": 338,
+  "sampled_force_values": 44544,
+  "query_coordinates": 526,
+  "query_separation_certificates": 692,
+  "scored_prefixes": 672
+}

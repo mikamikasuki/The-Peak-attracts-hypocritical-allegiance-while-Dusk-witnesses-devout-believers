@@ -1,0 +1,1597 @@
+{
+  "seed": 2026121101,
+  "fixtures": [
+    {
+      "id": "N01",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.768,
+      "mass": 0.18172847822723984,
+      "stiffness": 934.8930157605989,
+      "length": 0.010707590588239422,
+      "force": 10.010451656568959,
+      "legal": [
+        0.52992,
+        1.08288
+      ],
+      "trigger": 1.037537713072164,
+      "width": 0.08889423889056916,
+      "hardness": 7.356341196499851,
+      "plateau": 0.5638322534200896,
+      "seat": 0.8537927057847995,
+      "cap": 1.0679001875117218,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8537927057847995,
+          1.0417170754049068
+        ],
+        "crush": [
+          0.8537927057847995,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N02",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.569,
+      "mass": 0.28803842160909243,
+      "stiffness": 1020.0412933274949,
+      "length": 0.00956155661724268,
+      "force": 9.75318257807629,
+      "legal": [
+        0.39261,
+        0.80229
+      ],
+      "trigger": 0.9664399917045989,
+      "width": 0.03665220956612437,
+      "hardness": 4.253829106421025,
+      "plateau": 0.7137546728689832,
+      "seat": 0.9674975917964617,
+      "cap": 1.1176170629473192,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9674994726604395,
+          1.0040277277754177
+        ],
+        "crush": [
+          0.9674930286048891,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N03",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.753,
+      "mass": 0.20340946924746445,
+      "stiffness": 1051.4369356131733,
+      "length": 0.010473430253655078,
+      "force": 11.012151411261396,
+      "legal": [
+        0.51957,
+        1.06173
+      ],
+      "trigger": 1.0805363054219899,
+      "width": 0.06472869155414344,
+      "hardness": 6.718865888343208,
+      "plateau": 0.740344215346163,
+      "seat": 0.9077514557995496,
+      "cap": 1.1519795230166339,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9077514557995496,
+          1.091465781446859
+        ],
+        "crush": [
+          0.9077514557995496,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N04",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.694,
+      "mass": 0.20963615532802732,
+      "stiffness": 1061.3931207944959,
+      "length": 0.009753363926819771,
+      "force": 10.352153376531696,
+      "legal": [
+        0.47886,
+        0.97854
+      ],
+      "trigger": 0.9072931053961829,
+      "width": 0.06960066475406311,
+      "hardness": 5.574974873544924,
+      "plateau": 0.5254924171856548,
+      "seat": 0.8959331265025431,
+      "cap": 1.0050997895517906,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8959331265025431,
+          0.9255979518631037
+        ],
+        "crush": [
+          0.8959331265025431,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N05",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.691,
+      "mass": 0.19760754186353577,
+      "stiffness": 785.4077394953644,
+      "length": 0.010960546704575715,
+      "force": 8.608498210874178,
+      "legal": [
+        0.47679,
+        0.97431
+      ],
+      "trigger": 1.019419762236899,
+      "width": 0.08855850697613071,
+      "hardness": 9.235291509990795,
+      "plateau": 0.6102535111216714,
+      "seat": 0.8601685770381203,
+      "cap": 1.04533249095197,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8601685770381203,
+          1.02225731167287
+        ],
+        "crush": [
+          0.8601685770381203,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N06",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.645,
+      "mass": 0.2764774414220771,
+      "stiffness": 698.3382267816424,
+      "length": 0.012833841093102184,
+      "force": 8.962361831754356,
+      "legal": [
+        0.44505,
+        0.90945
+      ],
+      "trigger": 1.085722725943537,
+      "width": 0.09232409030353458,
+      "hardness": 7.479264404533952,
+      "plateau": 0.6822994973310302,
+      "seat": 0.9482270889238837,
+      "cap": 0.9460943017616089,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9482270889238837,
+          0.9460943017616089
+        ],
+        "crush": [
+          0.9482270889238837,
+          0.9460943017616089
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N07",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.805,
+      "mass": 0.2193564698140325,
+      "stiffness": 941.7116362827766,
+      "length": 0.012286045973211403,
+      "force": 11.569912456878328,
+      "legal": [
+        0.55545,
+        1.13505
+      ],
+      "trigger": 0.9208422313695965,
+      "width": 0.04535489972979653,
+      "hardness": 6.1193367249365185,
+      "plateau": 0.5490495266079899,
+      "seat": 0.8382179480963305,
+      "cap": 1.0212503104143051,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8382179480963305,
+          0.9379855568681672
+        ],
+        "crush": [
+          0.8382179480963305,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N08",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.576,
+      "mass": 0.1693117497168552,
+      "stiffness": 997.9618910250127,
+      "length": 0.007502552682711815,
+      "force": 7.487261662753865,
+      "legal": [
+        0.39744,
+        0.81216
+      ],
+      "trigger": 1.0547016517673564,
+      "width": 0.037733023323571535,
+      "hardness": 8.711093110667253,
+      "plateau": 0.5865624775213563,
+      "seat": 0.8225782046819571,
+      "cap": 1.0676255331532976,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8225782046819571,
+          1.0561932986458322
+        ],
+        "crush": [
+          0.8225782046819571,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N09",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.643,
+      "mass": 0.27304059289606275,
+      "stiffness": 883.5535099020622,
+      "length": 0.011303375465833982,
+      "force": 9.987137066578471,
+      "legal": [
+        0.44367,
+        0.90663
+      ],
+      "trigger": 1.043137326233505,
+      "width": 0.0929038001816498,
+      "hardness": 5.664194030223134,
+      "plateau": 0.596249542054418,
+      "seat": 0.9546320549916442,
+      "cap": 1.0119466989569554,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9546320549916442,
+          1.0119466989569554
+        ],
+        "crush": [
+          0.9546320549916442,
+          1.0119466989569554
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N10",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.731,
+      "mass": 0.178536992400806,
+      "stiffness": 1013.2922836097009,
+      "length": 0.009703180638571578,
+      "force": 9.83215806753563,
+      "legal": [
+        0.50439,
+        1.03071
+      ],
+      "trigger": 0.9389998294027867,
+      "width": 0.06520601309273731,
+      "hardness": 5.241706422403,
+      "plateau": 0.6530694176466708,
+      "seat": 0.9202791280557187,
+      "cap": 1.006880775606364,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9202791280557187,
+          0.952323552302002
+        ],
+        "crush": [
+          0.9202791280557187,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N11",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.753,
+      "mass": 0.21971753805314923,
+      "stiffness": 1048.4297600551126,
+      "length": 0.010900782345162164,
+      "force": 11.428704618551375,
+      "legal": [
+        0.51957,
+        1.06173
+      ],
+      "trigger": 1.1097375690778826,
+      "width": 0.08895487651501008,
+      "hardness": 9.274251566334762,
+      "plateau": 0.7066180976731464,
+      "seat": 0.8356809224606636,
+      "cap": 1.1097485909803275,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8356809224606636,
+          1.1097387575243247
+        ],
+        "crush": [
+          0.8356809224606636,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N12",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.798,
+      "mass": 0.27436227716168116,
+      "stiffness": 887.3866549281175,
+      "length": 0.014031646796007094,
+      "force": 12.451496113441573,
+      "legal": [
+        0.55062,
+        1.12518
+      ],
+      "trigger": 1.0252991727375005,
+      "width": 0.05553862173985419,
+      "hardness": 5.2279650418147545,
+      "plateau": 0.6410543208260389,
+      "seat": 0.940463029085822,
+      "cap": 1.0283614114822897,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.940463029085822,
+          1.0258856217395322
+        ],
+        "crush": [
+          0.940463029085822,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N13",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.542,
+      "mass": 0.2132734333931562,
+      "stiffness": 749.8745084031351,
+      "length": 0.009140571952724871,
+      "force": 6.8542818995730475,
+      "legal": [
+        0.37398,
+        0.76422
+      ],
+      "trigger": 0.9164214906068306,
+      "width": 0.05576741722134022,
+      "hardness": 4.692265434970766,
+      "plateau": 0.6917060492425571,
+      "seat": 0.9753112202220914,
+      "cap": 1.1478361764628566,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9818537333829332,
+          0.9703783206452887
+        ],
+        "crush": [
+          0.9663482357033375,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N14",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.518,
+      "mass": 0.25261166055553214,
+      "stiffness": 830.3845469623899,
+      "length": 0.009034764304075713,
+      "force": 7.502328663551883,
+      "legal": [
+        0.35742,
+        0.73038
+      ],
+      "trigger": 1.0771557614660596,
+      "width": 0.045809874596439384,
+      "hardness": 6.565733837409244,
+      "plateau": 0.7749974266394087,
+      "seat": 0.8850540028943146,
+      "cap": 1.1565057897430253,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8850540028943146,
+          1.089614335800503
+        ],
+        "crush": [
+          0.8850540028943146,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N15",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.593,
+      "mass": 0.2726301898828615,
+      "stiffness": 870.384593329354,
+      "length": 0.010495087624440794,
+      "force": 9.134762573954836,
+      "legal": [
+        0.40917,
+        0.83613
+      ],
+      "trigger": 1.1123653728212908,
+      "width": 0.041039039725418634,
+      "hardness": 6.4246944742882235,
+      "plateau": 0.8618432559840226,
+      "seat": 0.9481288809757049,
+      "cap": 1.063401357716657,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9481288809757049,
+          1.063401357716657
+        ],
+        "crush": [
+          0.9481288809757049,
+          1.063401357716657
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N16",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.589,
+      "mass": 0.24028054140835825,
+      "stiffness": 892.4901734500022,
+      "length": 0.009664354992790966,
+      "force": 8.625341863798404,
+      "legal": [
+        0.40641,
+        0.83049
+      ],
+      "trigger": 1.0955090728342167,
+      "width": 0.06341362684148323,
+      "hardness": 3.399429412243871,
+      "plateau": 0.6004926214652039,
+      "seat": 0.9676157721177983,
+      "cap": 0.9513993589400457,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9676157721177983,
+          0.9513993589400457
+        ],
+        "crush": [
+          0.9676157721177983,
+          0.9513993589400457
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N17",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.515,
+      "mass": 0.21274391303843004,
+      "stiffness": 704.431066412485,
+      "length": 0.008949866354823808,
+      "force": 6.304563900577755,
+      "legal": [
+        0.35535,
+        0.72615
+      ],
+      "trigger": 1.0085149594085332,
+      "width": 0.04115630875069423,
+      "hardness": 5.6232417044527345,
+      "plateau": 0.6094760757906027,
+      "seat": 0.8490483677658961,
+      "cap": 0.9834033761574851,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8490483677658961,
+          0.9834033761574851
+        ],
+        "crush": [
+          0.8490483677658961,
+          0.9834033761574851
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N18",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.533,
+      "mass": 0.2537663606197866,
+      "stiffness": 951.7807476002226,
+      "length": 0.00870313613442325,
+      "force": 8.283477416487873,
+      "legal": [
+        0.36777,
+        0.75153
+      ],
+      "trigger": 1.0634063148993056,
+      "width": 0.048208612511737775,
+      "hardness": 3.529977554792745,
+      "plateau": 0.7581931260430566,
+      "seat": 0.8407176238847124,
+      "cap": 1.0973346815407,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8407176238847124,
+          1.0731267142915493
+        ],
+        "crush": [
+          0.8407176238847124,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N19",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.801,
+      "mass": 0.18428907600017425,
+      "stiffness": 683.2644969041659,
+      "length": 0.013154910112278933,
+      "force": 8.98828303968579,
+      "legal": [
+        0.55269,
+        1.12941
+      ],
+      "trigger": 0.9877844964690644,
+      "width": 0.036100696435722744,
+      "hardness": 8.462999013928236,
+      "plateau": 0.739693658734647,
+      "seat": 0.87434143083713,
+      "cap": 1.0578525406268229,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.87434143083713,
+          0.9963205987553309
+        ],
+        "crush": [
+          0.87434143083713,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N20",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.756,
+      "mass": 0.21654306476733343,
+      "stiffness": 761.9631037039474,
+      "length": 0.012744622146170224,
+      "force": 9.710931846029927,
+      "legal": [
+        0.52164,
+        1.06596
+      ],
+      "trigger": 0.9567560786532033,
+      "width": 0.07832656041916142,
+      "hardness": 7.1311058991527165,
+      "plateau": 0.5839374107106907,
+      "seat": 0.8668213195258722,
+      "cap": 1.0802955015585964,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8668213195258722,
+          0.975024162181735
+        ],
+        "crush": [
+          0.8668213195258722,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N21",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.559,
+      "mass": 0.16232451942185594,
+      "stiffness": 844.686056837766,
+      "length": 0.0077491881929848535,
+      "force": 6.545631218426149,
+      "legal": [
+        0.38571,
+        0.78819
+      ],
+      "trigger": 1.0375625538082107,
+      "width": 0.09387100174303273,
+      "hardness": 3.655605810393382,
+      "plateau": 0.6769550356316741,
+      "seat": 0.9167382298538688,
+      "cap": 1.147567518301949,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9167382298538688,
+          1.0687802724577207
+        ],
+        "crush": [
+          0.9167382298538688,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N22",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.772,
+      "mass": 0.22444930233870447,
+      "stiffness": 1055.7892971090598,
+      "length": 0.011256096370044207,
+      "force": 11.884066074720813,
+      "legal": [
+        0.53268,
+        1.08852
+      ],
+      "trigger": 1.0713313743774995,
+      "width": 0.05171274169611805,
+      "hardness": 4.666555181623593,
+      "plateau": 0.8126009593279496,
+      "seat": 0.8796175020456466,
+      "cap": 1.125617646931938,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8796175020456466,
+          1.083193488189246
+        ],
+        "crush": [
+          0.8796175020456466,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N23",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.61,
+      "mass": 0.2593457449572165,
+      "stiffness": 715.5510501817375,
+      "length": 0.011613124628540054,
+      "force": 8.309783523843237,
+      "legal": [
+        0.4209,
+        0.8601
+      ],
+      "trigger": 0.9573484381540309,
+      "width": 0.09198232954137595,
+      "hardness": 5.786378424708648,
+      "plateau": 0.5843687174405672,
+      "seat": 0.9393195000908185,
+      "cap": 1.1214055237635634,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9393195000908185,
+          0.9876504794331501
+        ],
+        "crush": [
+          0.9393195000908185,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "N24",
+      "panel": "natural",
+      "role": "natural",
+      "subtype": "natural",
+      "v0": 0.574,
+      "mass": 0.2191847740821969,
+      "stiffness": 851.2365162727907,
+      "length": 0.009210685650414838,
+      "force": 7.8404719655429105,
+      "legal": [
+        0.39606,
+        0.80934
+      ],
+      "trigger": 0.9636818946063828,
+      "width": 0.08565130917203984,
+      "hardness": 4.353239256637146,
+      "plateau": 0.6535222697217452,
+      "seat": 0.9208801755539366,
+      "cap": 1.0648633329631758,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9208801755539366,
+          0.9878420169969202
+        ],
+        "crush": [
+          0.9208801755539366,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "E01",
+      "panel": "theory",
+      "role": "reversal_support",
+      "subtype": "wider_overload_window",
+      "v0": 0.811,
+      "mass": 0.18912710706048538,
+      "stiffness": 1056.1574992104916,
+      "length": 0.010852590108069037,
+      "force": 11.462044428494712,
+      "legal": [
+        0.55959,
+        1.14351
+      ],
+      "trigger": 0.8625514304832624,
+      "width": 0.057552924126997376,
+      "hardness": 4.506755838129795,
+      "plateau": 0.5995526221538375,
+      "seat": 0.787874442983117,
+      "cap": 1.1818890383734029,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.787874442983117,
+          0.9427931806919212
+        ],
+        "crush": [
+          0.787874442983117,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.9427931806919213
+      }
+    },
+    {
+      "id": "E02",
+      "panel": "theory",
+      "role": "reversal_support",
+      "subtype": "wider_overload_window",
+      "v0": 0.606,
+      "mass": 0.24732635577295226,
+      "stiffness": 767.561894774753,
+      "length": 0.01087805174257182,
+      "force": 8.34957800698623,
+      "legal": [
+        0.41814,
+        0.85446
+      ],
+      "trigger": 0.8722640348690122,
+      "width": 0.07814654603951188,
+      "hardness": 7.314841112599481,
+      "plateau": 0.5951507558207527,
+      "seat": 0.7754834545843897,
+      "cap": 1.3043837902469955,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.7754834545843897,
+          0.9430952670343716
+        ],
+        "crush": [
+          0.7754834545843897,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.9430952670343716
+      }
+    },
+    {
+      "id": "E03",
+      "panel": "theory",
+      "role": "reversal_support",
+      "subtype": "wider_overload_window",
+      "v0": 0.593,
+      "mass": 0.2537389462800774,
+      "stiffness": 1053.8705148559068,
+      "length": 0.009201415291851596,
+      "force": 9.697100271026654,
+      "legal": [
+        0.40917,
+        0.83613
+      ],
+      "trigger": 0.8981734952665561,
+      "width": 0.04429558695461445,
+      "hardness": 6.6245284750687965,
+      "plateau": 0.6101552665138622,
+      "seat": 0.7923085321740618,
+      "cap": 1.1555656343858272,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.7923085321740618,
+          0.9415478999075804
+        ],
+        "crush": [
+          0.7923085321740618,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.9415478999075804
+      }
+    },
+    {
+      "id": "E04",
+      "panel": "theory",
+      "role": "reversal_support",
+      "subtype": "wider_overload_window",
+      "v0": 0.658,
+      "mass": 0.25246226571285113,
+      "stiffness": 720.9935785318291,
+      "length": 0.012312845583413515,
+      "force": 8.877482599095137,
+      "legal": [
+        0.45402,
+        0.92778
+      ],
+      "trigger": 0.8850536207452886,
+      "width": 0.06109560384117406,
+      "hardness": 4.755163236924041,
+      "plateau": 0.6363056394621535,
+      "seat": 0.7748919713766067,
+      "cap": 1.096781309094208,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.7748919713766067,
+          0.9335752769838936
+        ],
+        "crush": [
+          0.7748919713766067,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.9335752769838938
+      }
+    },
+    {
+      "id": "E05",
+      "panel": "theory",
+      "role": "reversal_support",
+      "subtype": "narrower_overload_window",
+      "v0": 0.626,
+      "mass": 0.16673683380813417,
+      "stiffness": 941.6704380429845,
+      "length": 0.008329916346231779,
+      "force": 7.844035974617497,
+      "legal": [
+        0.43194,
+        0.88266
+      ],
+      "trigger": 0.8993558638530343,
+      "width": 0.06778766064630791,
+      "hardness": 6.069710974014305,
+      "plateau": 0.6072615507135795,
+      "seat": 0.7836975900147019,
+      "cap": 1.194450335298932,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.7836975900147019,
+          0.9542728622305305
+        ],
+        "crush": [
+          0.7836975900147019,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.9542728622305305
+      }
+    },
+    {
+      "id": "E06",
+      "panel": "theory",
+      "role": "reversal_support",
+      "subtype": "narrower_overload_window",
+      "v0": 0.754,
+      "mass": 0.2454256809102074,
+      "stiffness": 914.6475219425377,
+      "length": 0.012351066701580003,
+      "force": 11.296872551947143,
+      "legal": [
+        0.52026,
+        1.06314
+      ],
+      "trigger": 0.8869126139220289,
+      "width": 0.05051530748164214,
+      "hardness": 6.696529285642366,
+      "plateau": 0.6674241701541027,
+      "seat": 0.8105824977495559,
+      "cap": 1.302399030936224,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8105824977495559,
+          0.9604425594068037
+        ],
+        "crush": [
+          0.8105824977495559,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.9604425594068037
+      }
+    },
+    {
+      "id": "E07",
+      "panel": "theory",
+      "role": "reversal_support",
+      "subtype": "narrower_overload_window",
+      "v0": 0.76,
+      "mass": 0.25314631559882056,
+      "stiffness": 709.5121919613293,
+      "length": 0.014355537778452134,
+      "force": 10.185429075973246,
+      "legal": [
+        0.5244,
+        1.0716
+      ],
+      "trigger": 0.9032660926644739,
+      "width": 0.05988088116709618,
+      "hardness": 4.39048473204341,
+      "plateau": 0.7041851837218203,
+      "seat": 0.7813785165369282,
+      "cap": 1.13318090205656,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.7813785165369282,
+          0.9604850146126844
+        ],
+        "crush": [
+          0.7813785165369282,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.9604850146126844
+      }
+    },
+    {
+      "id": "E08",
+      "panel": "theory",
+      "role": "reversal_support",
+      "subtype": "narrower_overload_window",
+      "v0": 0.532,
+      "mass": 0.21256261464446935,
+      "stiffness": 727.3266732660504,
+      "length": 0.009094740600745266,
+      "force": 6.614847425357736,
+      "legal": [
+        0.36708,
+        0.75012
+      ],
+      "trigger": 0.8994695657745686,
+      "width": 0.05958676376814301,
+      "hardness": 4.4762677001299025,
+      "plateau": 0.6553191868221201,
+      "seat": 0.8137042554021657,
+      "cap": 1.1891258726300982,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8137042554021657,
+          0.9716980611196256
+        ],
+        "crush": [
+          0.8137042554021657,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.9716980611196256
+      }
+    },
+    {
+      "id": "X01",
+      "panel": "theory",
+      "role": "excluded",
+      "subtype": "same_contract_window",
+      "v0": 0.649,
+      "mass": 0.2849417526126248,
+      "stiffness": 909.7803176864645,
+      "length": 0.01148562080110167,
+      "force": 10.449391741252542,
+      "legal": [
+        0.44781,
+        0.91509
+      ],
+      "trigger": 1.0685432764144858,
+      "width": 0.05227026795045701,
+      "hardness": 5.263869556259967,
+      "plateau": 0.694535946230639,
+      "seat": 0.7852256670048747,
+      "cap": 0.9771555219247376,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.7852256670048747,
+          0.9771555219247376
+        ],
+        "crush": [
+          0.7852256670048747,
+          0.9771555219247376
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "X02",
+      "panel": "theory",
+      "role": "excluded",
+      "subtype": "same_contract_window",
+      "v0": 0.529,
+      "mass": 0.2643081052836247,
+      "stiffness": 980.1198113810391,
+      "length": 0.008687030150886796,
+      "force": 8.514330352948566,
+      "legal": [
+        0.36501,
+        0.74589
+      ],
+      "trigger": 1.0964607426767006,
+      "width": 0.07582248349303339,
+      "hardness": 4.3483223487423235,
+      "plateau": 0.7023115574124692,
+      "seat": 0.8214283300412428,
+      "cap": 0.9918669226717417,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8214283300412428,
+          0.9918669226717417
+        ],
+        "crush": [
+          0.8214283300412428,
+          0.9918669226717417
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "X03",
+      "panel": "theory",
+      "role": "excluded",
+      "subtype": "same_contract_window",
+      "v0": 0.575,
+      "mass": 0.20683453971931023,
+      "stiffness": 793.7624707106655,
+      "length": 0.009281840389802919,
+      "force": 7.367576560552012,
+      "legal": [
+        0.39675,
+        0.81075
+      ],
+      "trigger": 1.089697770439862,
+      "width": 0.05662597547077797,
+      "hardness": 5.748370475745877,
+      "plateau": 0.736517130061856,
+      "seat": 0.8223046004777831,
+      "cap": 0.9429552949280448,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8223046004777831,
+          0.9429552949280448
+        ],
+        "crush": [
+          0.8223046004777831,
+          0.9429552949280448
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "X04",
+      "panel": "theory",
+      "role": "excluded",
+      "subtype": "same_contract_window",
+      "v0": 0.519,
+      "mass": 0.23941624793880062,
+      "stiffness": 919.6228983840535,
+      "length": 0.00837412192399117,
+      "force": 7.701034275162207,
+      "legal": [
+        0.35811,
+        0.73179
+      ],
+      "trigger": 1.0599467217009153,
+      "width": 0.06099947355607717,
+      "hardness": 3.7764255288384465,
+      "plateau": 0.7811875805911266,
+      "seat": 0.7877227182283798,
+      "cap": 0.9602833964841536,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.7877227182283798,
+          0.9602833964841536
+        ],
+        "crush": [
+          0.7877227182283798,
+          0.9602833964841536
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "X05",
+      "panel": "theory",
+      "role": "excluded",
+      "subtype": "all_crush_commands_pass",
+      "v0": 0.512,
+      "mass": 0.23485541817651906,
+      "stiffness": 826.8176751591818,
+      "length": 0.00862909751548091,
+      "force": 7.134690346471798,
+      "legal": [
+        0.35328,
+        0.72192
+      ],
+      "trigger": 0.8902172931718753,
+      "width": 0.048435989249673336,
+      "hardness": 7.0525357866107345,
+      "plateau": 0.6261021135479833,
+      "seat": 0.6020581495917082,
+      "cap": 1.6577072120140712,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.6020581495917082,
+          1.0342939073041657
+        ],
+        "crush": [
+          0.6020581495917082,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "X06",
+      "panel": "theory",
+      "role": "excluded",
+      "subtype": "all_crush_commands_pass",
+      "v0": 0.544,
+      "mass": 0.16824700898428,
+      "stiffness": 759.7994199286842,
+      "length": 0.00809511638397096,
+      "force": 6.150664732796323,
+      "legal": [
+        0.37536,
+        0.76704
+      ],
+      "trigger": 0.9083139125531774,
+      "width": 0.0797744936597375,
+      "hardness": 6.52213183149229,
+      "plateau": 0.6945854131140412,
+      "seat": 0.6291645510958986,
+      "cap": 1.2968393500324296,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.6291645510958986,
+          0.9779549247109749
+        ],
+        "crush": [
+          0.6291645510958986,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "X07",
+      "panel": "theory",
+      "role": "excluded",
+      "subtype": "all_crush_commands_pass",
+      "v0": 0.741,
+      "mass": 0.27257441530355103,
+      "stiffness": 725.5487139226263,
+      "length": 0.014362414761582941,
+      "force": 10.420631559089847,
+      "legal": [
+        0.51129,
+        1.04481
+      ],
+      "trigger": 0.8989590601623773,
+      "width": 0.041563077448384125,
+      "hardness": 7.903930068425343,
+      "plateau": 0.5755248490036297,
+      "seat": 0.6091958068027645,
+      "cap": 1.8104016592417211,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.6091958068027645,
+          1.0585639483867866
+        ],
+        "crush": [
+          0.6091958068027645,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "X08",
+      "panel": "theory",
+      "role": "excluded",
+      "subtype": "all_crush_commands_pass",
+      "v0": 0.569,
+      "mass": 0.21089936283989905,
+      "stiffness": 960.2183385787861,
+      "length": 0.008432666058951668,
+      "force": 8.097200592916291,
+      "legal": [
+        0.39261,
+        0.80229
+      ],
+      "trigger": 0.894906728707489,
+      "width": 0.06797829835527362,
+      "hardness": 4.152684598080829,
+      "plateau": 0.6934512573708354,
+      "seat": 0.641412441711902,
+      "cap": 1.3309313162488638,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.641412441711902,
+          1.0171367349329807
+        ],
+        "crush": [
+          0.641412441711902,
+          null
+        ]
+      },
+      "planned_boundary": null
+    },
+    {
+      "id": "C01",
+      "panel": "theory",
+      "role": "critical",
+      "subtype": "hardening_cap",
+      "v0": 0.619,
+      "mass": 0.18679404734605268,
+      "stiffness": 945.397991330057,
+      "length": 0.008700913026852292,
+      "force": 8.225825698323684,
+      "legal": [
+        0.42711,
+        0.87279
+      ],
+      "trigger": 0.9181578770022988,
+      "width": 0.08077506129106884,
+      "hardness": 6.26816187349118,
+      "plateau": 0.528756065543883,
+      "seat": 0.793941542516014,
+      "cap": 1.2807785658953514,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.793941542516014,
+          0.985
+        ],
+        "crush": [
+          0.793941542516014,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.985,
+        "offset": -0.015
+      }
+    },
+    {
+      "id": "C02",
+      "panel": "theory",
+      "role": "critical",
+      "subtype": "hardening_cap",
+      "v0": 0.532,
+      "mass": 0.19155951972072122,
+      "stiffness": 960.0735424646632,
+      "length": 0.007514693143641799,
+      "force": 7.214658066951098,
+      "legal": [
+        0.36708,
+        0.75012
+      ],
+      "trigger": 0.9077629109381489,
+      "width": 0.08234227013082215,
+      "hardness": 7.6772721398708725,
+      "plateau": 0.6075226365339444,
+      "seat": 0.842403590971867,
+      "cap": 1.4538503536163092,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.842403590971867,
+          0.996
+        ],
+        "crush": [
+          0.842403590971867,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 0.996,
+        "offset": -0.004
+      }
+    },
+    {
+      "id": "C03",
+      "panel": "theory",
+      "role": "critical",
+      "subtype": "hardening_cap",
+      "v0": 0.661,
+      "mass": 0.18101397623858825,
+      "stiffness": 714.4718078346293,
+      "length": 0.010521192466329191,
+      "force": 7.5170954019942995,
+      "legal": [
+        0.45609,
+        0.93201
+      ],
+      "trigger": 0.8955153957798339,
+      "width": 0.06372558743967635,
+      "hardness": 4.329414214266011,
+      "plateau": 0.6048368281744134,
+      "seat": 0.835484665272121,
+      "cap": 1.3015768567473085,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.835484665272121,
+          1.004
+        ],
+        "crush": [
+          0.835484665272121,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 1.004,
+        "offset": 0.004
+      }
+    },
+    {
+      "id": "C04",
+      "panel": "theory",
+      "role": "critical",
+      "subtype": "hardening_cap",
+      "v0": 0.544,
+      "mass": 0.24786672340472868,
+      "stiffness": 688.1566140580516,
+      "length": 0.010324389213678118,
+      "force": 7.104796723502203,
+      "legal": [
+        0.37536,
+        0.76704
+      ],
+      "trigger": 0.8791262895168371,
+      "width": 0.05536902375287149,
+      "hardness": 3.6716359219823027,
+      "plateau": 0.6348869959876391,
+      "seat": 0.8472339104346723,
+      "cap": 1.3106496389973603,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.8472339104346723,
+          1.015
+        ],
+        "crush": [
+          0.8472339104346723,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "hardening_upper_speed",
+        "position": 1.015,
+        "offset": 0.015
+      }
+    },
+    {
+      "id": "C05",
+      "panel": "theory",
+      "role": "critical",
+      "subtype": "crush_seat",
+      "v0": 0.54,
+      "mass": 0.25016942471706205,
+      "stiffness": 737.4294836126138,
+      "length": 0.00994604972288221,
+      "force": 7.334510311130408,
+      "legal": [
+        0.3726,
+        0.7614
+      ],
+      "trigger": 0.9452485225611851,
+      "width": 0.05763939469387148,
+      "hardness": 3.3797082973062227,
+      "plateau": 0.7487831030887793,
+      "seat": 0.989341130756181,
+      "cap": 1.6061285492819461,
+      "nominal_speed_windows": {
+        "hardening": [
+          0.9916765612646422,
+          1.18
+        ],
+        "crush": [
+          0.9850000000000001,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "crush_lower_speed",
+        "position": 0.985,
+        "offset": -0.015
+      }
+    },
+    {
+      "id": "C06",
+      "panel": "theory",
+      "role": "critical",
+      "subtype": "crush_seat",
+      "v0": 0.631,
+      "mass": 0.22554219394073946,
+      "stiffness": 861.4007260567237,
+      "length": 0.01021035031369363,
+      "force": 8.79520317350919,
+      "legal": [
+        0.43539,
+        0.88971
+      ],
+      "trigger": 0.9352548826653094,
+      "width": 0.07524942074578184,
+      "hardness": 2.8486781543559854,
+      "plateau": 0.7115789402000127,
+      "seat": 1.0059046045015614,
+      "cap": 1.5327940324730978,
+      "nominal_speed_windows": {
+        "hardening": [
+          1.0104808431786605,
+          1.18
+        ],
+        "crush": [
+          0.9960000000000001,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "crush_lower_speed",
+        "position": 0.996,
+        "offset": -0.004
+      }
+    },
+    {
+      "id": "C07",
+      "panel": "theory",
+      "role": "critical",
+      "subtype": "crush_seat",
+      "v0": 0.721,
+      "mass": 0.179163527973488,
+      "stiffness": 1067.3876079922902,
+      "length": 0.009341120819107658,
+      "force": 9.970596607074306,
+      "legal": [
+        0.49749,
+        1.01661
+      ],
+      "trigger": 0.9442806620856521,
+      "width": 0.07371891510110945,
+      "hardness": 2.9970097288709487,
+      "plateau": 0.7291971635305183,
+      "seat": 1.0132336052872035,
+      "cap": 1.5467290428207845,
+      "nominal_speed_windows": {
+        "hardening": [
+          1.0179082170640372,
+          1.18
+        ],
+        "crush": [
+          1.0040000000000002,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "crush_lower_speed",
+        "position": 1.004,
+        "offset": 0.004
+      }
+    },
+    {
+      "id": "C08",
+      "panel": "theory",
+      "role": "critical",
+      "subtype": "crush_seat",
+      "v0": 0.827,
+      "mass": 0.22482841875615234,
+      "stiffness": 836.2939196660611,
+      "length": 0.013559748763876354,
+      "force": 11.339935443429184,
+      "legal": [
+        0.57063,
+        1.16607
+      ],
+      "trigger": 0.9395292001193801,
+      "width": 0.07775313889142683,
+      "hardness": 3.1231273174505305,
+      "plateau": 0.7481360195562756,
+      "seat": 1.028168470322214,
+      "cap": 1.5730625850635997,
+      "nominal_speed_windows": {
+        "hardening": [
+          1.0362488336877742,
+          1.18
+        ],
+        "crush": [
+          1.015,
+          null
+        ]
+      },
+      "planned_boundary": {
+        "endpoint": "crush_lower_speed",
+        "position": 1.015,
+        "offset": 0.015
+      }
+    }
+  ]
+}

@@ -1,0 +1,5777 @@
+{
+  "by_mechanism": {
+    "damper_0": {
+      "late_contact_all_pairs": 32,
+      "max_abs_late_N": 1.0207050993693372,
+      "mean_abs_early_N": 9.032732927087835,
+      "mean_abs_late_N": 0.22088325975750528,
+      "mean_abs_whole_episode_peak_N": 9.032732927087835,
+      "n": 32,
+      "near_rest_late": 32,
+      "within_1N_late": 31
+    },
+    "damper_1": {
+      "late_contact_all_pairs": 32,
+      "max_abs_late_N": 1.0721594808085548,
+      "mean_abs_early_N": 8.787672573971246,
+      "mean_abs_late_N": 0.21939976615202605,
+      "mean_abs_whole_episode_peak_N": 8.787672573971246,
+      "n": 32,
+      "near_rest_late": 32,
+      "within_1N_late": 30
+    },
+    "soft_0": {
+      "late_contact_all_pairs": 32,
+      "max_abs_late_N": 4.6341696656101234,
+      "mean_abs_early_N": 18.48488793025188,
+      "mean_abs_late_N": 3.2034270412283954,
+      "mean_abs_whole_episode_peak_N": 18.48488793025188,
+      "n": 32,
+      "near_rest_late": 32,
+      "within_1N_late": 0
+    },
+    "soft_1": {
+      "late_contact_all_pairs": 32,
+      "max_abs_late_N": 4.284810833801757,
+      "mean_abs_early_N": 18.60282850616163,
+      "mean_abs_late_N": 3.161568395966309,
+      "mean_abs_whole_episode_peak_N": 18.60282850616163,
+      "n": 32,
+      "near_rest_late": 32,
+      "within_1N_late": 0
+    }
+  },
+  "damper_trajectories_dissipated": 64,
+  "early_contact_anchor": "For each scene/action, onset is first positive normal-load pad contact (contact_count>0 and normal_only>1e-6) from the original 0_stock physics trace. Reported early_force_N is independently checked using each trajectory's own first positive contact; an additional shared stock-onset window is retained below.",
+  "exact_subset_primary": {
+    "budgets_each": 4,
+    "candidate_forecasts": {
+      "free_fit|early_force_N": {
+        "absolute_error_sum": 1557.7767002336102,
+        "cover": 192,
+        "n": 192
+      },
+      "free_fit|late_force_N": {
+        "absolute_error_sum": 649.8444476186885,
+        "cover": 192,
+        "n": 192
+      },
+      "zero_steady_damper|early_force_N": {
+        "absolute_error_sum": 1557.7767002336102,
+        "cover": 192,
+        "n": 192
+      },
+      "zero_steady_damper|late_force_N": {
+        "absolute_error_sum": 647.0231593418212,
+        "cover": 192,
+        "n": 192
+      }
+    },
+    "composition_mass_sums": {
+      "damper|early_force_N|assisted_only": 1.1163152117090804,
+      "damper|early_force_N|common": 1.7707590663003727,
+      "damper|early_force_N|neither": 13.11292572199055,
+      "damper|early_force_N|no_choice": 0.0,
+      "damper|early_force_N|reference_only": 0.0,
+      "damper|late_force_N|assisted_only": 0.0016417559074788368,
+      "damper|late_force_N|common": 3.9889373466814204,
+      "damper|late_force_N|neither": 12.0094208974111,
+      "damper|late_force_N|no_choice": 0.0,
+      "damper|late_force_N|reference_only": 0.0,
+      "soft|early_force_N|assisted_only": 6.214758083532834,
+      "soft|early_force_N|common": 1.7707590663003727,
+      "soft|early_force_N|neither": 8.014482850166793,
+      "soft|early_force_N|no_choice": 0.0,
+      "soft|early_force_N|reference_only": 0.0,
+      "soft|late_force_N|assisted_only": 4.487618490899806,
+      "soft|late_force_N|common": 3.9889373466814204,
+      "soft|late_force_N|neither": 7.523444162418773,
+      "soft|late_force_N|no_choice": 0.0,
+      "soft|late_force_N|reference_only": 0.0
+    },
+    "contrast_forecasts": {
+      "estimated_force|early_force_N|area|free_fit": {
+        "absolute_error": 5.573113229199107,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 65,
+        "strict_actual": 77,
+        "strict_correct": 65
+      },
+      "estimated_force|early_force_N|area|zero_steady_damper": {
+        "absolute_error": 5.573113229199107,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 65,
+        "strict_actual": 77,
+        "strict_correct": 65
+      },
+      "estimated_force|early_force_N|force_N|free_fit": {
+        "absolute_error": 125.51154913968993,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 71,
+        "strict_actual": 79,
+        "strict_correct": 71
+      },
+      "estimated_force|early_force_N|force_N|zero_steady_damper": {
+        "absolute_error": 125.51154913968993,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 71,
+        "strict_actual": 79,
+        "strict_correct": 71
+      },
+      "estimated_force|late_force_N|area|free_fit": {
+        "absolute_error": 0.5369037936299424,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 48,
+        "strict_actual": 26,
+        "strict_correct": 18
+      },
+      "estimated_force|late_force_N|area|zero_steady_damper": {
+        "absolute_error": 0.5331262959627928,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 51,
+        "strict_actual": 26,
+        "strict_correct": 15
+      },
+      "estimated_force|late_force_N|force_N|free_fit": {
+        "absolute_error": 26.98048575850992,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 67,
+        "strict_actual": 80,
+        "strict_correct": 67
+      },
+      "estimated_force|late_force_N|force_N|zero_steady_damper": {
+        "absolute_error": 26.92750111821644,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 57,
+        "strict_actual": 80,
+        "strict_correct": 57
+      },
+      "geometry|early_force_N|area|free_fit": {
+        "absolute_error": 7.029268896760743,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 44,
+        "strict_actual": 77,
+        "strict_correct": 44
+      },
+      "geometry|early_force_N|area|zero_steady_damper": {
+        "absolute_error": 7.029268896760743,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 44,
+        "strict_actual": 77,
+        "strict_correct": 44
+      },
+      "geometry|early_force_N|force_N|free_fit": {
+        "absolute_error": 267.0102845903703,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 59,
+        "strict_actual": 79,
+        "strict_correct": 59
+      },
+      "geometry|early_force_N|force_N|zero_steady_damper": {
+        "absolute_error": 267.0102845903703,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 59,
+        "strict_actual": 79,
+        "strict_correct": 59
+      },
+      "geometry|late_force_N|area|free_fit": {
+        "absolute_error": 1.2126101912732303,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 48,
+        "strict_actual": 26,
+        "strict_correct": 18
+      },
+      "geometry|late_force_N|area|zero_steady_damper": {
+        "absolute_error": 1.206524417360722,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 51,
+        "strict_actual": 26,
+        "strict_correct": 15
+      },
+      "geometry|late_force_N|force_N|free_fit": {
+        "absolute_error": 30.132420741017693,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 58,
+        "strict_actual": 80,
+        "strict_correct": 58
+      },
+      "geometry|late_force_N|force_N|zero_steady_damper": {
+        "absolute_error": 30.020869790337613,
+        "cover": 80,
+        "n": 80,
+        "sign_matches": 53,
+        "strict_actual": 80,
+        "strict_correct": 53
+      }
+    },
+    "primary_counts": {
+      "primary_contrast_cells": 1280,
+      "primary_interval_covered": 1280,
+      "strict_primary_actual_cells": 1048,
+      "strict_primary_sign_correct": 779,
+      "total_selection_mass": 128.0
+    },
+    "selection_curve_rows": 32,
+    "selection_curves": [
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.06936773968052999,
+                "mean_force_N": 24.235245643665813
+              },
+              "0_soft": {
+                "area_load": 0.019926118943777587,
+                "mean_force_N": 19.73634950287094
+              },
+              "0_stock": {
+                "area_load": 0.26795104553491106,
+                "mean_force_N": 33.5398408123661
+              },
+              "1_damper": {
+                "area_load": 0.06774394109887817,
+                "mean_force_N": 24.178412693307997
+              },
+              "1_soft": {
+                "area_load": 0.019875610310643284,
+                "mean_force_N": 19.73458170071124
+              },
+              "1_stock": {
+                "area_load": 0.25452538047354095,
+                "mean_force_N": 33.069942535218146
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.04624515978701999,
+                "mean_force_N": 25.40669763152068
+              },
+              "0_soft": {
+                "area_load": 0.013284079295851724,
+                "mean_force_N": 20.744486338175534
+              },
+              "0_stock": {
+                "area_load": 0.31654319537010506,
+                "mean_force_N": 36.07901183795367
+              },
+              "1_damper": {
+                "area_load": 0.045162627399252114,
+                "mean_force_N": 25.368808997948804
+              },
+              "1_soft": {
+                "area_load": 0.013250406873762189,
+                "mean_force_N": 20.7433078034024
+              },
+              "1_stock": {
+                "area_load": 0.30759275199585834,
+                "mean_force_N": 35.76574631985504
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 23.810444198034013
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.45898657674427
+              },
+              "0_stock": {
+                "area_load": 0.27407997139443985,
+                "mean_force_N": 34.59279899880539
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 23.810444198034013
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.45898657674427
+              },
+              "1_stock": {
+                "area_load": 0.27407997139443985,
+                "mean_force_N": 34.59279899880539
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 24.2516171168074
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.66487707900994
+              },
+              "0_stock": {
+                "area_load": 0.2688648954967732,
+                "mean_force_N": 34.41027134238706
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 24.2516171168074
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.66487707900994
+              },
+              "1_stock": {
+                "area_load": 0.2688648954967732,
+                "mean_force_N": 34.41027134238706
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_01"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.883251796151075
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.092636435309696
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.914361841669866
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.88725456388817
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.092690476088361
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.91945315747775
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.697577443946734
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.821642254468983
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.72880167474382
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.700245955771464
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.821678281654759
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.73337549584877
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.679429083523205
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.844256779889204
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.70942628736742
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.679429083523205
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.844256779889204
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.71183548940473
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.870595319679772
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.985128749115184
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.898019997543305
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.870595319679772
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.985128749115184
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.90057914229439
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_01"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.06936773968052999,
+                "mean_force_N": 24.235245643665813
+              },
+              "0_soft": {
+                "area_load": 0.019926118943777587,
+                "mean_force_N": 19.73634950287094
+              },
+              "0_stock": {
+                "area_load": 0.26795104553491106,
+                "mean_force_N": 33.5398408123661
+              },
+              "1_damper": {
+                "area_load": 0.06774394109887817,
+                "mean_force_N": 24.178412693307997
+              },
+              "1_soft": {
+                "area_load": 0.019875610310643284,
+                "mean_force_N": 19.73458170071124
+              },
+              "1_stock": {
+                "area_load": 0.25452538047354095,
+                "mean_force_N": 33.069942535218146
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.04624515978701999,
+                "mean_force_N": 21.614597861915403
+              },
+              "0_soft": {
+                "area_load": 0.013284079295851724,
+                "mean_force_N": 17.511343073556972
+              },
+              "0_stock": {
+                "area_load": 0.1751573130914963,
+                "mean_force_N": 29.453614395490803
+              },
+              "1_damper": {
+                "area_load": 0.045162627399252114,
+                "mean_force_N": 21.57670922834353
+              },
+              "1_soft": {
+                "area_load": 0.013250406873762189,
+                "mean_force_N": 17.51016453878384
+              },
+              "1_stock": {
+                "area_load": 0.16620686971724957,
+                "mean_force_N": 29.140348877392167
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.681121624852707
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.403381177550761
+              },
+              "0_stock": {
+                "area_load": 0.0672162238741933,
+                "mean_force_N": 24.837230491529414
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.681121624852707
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.403381177550761
+              },
+              "1_stock": {
+                "area_load": 0.0672162238741933,
+                "mean_force_N": 24.837230491529414
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.49095646086781
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.649549210397701
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 21.646216874576865
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.49095646086781
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.649549210397701
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 21.646216874576865
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_01"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.883251796151075
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.092636435309696
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.914361841669866
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.88725456388817
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.092690476088361
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.91945315747775
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.114499866650746
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.433202464645957
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.143411191278137
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.117168378475476
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.433238491831732
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.146905363625908
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 11.61364648142266
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 9.120725125928683
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 11.642746851993007
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 11.61364648142266
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 9.120725125928683
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 11.643386638180777
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 10.194663535336954
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 7.832590584866516
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 10.224322470142907
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 10.194663535336954
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 7.832590584866516
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 10.224322470142907
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_01"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.3838906871147942,
+                "mean_force_N": 38.436174049017794
+              },
+              "0_soft": {
+                "area_load": 0.08337703389891526,
+                "mean_force_N": 26.23652297184738
+              },
+              "0_stock": {
+                "area_load": 0.7193014157874338,
+                "mean_force_N": 50.175549552560184
+              },
+              "1_damper": {
+                "area_load": 0.3642815049715341,
+                "mean_force_N": 37.74985267400369
+              },
+              "1_soft": {
+                "area_load": 0.058928241329381875,
+                "mean_force_N": 25.380815231913708
+              },
+              "1_stock": {
+                "area_load": 0.6860354346515396,
+                "mean_force_N": 49.011240212803884
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.5644731734534707,
+                "mean_force_N": 44.75656107087148
+              },
+              "0_soft": {
+                "area_load": 0.15950932729098938,
+                "mean_force_N": 30.424646265824798
+              },
+              "0_stock": {
+                "area_load": 0.86741811084872,
+                "mean_force_N": 55.3596338797052
+              },
+              "1_damper": {
+                "area_load": 0.5285571111989595,
+                "mean_force_N": 43.49949889196358
+              },
+              "1_soft": {
+                "area_load": 0.11222947706143462,
+                "mean_force_N": 28.76985150779038
+              },
+              "1_stock": {
+                "area_load": 0.8341434167776781,
+                "mean_force_N": 54.19501958721873
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.6711687775551047,
+                "mean_force_N": 48.490907214428674
+              },
+              "0_soft": {
+                "area_load": 0.22839688017622234,
+                "mean_force_N": 32.993890806167784
+              },
+              "0_stock": {
+                "area_load": 0.8967651316461525,
+                "mean_force_N": 56.38677960761534
+              },
+              "1_damper": {
+                "area_load": 0.6197714106973446,
+                "mean_force_N": 46.69199937440707
+              },
+              "1_soft": {
+                "area_load": 0.15990370719615823,
+                "mean_force_N": 30.59662975186554
+              },
+              "1_stock": {
+                "area_load": 0.8468530905395897,
+                "mean_force_N": 54.63985816888564
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.7538699917627196,
+                "mean_force_N": 51.38544971169519
+              },
+              "0_soft": {
+                "area_load": 0.2900396925546141,
+                "mean_force_N": 35.15138923941149
+              },
+              "0_stock": {
+                "area_load": 0.9176387547449047,
+                "mean_force_N": 57.117356416071665
+              },
+              "1_damper": {
+                "area_load": 0.6853401692857062,
+                "mean_force_N": 48.98690592499972
+              },
+              "1_soft": {
+                "area_load": 0.20195093173355272,
+                "mean_force_N": 32.068282610674345
+              },
+              "1_stock": {
+                "area_load": 0.851089366602821,
+                "mean_force_N": 54.788127831098734
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_02"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.003737196972866208,
+                "mean_force_N": 18.29380421581333
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.135499273270135
+              },
+              "0_stock": {
+                "area_load": 0.0055313266592898055,
+                "mean_force_N": 18.54287224591708
+              },
+              "1_damper": {
+                "area_load": 0.0047104487055503646,
+                "mean_force_N": 18.332014238042504
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.137740148486984
+              },
+              "1_stock": {
+                "area_load": 0.005742898305062839,
+                "mean_force_N": 18.556512097573304
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.007474393945732416,
+                "mean_force_N": 21.57809473210269
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.214838663375655
+              },
+              "0_stock": {
+                "area_load": 0.011062653318579611,
+                "mean_force_N": 21.824637185962608
+              },
+              "1_damper": {
+                "area_load": 0.009420897411100729,
+                "mean_force_N": 21.65039694321044
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.21934243892282
+              },
+              "1_stock": {
+                "area_load": 0.011485796610125679,
+                "mean_force_N": 21.844573459318276
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.011211590918598625,
+                "mean_force_N": 23.762045489574934
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 20.296215880553348
+              },
+              "0_stock": {
+                "area_load": 0.016593979977869416,
+                "mean_force_N": 24.008197528726637
+              },
+              "1_damper": {
+                "area_load": 0.014131346116651095,
+                "mean_force_N": 23.866598651695973
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 20.303004581544283
+              },
+              "1_stock": {
+                "area_load": 0.017228694915188518,
+                "mean_force_N": 24.032875953149933
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.014948787891464832,
+                "mean_force_N": 25.52320757620127
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 22.00269805444728
+              },
+              "0_stock": {
+                "area_load": 0.022125306637159222,
+                "mean_force_N": 25.774385732300573
+              },
+              "1_damper": {
+                "area_load": 0.018841794822201458,
+                "mean_force_N": 25.65946281877705
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 22.01179370599545
+              },
+              "1_stock": {
+                "area_load": 0.022971593220251357,
+                "mean_force_N": 25.804005762708798
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_02"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.3838906871147942,
+                "mean_force_N": 38.436174049017794
+              },
+              "0_soft": {
+                "area_load": 0.08337703389891526,
+                "mean_force_N": 26.23652297184738
+              },
+              "0_stock": {
+                "area_load": 0.7193014157874338,
+                "mean_force_N": 50.175549552560184
+              },
+              "1_damper": {
+                "area_load": 0.3642815049715341,
+                "mean_force_N": 37.74985267400369
+              },
+              "1_soft": {
+                "area_load": 0.058928241329381875,
+                "mean_force_N": 25.380815231913708
+              },
+              "1_stock": {
+                "area_load": 0.6860354346515396,
+                "mean_force_N": 49.011240212803884
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.3615652661743092,
+                "mean_force_N": 37.654784316100816
+              },
+              "0_soft": {
+                "area_load": 0.10392463802504585,
+                "mean_force_N": 25.748556469726775
+              },
+              "0_stock": {
+                "area_load": 0.6159630135885109,
+                "mean_force_N": 46.558705475597876
+              },
+              "1_damper": {
+                "area_load": 0.33872199201530473,
+                "mean_force_N": 36.85526972053566
+              },
+              "1_soft": {
+                "area_load": 0.07294398284184671,
+                "mean_force_N": 24.664233538314804
+              },
+              "1_stock": {
+                "area_load": 0.5605226160070699,
+                "mean_force_N": 44.61829156024744
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.24811411758771884,
+                "mean_force_N": 33.68399411557016
+              },
+              "0_soft": {
+                "area_load": 0.07250992313865352,
+                "mean_force_N": 23.204638518128128
+              },
+              "0_stock": {
+                "area_load": 0.4859987661090663,
+                "mean_force_N": 42.00995681381732
+              },
+              "1_damper": {
+                "area_load": 0.23098166196846548,
+                "mean_force_N": 33.08435816889629
+              },
+              "1_soft": {
+                "area_load": 0.05048773293338818,
+                "mean_force_N": 22.433861860943843
+              },
+              "1_stock": {
+                "area_load": 0.4194755167724257,
+                "mean_force_N": 39.6816430870349
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0795288261960519,
+                "mean_force_N": 27.783508916861816
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.22238827770034
+              },
+              "0_stock": {
+                "area_load": 0.34211876989712015,
+                "mean_force_N": 36.974156946399205
+              },
+              "1_damper": {
+                "area_load": 0.0795288261960519,
+                "mean_force_N": 27.783508916861816
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.22238827770034
+              },
+              "1_stock": {
+                "area_load": 0.2756042334956273,
+                "mean_force_N": 34.646148172346955
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_02"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.003737196972866208,
+                "mean_force_N": 18.29380421581333
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.135499273270135
+              },
+              "0_stock": {
+                "area_load": 0.0055313266592898055,
+                "mean_force_N": 18.54287224591708
+              },
+              "1_damper": {
+                "area_load": 0.0047104487055503646,
+                "mean_force_N": 18.332014238042504
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.137740148486984
+              },
+              "1_stock": {
+                "area_load": 0.005742898305062839,
+                "mean_force_N": 18.556512097573304
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0049829292971549435,
+                "mean_force_N": 18.203307156717564
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.081259534924035
+              },
+              "0_stock": {
+                "area_load": 0.007375102212386407,
+                "mean_force_N": 18.450769189016988
+              },
+              "1_damper": {
+                "area_load": 0.006280598274067153,
+                "mean_force_N": 18.250792171791595
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.084269393659962
+              },
+              "1_stock": {
+                "area_load": 0.007657197740083785,
+                "mean_force_N": 18.46430251711906
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.003737196972866208,
+                "mean_force_N": 16.30451903360205
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.327022449056347
+              },
+              "0_stock": {
+                "area_load": 0.0055313266592898055,
+                "mean_force_N": 16.555149120949135
+              },
+              "1_damper": {
+                "area_load": 0.0047104487055503646,
+                "mean_force_N": 16.339321015379944
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.329296361943388
+              },
+              "1_stock": {
+                "area_load": 0.005742898305062839,
+                "mean_force_N": 16.565580703883054
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 13.23162285273564
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 10.435130580592702
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 13.482070250498655
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 13.232607080914242
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 10.435130580592702
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 13.486105684274474
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_02"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.26615748359556957,
+                "mean_force_N": 34.01202769505762
+              },
+              "0_soft": {
+                "area_load": 0.030601723663138156,
+                "mean_force_N": 22.273480236423648
+              },
+              "0_stock": {
+                "area_load": 0.5276941135385891,
+                "mean_force_N": 43.46929397385062
+              },
+              "1_damper": {
+                "area_load": 0.26615748359556957,
+                "mean_force_N": 34.01202769505762
+              },
+              "1_soft": {
+                "area_load": 0.02473285112373408,
+                "mean_force_N": 22.068069697544505
+              },
+              "1_stock": {
+                "area_load": 0.5276941135385891,
+                "mean_force_N": 43.46929397385062
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.40305088901667907,
+                "mean_force_N": 39.106781115583765
+              },
+              "0_soft": {
+                "area_load": 0.06120344732627631,
+                "mean_force_N": 25.748222320518586
+              },
+              "0_stock": {
+                "area_load": 0.6360776066766779,
+                "mean_force_N": 47.262716233683726
+              },
+              "1_damper": {
+                "area_load": 0.40305088901667907,
+                "mean_force_N": 39.106781115583765
+              },
+              "1_soft": {
+                "area_load": 0.04946570224746816,
+                "mean_force_N": 25.3374012427603
+              },
+              "1_stock": {
+                "area_load": 0.6360776066766779,
+                "mean_force_N": 47.262716233683726
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.467547939150051,
+                "mean_force_N": 41.36417787025179
+              },
+              "0_soft": {
+                "area_load": 0.09180517098941447,
+                "mean_force_N": 27.628331323782614
+              },
+              "0_stock": {
+                "area_load": 0.6114351708848647,
+                "mean_force_N": 46.400230980970264
+              },
+              "1_damper": {
+                "area_load": 0.467547939150051,
+                "mean_force_N": 41.36417787025179
+              },
+              "1_soft": {
+                "area_load": 0.07419855337120224,
+                "mean_force_N": 27.012099707145186
+              },
+              "1_stock": {
+                "area_load": 0.6114351708848647,
+                "mean_force_N": 46.400230980970264
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.5165163568824078,
+                "mean_force_N": 43.078072490884274
+              },
+              "0_soft": {
+                "area_load": 0.12240689465255263,
+                "mean_force_N": 29.28424131283934
+              },
+              "0_stock": {
+                "area_load": 0.5834785107437112,
+                "mean_force_N": 45.42174787602989
+              },
+              "1_damper": {
+                "area_load": 0.5165163568824078,
+                "mean_force_N": 43.078072490884274
+              },
+              "1_soft": {
+                "area_load": 0.09893140449493631,
+                "mean_force_N": 28.46259915732277
+              },
+              "1_stock": {
+                "area_load": 0.5834785107437112,
+                "mean_force_N": 45.42174787602989
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_03"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.432190000777585
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.245494957997494
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.532672723479216
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.436577220189527
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.245510493998667
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.536308736817034
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 19.17404966969068
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.794436201951047
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 19.24042512222932
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 19.18248475860848
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.794467273953398
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 19.24578470154225
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 20.714107404326217
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.278142712497225
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 20.781331139744648
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 20.72584431959727
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.27818932050075
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 20.786390314154765
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 21.97100596660171
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.51110153706089
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 22.053964542334512
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 21.9848919718269
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.511163681065586
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 22.05852535444022
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_03"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.26615748359556957,
+                "mean_force_N": 34.01202769505762
+              },
+              "0_soft": {
+                "area_load": 0.030601723663138156,
+                "mean_force_N": 22.273480236423648
+              },
+              "0_stock": {
+                "area_load": 0.5276941135385891,
+                "mean_force_N": 43.46929397385062
+              },
+              "1_damper": {
+                "area_load": 0.26615748359556957,
+                "mean_force_N": 34.01202769505762
+              },
+              "1_soft": {
+                "area_load": 0.02473285112373408,
+                "mean_force_N": 22.068069697544505
+              },
+              "1_stock": {
+                "area_load": 0.5276941135385891,
+                "mean_force_N": 43.46929397385062
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.22561256661963267,
+                "mean_force_N": 32.28947137011251
+              },
+              "0_soft": {
+                "area_load": 0.04080229821751754,
+                "mean_force_N": 21.455016166152273
+              },
+              "0_stock": {
+                "area_load": 0.3886635222443094,
+                "mean_force_N": 38.60322327855083
+              },
+              "1_damper": {
+                "area_load": 0.22561256661963267,
+                "mean_force_N": 32.28947137011251
+              },
+              "1_soft": {
+                "area_load": 0.03297713483164544,
+                "mean_force_N": 21.18113544764675
+              },
+              "1_stock": {
+                "area_load": 0.3886635222443094,
+                "mean_force_N": 38.60322327855083
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.12912908922060196,
+                "mean_force_N": 28.609065430359124
+              },
+              "0_soft": {
+                "area_load": 0.030601723663138156,
+                "mean_force_N": 19.196313581865468
+              },
+              "0_stock": {
+                "area_load": 0.263299367853455,
+                "mean_force_N": 34.21547787487092
+              },
+              "1_damper": {
+                "area_load": 0.12912908922060196,
+                "mean_force_N": 28.609065430359124
+              },
+              "1_soft": {
+                "area_load": 0.02473285112373408,
+                "mean_force_N": 18.990903042986325
+              },
+              "1_stock": {
+                "area_load": 0.263299367853455,
+                "mean_force_N": 34.21547787487092
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 23.786063076850738
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.833671004874178
+              },
+              "0_stock": {
+                "area_load": 0.15657298689003624,
+                "mean_force_N": 30.48005454115127
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 23.786063076850738
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.833671004874178
+              },
+              "1_stock": {
+                "area_load": 0.15657298689003624,
+                "mean_force_N": 30.48005454115127
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_03"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.432190000777585
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.245494957997494
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.532672723479216
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.436577220189527
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.245510493998667
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.536308736817034
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.932513426285226
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.841994185427179
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.05831009136653
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.93802370226173
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.842014900095412
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.05995397045988
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.170165718402478
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.24039933417399
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.333116268472406
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.173637219708777
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.240414870175165
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.332803318755165
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 11.5698856356694
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 8.81683193321169
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 11.759500177185036
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 11.5698856356694
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 8.81683193321169
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 11.75756264019348
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_03"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.4598604263266976,
+                "mean_force_N": 41.095114921434416
+              },
+              "0_soft": {
+                "area_load": 0.1073197195140252,
+                "mean_force_N": 27.804067794246176
+              },
+              "0_stock": {
+                "area_load": 0.7628074010382534,
+                "mean_force_N": 51.69825903633887
+              },
+              "1_damper": {
+                "area_load": 0.4598604263266976,
+                "mean_force_N": 41.095114921434416
+              },
+              "1_soft": {
+                "area_load": 0.08350385473217592,
+                "mean_force_N": 26.970512526881453
+              },
+              "1_stock": {
+                "area_load": 0.7606255924644252,
+                "mean_force_N": 51.621895736254885
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.6071182537549543,
+                "mean_force_N": 46.2491388814234
+              },
+              "0_soft": {
+                "area_load": 0.19002524742390461,
+                "mean_force_N": 31.650883659836662
+              },
+              "0_stock": {
+                "area_load": 0.8725297984180237,
+                "mean_force_N": 55.53854294463083
+              },
+              "1_damper": {
+                "area_load": 0.6071182537549543,
+                "mean_force_N": 46.2491388814234
+              },
+              "1_soft": {
+                "area_load": 0.1456926978325079,
+                "mean_force_N": 30.099244424137776
+              },
+              "1_stock": {
+                "area_load": 0.8681661812703674,
+                "mean_force_N": 55.38581634446285
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.6867501590875421,
+                "mean_force_N": 49.03625556806398
+              },
+              "0_soft": {
+                "area_load": 0.2564618393449619,
+                "mean_force_N": 33.976164377073665
+              },
+              "0_stock": {
+                "area_load": 0.8501387565316806,
+                "mean_force_N": 54.754856478608815
+              },
+              "1_damper": {
+                "area_load": 0.6867501590875421,
+                "mean_force_N": 49.03625556806398
+              },
+              "1_soft": {
+                "area_load": 0.19491178491631964,
+                "mean_force_N": 31.821912472071187
+              },
+              "1_stock": {
+                "area_load": 0.8435933308101959,
+                "mean_force_N": 54.525766578356865
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.7537832606132481,
+                "mean_force_N": 51.38241412146368
+              },
+              "0_soft": {
+                "area_load": 0.3149747508925208,
+                "mean_force_N": 36.02411628123823
+              },
+              "0_stock": {
+                "area_load": 0.8311586546616019,
+                "mean_force_N": 54.09055291315607
+              },
+              "1_damper": {
+                "area_load": 0.7537832606132481,
+                "mean_force_N": 51.38241412146368
+              },
+              "1_soft": {
+                "area_load": 0.23950637159893476,
+                "mean_force_N": 33.38272300596272
+              },
+              "1_stock": {
+                "area_load": 0.8224314203662891,
+                "mean_force_N": 53.78509971282012
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_04"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.011274963862329887,
+                "mean_force_N": 20.570696659213468
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.168216310645377
+              },
+              "0_stock": {
+                "area_load": 0.010974371294656698,
+                "mean_force_N": 20.599711055091724
+              },
+              "1_damper": {
+                "area_load": 0.010016223764005768,
+                "mean_force_N": 20.531352085287534
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.16962709869483
+              },
+              "1_stock": {
+                "area_load": 0.009700730693477207,
+                "mean_force_N": 20.557871486370715
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.022549927724659774,
+                "mean_force_N": 23.427419391138645
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.985066407664682
+              },
+              "0_stock": {
+                "area_load": 0.021948742589313397,
+                "mean_force_N": 23.429103095264935
+              },
+              "1_damper": {
+                "area_load": 0.020032447528011536,
+                "mean_force_N": 23.343118999039405
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.98811755240089
+              },
+              "1_stock": {
+                "area_load": 0.019401461386954415,
+                "mean_force_N": 23.342382250155985
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.03382489158698966,
+                "mean_force_N": 25.117118621537173
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 21.656296673550617
+              },
+              "0_stock": {
+                "area_load": 0.032923113883970095,
+                "mean_force_N": 25.09471329156461
+              },
+              "1_damper": {
+                "area_load": 0.030048671292017305,
+                "mean_force_N": 24.98636281000693
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 21.661202655581445
+              },
+              "1_stock": {
+                "area_load": 0.029102192080431622,
+                "mean_force_N": 24.962578378987242
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.04509985544931955,
+                "mean_force_N": 26.578494940726184
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 23.100135348586285
+              },
+              "0_stock": {
+                "area_load": 0.043897485178626794,
+                "mean_force_N": 26.536411981251938
+              },
+              "1_damper": {
+                "area_load": 0.04006489505602307,
+                "mean_force_N": 26.402271326960808
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 23.107095560490137
+              },
+              "1_stock": {
+                "area_load": 0.03880292277390883,
+                "mean_force_N": 26.35810229708681
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_04"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.4598604263266976,
+                "mean_force_N": 41.095114921434416
+              },
+              "0_soft": {
+                "area_load": 0.1073197195140252,
+                "mean_force_N": 27.804067794246176
+              },
+              "0_stock": {
+                "area_load": 0.7628074010382534,
+                "mean_force_N": 51.69825903633887
+              },
+              "1_damper": {
+                "area_load": 0.4598604263266976,
+                "mean_force_N": 41.095114921434416
+              },
+              "1_soft": {
+                "area_load": 0.08350385473217592,
+                "mean_force_N": 26.970512526881453
+              },
+              "1_stock": {
+                "area_load": 0.7606255924644252,
+                "mean_force_N": 51.621895736254885
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.3824889408626754,
+                "mean_force_N": 38.38711293019364
+              },
+              "0_soft": {
+                "area_load": 0.07947016004951524,
+                "mean_force_N": 25.877210824243623
+              },
+              "0_stock": {
+                "area_load": 0.633609722379235,
+                "mean_force_N": 47.17634028327322
+              },
+              "1_damper": {
+                "area_load": 0.3824889408626754,
+                "mean_force_N": 38.38711293019364
+              },
+              "1_soft": {
+                "area_load": 0.06029373688931388,
+                "mean_force_N": 25.206036013636577
+              },
+              "1_stock": {
+                "area_load": 0.6321551833300162,
+                "mean_force_N": 47.12543141655056
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.26387488251309493,
+                "mean_force_N": 34.23562088795832
+              },
+              "0_soft": {
+                "area_load": 0.020230776175571334,
+                "mean_force_N": 22.85170999991088
+              },
+              "0_stock": {
+                "area_load": 0.5158551543679728,
+                "mean_force_N": 43.05493040287905
+              },
+              "1_damper": {
+                "area_load": 0.26387488251309493,
+                "mean_force_N": 34.23562088795832
+              },
+              "1_soft": {
+                "area_load": 0.01528200621711857,
+                "mean_force_N": 22.678503051365034
+              },
+              "1_stock": {
+                "area_load": 0.5158551543679728,
+                "mean_force_N": 43.05493040287905
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.1899495585139851,
+                "mean_force_N": 31.648234547989478
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 21.19151044502118
+              },
+              "0_stock": {
+                "area_load": 0.3854471851099916,
+                "mean_force_N": 38.490651478849706
+              },
+              "1_damper": {
+                "area_load": 0.1899495585139851,
+                "mean_force_N": 31.648234547989478
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 21.19151044502118
+              },
+              "1_stock": {
+                "area_load": 0.3854471851099916,
+                "mean_force_N": 38.490651478849706
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_04"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.011274963862329887,
+                "mean_force_N": 20.570696659213468
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.168216310645377
+              },
+              "0_stock": {
+                "area_load": 0.010974371294656698,
+                "mean_force_N": 20.599711055091724
+              },
+              "1_damper": {
+                "area_load": 0.010016223764005768,
+                "mean_force_N": 20.531352085287534
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.16962709869483
+              },
+              "1_stock": {
+                "area_load": 0.009700730693477207,
+                "mean_force_N": 20.557871486370715
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.007516642574886591,
+                "mean_force_N": 19.144870629166665
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.768708512017056
+              },
+              "0_stock": {
+                "area_load": 0.007316247529771132,
+                "mean_force_N": 19.179274487934762
+              },
+              "1_damper": {
+                "area_load": 0.0066774825093371785,
+                "mean_force_N": 19.118194770865546
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.769449644804947
+              },
+              "1_stock": {
+                "area_load": 0.006467153795651472,
+                "mean_force_N": 19.153054422781867
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.889434792575916
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.54683376876811
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.942404430963506
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.89206500977179
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.546519591871045
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.946054403728965
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.608249835444505
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.287518142209604
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.666666833783797
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.609874259980625
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.287518142209604
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.669403663409103
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_04"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.7860236882028996,
+                "mean_force_N": 53.04101902290449
+              },
+              "0_soft": {
+                "area_load": 0.29009949025157206,
+                "mean_force_N": 35.15348215880502
+              },
+              "0_stock": {
+                "area_load": 0.8787173117290642,
+                "mean_force_N": 61.05187082182462
+              },
+              "1_damper": {
+                "area_load": 0.7818884263311038,
+                "mean_force_N": 52.36609492158863
+              },
+              "1_soft": {
+                "area_load": 0.22351460175467552,
+                "mean_force_N": 32.823011061413645
+              },
+              "1_stock": {
+                "area_load": 0.8787173117290642,
+                "mean_force_N": 60.621521642237056
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.9336759822349847,
+                "mean_force_N": 58.73903924983048
+              },
+              "0_soft": {
+                "area_load": 0.4141774015467188,
+                "mean_force_N": 39.49620905413516
+              },
+              "0_stock": {
+                "area_load": 1.0,
+                "mean_force_N": 65.4419393206604
+              },
+              "1_damper": {
+                "area_load": 0.9274134082143037,
+                "mean_force_N": 57.45946928750063
+              },
+              "1_soft": {
+                "area_load": 0.30276786448538007,
+                "mean_force_N": 35.596875256988305
+              },
+              "1_stock": {
+                "area_load": 1.0,
+                "mean_force_N": 64.71183845819533
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.9693874196349154,
+                "mean_force_N": 60.51912949463107
+              },
+              "0_soft": {
+                "area_load": 0.4809006167519166,
+                "mean_force_N": 41.83152158631708
+              },
+              "0_stock": {
+                "area_load": 1.0,
+                "mean_force_N": 63.37581926425264
+              },
+              "1_damper": {
+                "area_load": 0.9599935586038939,
+                "mean_force_N": 58.599774551136285
+              },
+              "1_soft": {
+                "area_load": 0.3387909822813491,
+                "mean_force_N": 36.85768437984722
+              },
+              "1_stock": {
+                "area_load": 1.0,
+                "mean_force_N": 62.47656421562017
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 1.0,
+                "mean_force_N": 62.12075974321204
+              },
+              "0_soft": {
+                "area_load": 0.5416333871814392,
+                "mean_force_N": 43.95716855135037
+              },
+              "0_stock": {
+                "area_load": 1.0,
+                "mean_force_N": 62.03870077827771
+              },
+              "1_damper": {
+                "area_load": 0.987474851958638,
+                "mean_force_N": 59.56161981855233
+              },
+              "1_soft": {
+                "area_load": 0.37531251767961527,
+                "mean_force_N": 38.135938118786534
+              },
+              "1_stock": {
+                "area_load": 1.0,
+                "mean_force_N": 61.10088904018793
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_05"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.05118964163460978,
+                "mean_force_N": 24.73586079772249
+              },
+              "0_soft": {
+                "area_load": 0.013757456096891905,
+                "mean_force_N": 19.57570603539893
+              },
+              "0_stock": {
+                "area_load": 0.046858667994107074,
+                "mean_force_N": 23.854374720755544
+              },
+              "1_damper": {
+                "area_load": 0.03831557604897774,
+                "mean_force_N": 24.347757142935706
+              },
+              "1_soft": {
+                "area_load": 0.011722081209386812,
+                "mean_force_N": 19.50349115611295
+              },
+              "1_stock": {
+                "area_load": 0.03472182406040175,
+                "mean_force_N": 23.458789175689297
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.10237928326921956,
+                "mean_force_N": 28.143678258811512
+              },
+              "0_soft": {
+                "area_load": 0.02751491219378381,
+                "mean_force_N": 22.93806559335697
+              },
+              "0_stock": {
+                "area_load": 0.09371733598821415,
+                "mean_force_N": 27.34917272176549
+              },
+              "1_damper": {
+                "area_load": 0.07663115209795548,
+                "mean_force_N": 27.3069235153408
+              },
+              "1_soft": {
+                "area_load": 0.023444162418773624,
+                "mean_force_N": 22.794870813066147
+              },
+              "1_stock": {
+                "area_load": 0.0694436481208035,
+                "mean_force_N": 26.523888717202
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.15356892490382934,
+                "mean_force_N": 30.2972942682713
+              },
+              "0_soft": {
+                "area_load": 0.041272368290675716,
+                "mean_force_N": 25.066394590731157
+              },
+              "0_stock": {
+                "area_load": 0.14057600398232123,
+                "mean_force_N": 29.60162713678156
+              },
+              "1_damper": {
+                "area_load": 0.11494672814693323,
+                "mean_force_N": 28.98437183140843
+              },
+              "1_soft": {
+                "area_load": 0.03516624362816044,
+                "mean_force_N": 24.852812294598806
+              },
+              "1_stock": {
+                "area_load": 0.10416547218120525,
+                "mean_force_N": 28.338988002405813
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.20475856653843913,
+                "mean_force_N": 32.16654982884537
+              },
+              "0_soft": {
+                "area_load": 0.05502982438756762,
+                "mean_force_N": 26.926043853564867
+              },
+              "0_stock": {
+                "area_load": 0.1874346719764283,
+                "mean_force_N": 31.56021351917499
+              },
+              "1_damper": {
+                "area_load": 0.15326230419591097,
+                "mean_force_N": 30.364180646856884
+              },
+              "1_soft": {
+                "area_load": 0.04688832483754725,
+                "mean_force_N": 26.641091369314154
+              },
+              "1_stock": {
+                "area_load": 0.138887296241607,
+                "mean_force_N": 29.861055368456245
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_05"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.7860236882028996,
+                "mean_force_N": 53.04101902290449
+              },
+              "0_soft": {
+                "area_load": 0.29009949025157206,
+                "mean_force_N": 35.15348215880502
+              },
+              "0_stock": {
+                "area_load": 0.8787173117290642,
+                "mean_force_N": 61.05187082182462
+              },
+              "1_damper": {
+                "area_load": 0.7818884263311038,
+                "mean_force_N": 52.36609492158863
+              },
+              "1_soft": {
+                "area_load": 0.22351460175467552,
+                "mean_force_N": 32.823011061413645
+              },
+              "1_stock": {
+                "area_load": 0.8787173117290642,
+                "mean_force_N": 60.621521642237056
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.6689774951505627,
+                "mean_force_N": 48.7676722874717
+              },
+              "0_soft": {
+                "area_load": 0.21849098212745746,
+                "mean_force_N": 32.64718437446101
+              },
+              "0_stock": {
+                "area_load": 0.7574346234581283,
+                "mean_force_N": 54.31238685813992
+              },
+              "1_damper": {
+                "area_load": 0.6648820207540918,
+                "mean_force_N": 48.27087072639321
+              },
+              "1_soft": {
+                "area_load": 0.16761219408488737,
+                "mean_force_N": 30.86642679297106
+              },
+              "1_stock": {
+                "area_load": 0.7574346234581283,
+                "mean_force_N": 53.89488990837145
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.5340788230909287,
+                "mean_force_N": 43.692758808182504
+              },
+              "0_soft": {
+                "area_load": 0.1176525500299892,
+                "mean_force_N": 29.117839251049624
+              },
+              "0_stock": {
+                "area_load": 0.6361519351871925,
+                "mean_force_N": 49.1121114120961
+              },
+              "1_damper": {
+                "area_load": 0.5310668985065629,
+                "mean_force_N": 43.5873414477297
+              },
+              "1_soft": {
+                "area_load": 0.10028356768578961,
+                "mean_force_N": 28.50992486900264
+              },
+              "1_stock": {
+                "area_load": 0.6361519351871925,
+                "mean_force_N": 48.91621516703097
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.4195885379413511,
+                "mean_force_N": 39.68559882794729
+              },
+              "0_soft": {
+                "area_load": 0.05730263155220265,
+                "mean_force_N": 27.005592104327093
+              },
+              "0_stock": {
+                "area_load": 0.5148692469162567,
+                "mean_force_N": 43.020423642068984
+              },
+              "1_damper": {
+                "area_load": 0.4155726384955299,
+                "mean_force_N": 39.545042347343546
+              },
+              "1_soft": {
+                "area_load": 0.05730263155220265,
+                "mean_force_N": 27.005592104327093
+              },
+              "1_stock": {
+                "area_load": 0.5148692469162567,
+                "mean_force_N": 43.020423642068984
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_05"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.05118964163460978,
+                "mean_force_N": 24.73586079772249
+              },
+              "0_soft": {
+                "area_load": 0.013757456096891905,
+                "mean_force_N": 19.57570603539893
+              },
+              "0_stock": {
+                "area_load": 0.046858667994107074,
+                "mean_force_N": 23.854374720755544
+              },
+              "1_damper": {
+                "area_load": 0.03831557604897774,
+                "mean_force_N": 24.347757142935706
+              },
+              "1_soft": {
+                "area_load": 0.011722081209386812,
+                "mean_force_N": 19.50349115611295
+              },
+              "1_stock": {
+                "area_load": 0.03472182406040175,
+                "mean_force_N": 23.458789175689297
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.03412642775640652,
+                "mean_force_N": 23.142934608120953
+              },
+              "0_soft": {
+                "area_load": 0.009171637397927937,
+                "mean_force_N": 17.990472121744315
+              },
+              "0_stock": {
+                "area_load": 0.03123911199607138,
+                "mean_force_N": 22.253037039919825
+              },
+              "1_damper": {
+                "area_load": 0.02554371736598516,
+                "mean_force_N": 22.90374231540126
+              },
+              "1_soft": {
+                "area_load": 0.007814720806257874,
+                "mean_force_N": 17.943622362604593
+              },
+              "1_stock": {
+                "area_load": 0.0231478827069345,
+                "mean_force_N": 21.994465049850312
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 20.50038255833281
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.382335518667748
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 19.55803518268567
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 20.553331965121906
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.383166933965166
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 19.583237256597783
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 19.104000882260713
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.013965090813656
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 18.168757580380472
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 19.122794158474854
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.014897555135969
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 18.186721040712207
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_05"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.18065588745335626,
+                "mean_force_N": 30.86783944963281
+              },
+              "0_soft": {
+                "area_load": 0.03247932177860015,
+                "mean_force_N": 24.47075636958035
+              },
+              "0_stock": {
+                "area_load": 0.339703197917317,
+                "mean_force_N": 36.889611927106095
+              },
+              "1_damper": {
+                "area_load": 0.1545739406007161,
+                "mean_force_N": 29.95497130979041
+              },
+              "1_soft": {
+                "area_load": 0.02729690228993896,
+                "mean_force_N": 24.289371687477207
+              },
+              "1_stock": {
+                "area_load": 0.32417373017370776,
+                "mean_force_N": 36.34608055607977
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.27051495402257375,
+                "mean_force_N": 34.46802339079008
+              },
+              "0_soft": {
+                "area_load": 0.06276347217478002,
+                "mean_force_N": 27.032151871399563
+              },
+              "0_stock": {
+                "area_load": 0.39882063090448966,
+                "mean_force_N": 38.958722081657136
+              },
+              "1_damper": {
+                "area_load": 0.22064540855788664,
+                "mean_force_N": 32.722589299526035
+              },
+              "1_soft": {
+                "area_load": 0.052398633197457654,
+                "mean_force_N": 26.669382507193276
+              },
+              "1_stock": {
+                "area_load": 0.37131077459421324,
+                "mean_force_N": 37.995877110797466
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.30942314700198514,
+                "mean_force_N": 35.82981014506948
+              },
+              "0_soft": {
+                "area_load": 0.09085245118853964,
+                "mean_force_N": 28.179835791598887
+              },
+              "0_stock": {
+                "area_load": 0.33134077373566867,
+                "mean_force_N": 36.5969270807484
+              },
+              "1_damper": {
+                "area_load": 0.23806035116584434,
+                "mean_force_N": 33.33211229080455
+              },
+              "1_soft": {
+                "area_load": 0.07530519272255609,
+                "mean_force_N": 27.635681745289464
+              },
+              "1_stock": {
+                "area_load": 0.2953996080356673,
+                "mean_force_N": 35.33898628124835
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.3372264136859231,
+                "mean_force_N": 36.80292447900731
+              },
+              "0_soft": {
+                "area_load": 0.11674625881987899,
+                "mean_force_N": 29.086119058695765
+              },
+              "0_stock": {
+                "area_load": 0.2732525334172852,
+                "mean_force_N": 34.56383866960498
+              },
+              "1_damper": {
+                "area_load": 0.24666471571892187,
+                "mean_force_N": 33.633265050162265
+              },
+              "1_soft": {
+                "area_load": 0.09601658086523425,
+                "mean_force_N": 28.3605803302832
+              },
+              "1_stock": {
+                "area_load": 0.23242913750450092,
+                "mean_force_N": 33.13501981265753
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_06"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.508436119600223
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.63131560848312
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 17.850493125349757
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.51131493414333
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.631790957326231
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 17.858652363896425
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 19.80692393538796
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 16.895973067905505
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 20.119206849060923
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 19.81142133751812
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 16.896911786467246
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 20.129045384568325
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 21.13551383829266
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.182523933665067
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 21.437452982429434
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 21.140882842306617
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.18391404282096
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 21.44578515983591
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 22.232844328074442
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.255096324024844
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 22.525650071945545
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 22.238851189521718
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.25692584465041
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 22.532584522713698
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_06"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.18065588745335626,
+                "mean_force_N": 30.86783944963281
+              },
+              "0_soft": {
+                "area_load": 0.03247932177860015,
+                "mean_force_N": 24.47075636958035
+              },
+              "0_stock": {
+                "area_load": 0.339703197917317,
+                "mean_force_N": 36.889611927106095
+              },
+              "1_damper": {
+                "area_load": 0.1545739406007161,
+                "mean_force_N": 29.95497130979041
+              },
+              "1_soft": {
+                "area_load": 0.02729690228993896,
+                "mean_force_N": 24.289371687477207
+              },
+              "1_stock": {
+                "area_load": 0.32417373017370776,
+                "mean_force_N": 36.34608055607977
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.15007769572033622,
+                "mean_force_N": 29.342486127742454
+              },
+              "0_soft": {
+                "area_load": 0.04111059098904659,
+                "mean_force_N": 23.60053986342853
+              },
+              "0_stock": {
+                "area_load": 0.18435154413809127,
+                "mean_force_N": 31.452304044833195
+              },
+              "1_damper": {
+                "area_load": 0.11759611482407592,
+                "mean_force_N": 28.20563079637334
+              },
+              "1_soft": {
+                "area_load": 0.03420069833749834,
+                "mean_force_N": 23.358693620624344
+              },
+              "1_stock": {
+                "area_load": 0.16719466632355437,
+                "mean_force_N": 30.851813321324403
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.08430660342148077,
+                "mean_force_N": 26.585381286047863
+              },
+              "0_soft": {
+                "area_load": 0.029186564704969747,
+                "mean_force_N": 21.764033532891794
+              },
+              "0_stock": {
+                "area_load": 0.08181280918011084,
+                "mean_force_N": 27.863448321303878
+              },
+              "1_damper": {
+                "area_load": 0.06166617892973047,
+                "mean_force_N": 25.7929664288366
+              },
+              "1_soft": {
+                "area_load": 0.024004145216308562,
+                "mean_force_N": 21.58264885078865
+              },
+              "1_stock": {
+                "area_load": 0.07160696020191476,
+                "mean_force_N": 27.506243607067017
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 23.179533555061376
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.323338357623804
+              },
+              "0_stock": {
+                "area_load": 0.017999567767719375,
+                "mean_force_N": 25.629984871870178
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 23.179533555061376
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.323338357623804
+              },
+              "1_stock": {
+                "area_load": 0.017999567767719375,
+                "mean_force_N": 25.629984871870178
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_06"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.508436119600223
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.63131560848312
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 17.850493125349757
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.51131493414333
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.631790957326231
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 17.858652363896425
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.13557444976736
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.224711620340006
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 17.492806942031542
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.13815264220212
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.225333439673006
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 17.497205985174503
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.684270000395605
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.782091658857365
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.06458246659065
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.685771715757424
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.782549039013757
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.06631607928269
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 13.501411891169326
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 10.624423437134872
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 13.910893264805686
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 13.501411891169326
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 10.624423437134872
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 13.910893264805686
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_06"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.08248850462130178,
+                "mean_force_N": 26.3458802255291
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.358051953573558
+              },
+              "0_stock": {
+                "area_load": 0.3406348492243629,
+                "mean_force_N": 36.9222197228527
+              },
+              "1_damper": {
+                "area_load": 0.08248850462130178,
+                "mean_force_N": 26.3458802255291
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.358051953573558
+              },
+              "1_stock": {
+                "area_load": 0.3280663040074165,
+                "mean_force_N": 36.48232064025958
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.06727935062791644,
+                "mean_force_N": 27.354777271977074
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.073169228127835
+              },
+              "0_stock": {
+                "area_load": 0.42510140601987056,
+                "mean_force_N": 39.87854921069547
+              },
+              "1_damper": {
+                "area_load": 0.06727935062791644,
+                "mean_force_N": 27.354777271977074
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 19.073169228127835
+              },
+              "1_stock": {
+                "area_load": 0.4083433457306087,
+                "mean_force_N": 39.29201710057131
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.026165777129423265,
+                "mean_force_N": 25.915802199529814
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.935257447295264
+              },
+              "0_stock": {
+                "area_load": 0.39459798695790316,
+                "mean_force_N": 38.81092954352661
+              },
+              "1_damper": {
+                "area_load": 0.026165777129423265,
+                "mean_force_N": 25.915802199529814
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.935257447295264
+              },
+              "1_stock": {
+                "area_load": 0.38202944174095677,
+                "mean_force_N": 38.37103046093349
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.03094102323540154,
+                "mean_force_N": 26.082935813239054
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.939012336861047
+              },
+              "0_stock": {
+                "area_load": 0.3689248682209278,
+                "mean_force_N": 37.91237038773247
+              },
+              "1_damper": {
+                "area_load": 0.03094102323540154,
+                "mean_force_N": 26.082935813239054
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.939012336861047
+              },
+              "1_stock": {
+                "area_load": 0.3689248682209278,
+                "mean_force_N": 37.91237038773247
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_07"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.43703245771322
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.190986296073488
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.468582330257682
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.43786976391295
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.190986296073488
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.472237898823511
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.085878345431833
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.778167048299583
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.109050755944324
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.086436549564986
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.778167048299583
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.113470549485438
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.287340633920701
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.955964985239389
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.31125373907873
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.287340633920701
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.955964985239389
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.315106331095864
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.275696799473952
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.837463059604119
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.310915947319398
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.275696799473952
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.837463059604119
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.31442982840457
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_07"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.08248850462130178,
+                "mean_force_N": 26.3458802255291
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.358051953573558
+              },
+              "0_stock": {
+                "area_load": 0.3406348492243629,
+                "mean_force_N": 36.9222197228527
+              },
+              "1_damper": {
+                "area_load": 0.08248850462130178,
+                "mean_force_N": 26.3458802255291
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.358051953573558
+              },
+              "1_stock": {
+                "area_load": 0.3280663040074165,
+                "mean_force_N": 36.48232064025958
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0581758338181867,
+                "mean_force_N": 23.953719311203614
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 16.50627452804197
+              },
+              "0_stock": {
+                "area_load": 0.21710716712122932,
+                "mean_force_N": 32.598750849243025
+              },
+              "1_damper": {
+                "area_load": 0.0581758338181867,
+                "mean_force_N": 23.953719311203614
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 16.50627452804197
+              },
+              "1_stock": {
+                "area_load": 0.21710716712122932,
+                "mean_force_N": 32.598750849243025
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.007735255808850385,
+                "mean_force_N": 20.647081644660382
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.08116050760068
+              },
+              "0_stock": {
+                "area_load": 0.10827974734691664,
+                "mean_force_N": 28.789791157142083
+              },
+              "1_damper": {
+                "area_load": 0.007735255808850385,
+                "mean_force_N": 20.647081644660382
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 14.08116050760068
+              },
+              "1_stock": {
+                "area_load": 0.10827974734691664,
+                "mean_force_N": 28.789791157142083
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 18.83513025513416
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.795209897847224
+              },
+              "0_stock": {
+                "area_load": 0.021398040388912926,
+                "mean_force_N": 25.748931413611952
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 18.83513025513416
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.795209897847224
+              },
+              "1_stock": {
+                "area_load": 0.021398040388912926,
+                "mean_force_N": 25.748931413611952
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_07"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.43703245771322
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.190986296073488
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.468582330257682
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.43786976391295
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 12.190986296073488
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.472237898823511
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 12.985767580334556
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 10.742102838908773
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 13.030204290452332
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 12.98632578446771
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 10.742102838908773
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 13.03241552887491
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 11.148818320721533
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 9.020370596788442
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 11.193321832600073
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 11.148818320721533
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 9.020370596788442
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 11.194200302871366
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 10.106525494470727
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 8.081339775849884
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 10.154123794360299
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 10.106525494470727
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 8.081339775849884
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 10.154123794360299
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_07"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.034858073753818074,
+                "mean_force_N": 23.55769977727463
+              },
+              "0_soft": {
+                "area_load": 0.0032056601888627817,
+                "mean_force_N": 20.40743093507247
+              },
+              "0_stock": {
+                "area_load": 0.15541250230724793,
+                "mean_force_N": 28.572599517535394
+              },
+              "1_damper": {
+                "area_load": 0.029365730579384876,
+                "mean_force_N": 23.36546776616947
+              },
+              "1_soft": {
+                "area_load": 0.0032056601888627817,
+                "mean_force_N": 20.40743093507247
+              },
+              "1_stock": {
+                "area_load": 0.14568616029700426,
+                "mean_force_N": 28.232177547176867
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.06800389127845903,
+                "mean_force_N": 26.829780701295444
+              },
+              "0_soft": {
+                "area_load": 0.006411320377725563,
+                "mean_force_N": 23.15571066854242
+              },
+              "0_stock": {
+                "area_load": 0.1815223210288852,
+                "mean_force_N": 31.353281236010982
+              },
+              "1_damper": {
+                "area_load": 0.057019204929592636,
+                "mean_force_N": 26.44531667908512
+              },
+              "1_soft": {
+                "area_load": 0.006411320377725563,
+                "mean_force_N": 23.15571066854242
+              },
+              "1_stock": {
+                "area_load": 0.16708633499435627,
+                "mean_force_N": 30.848021724802468
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.09943745257392288,
+                "mean_force_N": 28.480310840087302
+              },
+              "0_soft": {
+                "area_load": 0.009616980566588345,
+                "mean_force_N": 24.534549314310063
+              },
+              "0_stock": {
+                "area_load": 0.14468967648833198,
+                "mean_force_N": 30.06413867709162
+              },
+              "1_damper": {
+                "area_load": 0.08296042305062327,
+                "mean_force_N": 27.903614806771817
+              },
+              "1_soft": {
+                "area_load": 0.009616980566588345,
+                "mean_force_N": 24.534549314310063
+              },
+              "1_stock": {
+                "area_load": 0.12880454075232492,
+                "mean_force_N": 29.508158926331372
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.1291587576402096,
+                "mean_force_N": 29.520556517407336
+              },
+              "0_soft": {
+                "area_load": 0.012822640755451127,
+                "mean_force_N": 25.44879242644079
+              },
+              "0_stock": {
+                "area_load": 0.1112747890090084,
+                "mean_force_N": 28.894617615315294
+              },
+              "1_damper": {
+                "area_load": 0.1071893849424768,
+                "mean_force_N": 28.751628472986688
+              },
+              "1_soft": {
+                "area_load": 0.012822640755451127,
+                "mean_force_N": 25.44879242644079
+              },
+              "1_stock": {
+                "area_load": 0.09544479423117919,
+                "mean_force_N": 28.34056779809127
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_08"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.264331659238653
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.365005852293102
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.269209056777644
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.26440778413425
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.365005852293102
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.269564730157043
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 18.67207006970852
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.700622762243519
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 18.624870140408262
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 18.672222319499717
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.700622762243519
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 18.625057536718522
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 20.0894724878614
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.055518820805464
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 19.997112800310326
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 20.089700862548195
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 17.055518820805464
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 19.997083055887323
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 21.190352306775452
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.11944127165023
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 21.077009471541757
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 21.190656806357843
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 18.11944127165023
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 21.07718880950578
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "geometry",
+        "scene": "wipe_time_scene_08"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.034858073753818074,
+                "mean_force_N": 23.55769977727463
+              },
+              "0_soft": {
+                "area_load": 0.0032056601888627817,
+                "mean_force_N": 20.40743093507247
+              },
+              "0_stock": {
+                "area_load": 0.15541250230724793,
+                "mean_force_N": 28.572599517535394
+              },
+              "1_damper": {
+                "area_load": 0.029365730579384876,
+                "mean_force_N": 23.36546776616947
+              },
+              "1_soft": {
+                "area_load": 0.0032056601888627817,
+                "mean_force_N": 20.40743093507247
+              },
+              "1_stock": {
+                "area_load": 0.14568616029700426,
+                "mean_force_N": 28.232177547176867
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.04476517544258031,
+                "mean_force_N": 22.89318201262417
+              },
+              "0_soft": {
+                "area_load": 0.004274213585150375,
+                "mean_force_N": 19.807333085050654
+              },
+              "0_stock": {
+                "area_load": 0.07791398615738657,
+                "mean_force_N": 23.993313389071965
+              },
+              "1_damper": {
+                "area_load": 0.037442051210002714,
+                "mean_force_N": 22.636872664483953
+              },
+              "1_soft": {
+                "area_load": 0.004274213585150375,
+                "mean_force_N": 19.807333085050654
+              },
+              "1_stock": {
+                "area_load": 0.06996222812968675,
+                "mean_force_N": 23.71500185810247
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0322896894100524,
+                "mean_force_N": 20.619740437552622
+              },
+              "0_soft": {
+                "area_load": 0.0032056601888627817,
+                "mean_force_N": 17.900846526486315
+              },
+              "0_stock": {
+                "area_load": 0.0278186972522521,
+                "mean_force_N": 20.37314021417398
+              },
+              "1_damper": {
+                "area_load": 0.0267973462356192,
+                "mean_force_N": 20.42750842644746
+              },
+              "1_soft": {
+                "area_load": 0.0032056601888627817,
+                "mean_force_N": 17.900846526486315
+              },
+              "1_stock": {
+                "area_load": 0.023861198557794797,
+                "mean_force_N": 20.234627759867973
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.65280174426772
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.384864559834824
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 17.532647747126873
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 17.65280174426772
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 15.384864559834824
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 17.532647747126873
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "early_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_08"
+      },
+      {
+        "curves": [
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.264331659238653
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.365005852293102
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.269209056777644
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 16.26440778413425
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.365005852293102
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 16.269564730157043
+              }
+            },
+            "budget": 1
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.957478205798513
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.029899425570061
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.938102178796864
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 15.95757970565931
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 13.029899425570061
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 15.938052459520858
+              }
+            },
+            "budget": 2
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.441920974224095
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.549050953374746
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.448545203655849
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 14.441997099119693
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 11.549050953374746
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 14.448590038146854
+              }
+            },
+            "budget": 3
+          },
+          {
+            "arms": {
+              "0_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 12.192443863373642
+              },
+              "0_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 9.358920847282917
+              },
+              "0_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 12.239057114360547
+              },
+              "1_damper": {
+                "area_load": 0.0,
+                "mean_force_N": 12.192443863373642
+              },
+              "1_soft": {
+                "area_load": 0.0,
+                "mean_force_N": 9.358920847282917
+              },
+              "1_stock": {
+                "area_load": 0.0,
+                "mean_force_N": 12.239057114360547
+              }
+            },
+            "budget": 4
+          }
+        ],
+        "endpoint": "late_force_N",
+        "rule": "estimated_force",
+        "scene": "wipe_time_scene_08"
+      }
+    ],
+    "selection_rule_names": [
+      "geometry",
+      "estimated_force"
+    ],
+    "slot_subsets_enumerated_per_panel_rule": 64
+  },
+  "matched_reset_groups_passed": 32,
+  "mode": "holdout",
+  "native_and_reveal_chronology": {
+    "outcomes_time": "2026-12-11T10:39:05.920Z",
+    "prediction_sha256_verified": true,
+    "prediction_time": "2026-12-11T10:37:59.438Z",
+    "reveal_started": "2026-12-11T10:37:59.656Z",
+    "source_digest_count": 53
+  },
+  "native_joint_success": 66,
+  "native_markers_terminal_success": 66,
+  "native_scene_action_candidate_summary": {
+    "damper_0": {
+      "late_contact_all_pairs": 32,
+      "max_abs_late_N": 1.0207050993693372,
+      "mean_abs_early_N": 9.032732927087835,
+      "mean_abs_late_N": 0.22088325975750528,
+      "mean_abs_whole_episode_peak_N": 9.032732927087835,
+      "n": 32,
+      "near_rest_late": 32,
+      "within_1N_late": 31
+    },
+    "damper_1": {
+      "late_contact_all_pairs": 32,
+      "max_abs_late_N": 1.0721594808085548,
+      "mean_abs_early_N": 8.787672573971246,
+      "mean_abs_late_N": 0.21939976615202605,
+      "mean_abs_whole_episode_peak_N": 8.787672573971246,
+      "n": 32,
+      "near_rest_late": 32,
+      "within_1N_late": 30
+    },
+    "soft_0": {
+      "late_contact_all_pairs": 32,
+      "max_abs_late_N": 4.6341696656101234,
+      "mean_abs_early_N": 18.48488793025188,
+      "mean_abs_late_N": 3.2034270412283954,
+      "mean_abs_whole_episode_peak_N": 18.48488793025188,
+      "n": 32,
+      "near_rest_late": 32,
+      "within_1N_late": 0
+    },
+    "soft_1": {
+      "late_contact_all_pairs": 32,
+      "max_abs_late_N": 4.284810833801757,
+      "mean_abs_early_N": 18.60282850616163,
+      "mean_abs_late_N": 3.161568395966309,
+      "mean_abs_whole_episode_peak_N": 18.60282850616163,
+      "n": 32,
+      "near_rest_late": 32,
+      "within_1N_late": 0
+    }
+  },
+  "no_early_contact": 0,
+  "outside_pad_contact_trials": 0,
+  "raw_force_checks": {
+    "all_trace_clocks_matched": true,
+    "damper_force_formula_max_error_N": 0.0,
+    "damper_max_positive_power_W": 0.0,
+    "damper_power_formula_max_error_W": 5.329070518200751e-15,
+    "traces": 192
+  },
+  "reset_groups": 32,
+  "source_rows": 192,
+  "status": "independent holdout raw verification passed",
+  "stock_anchored_early_windows": [
+    {
+      "action_id": 0,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 21.646216874576865,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.912,
+      "stock_window_early_peak_N": 21.646216874576865
+    },
+    {
+      "action_id": 0,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 12.649549210397701,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.912,
+      "stock_window_early_peak_N": 12.649549210397701
+    },
+    {
+      "action_id": 0,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 15.49095646086781,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.912,
+      "stock_window_early_peak_N": 15.49095646086781
+    },
+    {
+      "action_id": 0,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 21.646216874576865,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.912,
+      "stock_window_early_peak_N": 21.646216874576865
+    },
+    {
+      "action_id": 0,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 12.649549210397701,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.912,
+      "stock_window_early_peak_N": 12.649549210397701
+    },
+    {
+      "action_id": 0,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 15.49095646086781,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.912,
+      "stock_window_early_peak_N": 15.49095646086781
+    },
+    {
+      "action_id": 1,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 34.41027134238706,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.672,
+      "stock_window_early_peak_N": 34.41027134238706
+    },
+    {
+      "action_id": 1,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 19.66487707900994,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.672,
+      "stock_window_early_peak_N": 19.66487707900994
+    },
+    {
+      "action_id": 1,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 24.2516171168074,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.672,
+      "stock_window_early_peak_N": 24.2516171168074
+    },
+    {
+      "action_id": 1,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 34.41027134238706,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.672,
+      "stock_window_early_peak_N": 34.41027134238706
+    },
+    {
+      "action_id": 1,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 19.66487707900994,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.672,
+      "stock_window_early_peak_N": 19.66487707900994
+    },
+    {
+      "action_id": 1,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 24.2516171168074,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.672,
+      "stock_window_early_peak_N": 24.2516171168074
+    },
+    {
+      "action_id": 2,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 42.962493064440096,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.784,
+      "stock_window_early_peak_N": 42.962493064440096
+    },
+    {
+      "action_id": 2,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 27.789656652128862,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.784,
+      "stock_window_early_peak_N": 27.789656652128862
+    },
+    {
+      "action_id": 2,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 34.7114835552742,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.784,
+      "stock_window_early_peak_N": 34.7114835552742
+    },
+    {
+      "action_id": 2,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 41.08289995584828,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.784,
+      "stock_window_early_peak_N": 41.08289995584828
+    },
+    {
+      "action_id": 2,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 27.78258544349006,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.784,
+      "stock_window_early_peak_N": 27.78258544349006
+    },
+    {
+      "action_id": 2,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 34.484151753842944,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.784,
+      "stock_window_early_peak_N": 34.484151753842944
+    },
+    {
+      "action_id": 3,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 35.14038196806039,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.536,
+      "stock_window_early_peak_N": 35.14038196806039
+    },
+    {
+      "action_id": 3,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 18.841315069947257,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.536,
+      "stock_window_early_peak_N": 18.841315069947257
+    },
+    {
+      "action_id": 3,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 22.486925441713844,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.536,
+      "stock_window_early_peak_N": 22.486925441713844
+    },
+    {
+      "action_id": 3,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 35.14038196806039,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.536,
+      "stock_window_early_peak_N": 35.14038196806039
+    },
+    {
+      "action_id": 3,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 18.841315069947257,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.536,
+      "stock_window_early_peak_N": 18.841315069947257
+    },
+    {
+      "action_id": 3,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 22.486925441713844,
+      "scene": "wipe_time_scene_01",
+      "stock_contact_time_s": 3.536,
+      "stock_window_early_peak_N": 22.486925441713844
+    },
+    {
+      "action_id": 0,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 36.974156946399205,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 4.008,
+      "stock_window_early_peak_N": 36.974156946399205
+    },
+    {
+      "action_id": 0,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 19.22238827770034,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 4.008,
+      "stock_window_early_peak_N": 19.22238827770034
+    },
+    {
+      "action_id": 0,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 27.783508916861816,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 4.008,
+      "stock_window_early_peak_N": 27.783508916861816
+    },
+    {
+      "action_id": 0,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 34.646148172346955,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 4.008,
+      "stock_window_early_peak_N": 34.646148172346955
+    },
+    {
+      "action_id": 0,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 19.22238827770034,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 4.008,
+      "stock_window_early_peak_N": 19.22238827770034
+    },
+    {
+      "action_id": 0,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 27.783508916861816,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 4.008,
+      "stock_window_early_peak_N": 27.783508916861816
+    },
+    {
+      "action_id": 1,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 54.19504918224635,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.688,
+      "stock_window_early_peak_N": 54.19504918224635
+    },
+    {
+      "action_id": 1,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 26.521395506436644,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.688,
+      "stock_window_early_peak_N": 26.521395506436644
+    },
+    {
+      "action_id": 1,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 39.80727972262911,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.688,
+      "stock_window_early_peak_N": 39.80727972262911
+    },
+    {
+      "action_id": 1,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 54.19504918224635,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.688,
+      "stock_window_early_peak_N": 54.19504918224635
+    },
+    {
+      "action_id": 1,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 26.181671175439117,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.688,
+      "stock_window_early_peak_N": 26.181671175439117
+    },
+    {
+      "action_id": 1,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 39.80727972262911,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.688,
+      "stock_window_early_peak_N": 39.80727972262911
+    },
+    {
+      "action_id": 2,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 52.4156356655235,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.538,
+      "stock_window_early_peak_N": 52.4156356655235
+    },
+    {
+      "action_id": 2,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 24.05091886384103,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.538,
+      "stock_window_early_peak_N": 24.05091886384103
+    },
+    {
+      "action_id": 2,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 34.76845784488507,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.538,
+      "stock_window_early_peak_N": 34.76845784488507
+    },
+    {
+      "action_id": 2,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 52.4156356655235,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.538,
+      "stock_window_early_peak_N": 52.4156356655235
+    },
+    {
+      "action_id": 2,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 24.05091886384103,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.538,
+      "stock_window_early_peak_N": 24.05091886384103
+    },
+    {
+      "action_id": 2,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 34.42171613152413,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.538,
+      "stock_window_early_peak_N": 34.42171613152413
+    },
+    {
+      "action_id": 3,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 57.117356416071665,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.848,
+      "stock_window_early_peak_N": 57.117356416071665
+    },
+    {
+      "action_id": 3,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 35.15138923941149,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.848,
+      "stock_window_early_peak_N": 35.15138923941149
+    },
+    {
+      "action_id": 3,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 51.38544971169519,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.848,
+      "stock_window_early_peak_N": 51.38544971169519
+    },
+    {
+      "action_id": 3,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 54.788127831098734,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.848,
+      "stock_window_early_peak_N": 54.788127831098734
+    },
+    {
+      "action_id": 3,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 32.068282610674345,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.848,
+      "stock_window_early_peak_N": 32.068282610674345
+    },
+    {
+      "action_id": 3,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 48.98690592499972,
+      "scene": "wipe_time_scene_02",
+      "stock_contact_time_s": 3.848,
+      "stock_window_early_peak_N": 48.98690592499972
+    },
+    {
+      "action_id": 0,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 30.48005454115127,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.402,
+      "stock_window_early_peak_N": 30.48005454115127
+    },
+    {
+      "action_id": 0,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 15.833671004874178,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.402,
+      "stock_window_early_peak_N": 15.833671004874178
+    },
+    {
+      "action_id": 0,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 23.786063076850738,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.402,
+      "stock_window_early_peak_N": 23.786063076850738
+    },
+    {
+      "action_id": 0,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 30.48005454115127,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.402,
+      "stock_window_early_peak_N": 30.48005454115127
+    },
+    {
+      "action_id": 0,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 15.833671004874178,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.402,
+      "stock_window_early_peak_N": 15.833671004874178
+    },
+    {
+      "action_id": 0,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 23.786063076850738,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.402,
+      "stock_window_early_peak_N": 23.786063076850738
+    },
+    {
+      "action_id": 1,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 49.33568029579139,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.78,
+      "stock_window_early_peak_N": 49.33568029579139
+    },
+    {
+      "action_id": 1,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 22.66060135661243,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.78,
+      "stock_window_early_peak_N": 22.66060135661243
+    },
+    {
+      "action_id": 1,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 36.22249400835432,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.78,
+      "stock_window_early_peak_N": 36.22249400835432
+    },
+    {
+      "action_id": 1,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 49.33568029579139,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.78,
+      "stock_window_early_peak_N": 49.33568029579139
+    },
+    {
+      "action_id": 1,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 22.66060135661243,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.78,
+      "stock_window_early_peak_N": 22.66060135661243
+    },
+    {
+      "action_id": 1,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 36.22249400835432,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.78,
+      "stock_window_early_peak_N": 36.22249400835432
+    },
+    {
+      "action_id": 2,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 45.42174787602989,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.016,
+      "stock_window_early_peak_N": 45.42174787602989
+    },
+    {
+      "action_id": 2,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 29.28424131283934,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.016,
+      "stock_window_early_peak_N": 29.28424131283934
+    },
+    {
+      "action_id": 2,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 43.078072490884274,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.016,
+      "stock_window_early_peak_N": 43.078072490884274
+    },
+    {
+      "action_id": 2,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 45.42174787602989,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.016,
+      "stock_window_early_peak_N": 45.42174787602989
+    },
+    {
+      "action_id": 2,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 28.46259915732277,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.016,
+      "stock_window_early_peak_N": 28.46259915732277
+    },
+    {
+      "action_id": 2,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 43.078072490884274,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 4.016,
+      "stock_window_early_peak_N": 43.078072490884274
+    },
+    {
+      "action_id": 3,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 48.639693182429916,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.566,
+      "stock_window_early_peak_N": 48.639693182429916
+    },
+    {
+      "action_id": 3,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 21.315407271368638,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.566,
+      "stock_window_early_peak_N": 21.315407271368638
+    },
+    {
+      "action_id": 3,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 32.961481204141144,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.566,
+      "stock_window_early_peak_N": 32.961481204141144
+    },
+    {
+      "action_id": 3,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 48.639693182429916,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.566,
+      "stock_window_early_peak_N": 48.639693182429916
+    },
+    {
+      "action_id": 3,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 21.315407271368638,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.566,
+      "stock_window_early_peak_N": 21.315407271368638
+    },
+    {
+      "action_id": 3,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 32.961481204141144,
+      "scene": "wipe_time_scene_03",
+      "stock_contact_time_s": 3.566,
+      "stock_window_early_peak_N": 32.961481204141144
+    },
+    {
+      "action_id": 0,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 38.490651478849706,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.978,
+      "stock_window_early_peak_N": 38.490651478849706
+    },
+    {
+      "action_id": 0,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 21.19151044502118,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.978,
+      "stock_window_early_peak_N": 21.19151044502118
+    },
+    {
+      "action_id": 0,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 31.648234547989478,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.978,
+      "stock_window_early_peak_N": 31.648234547989478
+    },
+    {
+      "action_id": 0,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 38.490651478849706,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.978,
+      "stock_window_early_peak_N": 38.490651478849706
+    },
+    {
+      "action_id": 0,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 21.19151044502118,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.978,
+      "stock_window_early_peak_N": 21.19151044502118
+    },
+    {
+      "action_id": 0,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 31.648234547989478,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.978,
+      "stock_window_early_peak_N": 31.648234547989478
+    },
+    {
+      "action_id": 1,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 56.74776717496708,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.648,
+      "stock_window_early_peak_N": 56.74776717496708
+    },
+    {
+      "action_id": 1,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 27.832308664579987,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.648,
+      "stock_window_early_peak_N": 27.832308664579987
+    },
+    {
+      "action_id": 1,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 41.99777990786485,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.648,
+      "stock_window_early_peak_N": 41.99777990786485
+    },
+    {
+      "action_id": 1,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 56.74776717496708,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.648,
+      "stock_window_early_peak_N": 56.74776717496708
+    },
+    {
+      "action_id": 1,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 27.1394808703966,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.648,
+      "stock_window_early_peak_N": 27.1394808703966
+    },
+    {
+      "action_id": 1,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 41.99777990786485,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.648,
+      "stock_window_early_peak_N": 41.99777990786485
+    },
+    {
+      "action_id": 2,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 54.09055291315607,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.752,
+      "stock_window_early_peak_N": 54.09055291315607
+    },
+    {
+      "action_id": 2,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 36.02411628123823,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.752,
+      "stock_window_early_peak_N": 36.02411628123823
+    },
+    {
+      "action_id": 2,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 51.38241412146368,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.752,
+      "stock_window_early_peak_N": 51.38241412146368
+    },
+    {
+      "action_id": 2,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 53.78509971282012,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.752,
+      "stock_window_early_peak_N": 53.78509971282012
+    },
+    {
+      "action_id": 2,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 33.38272300596272,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.752,
+      "stock_window_early_peak_N": 33.38272300596272
+    },
+    {
+      "action_id": 2,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 51.38241412146368,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.752,
+      "stock_window_early_peak_N": 51.38241412146368
+    },
+    {
+      "action_id": 3,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 57.464064578382626,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.492,
+      "stock_window_early_peak_N": 57.464064578382626
+    },
+    {
+      "action_id": 3,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 26.168335786145313,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.492,
+      "stock_window_early_peak_N": 26.168335786145313
+    },
+    {
+      "action_id": 3,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 39.35203110841965,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.492,
+      "stock_window_early_peak_N": 39.35203110841965
+    },
+    {
+      "action_id": 3,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 57.464064578382626,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.492,
+      "stock_window_early_peak_N": 57.464064578382626
+    },
+    {
+      "action_id": 3,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 26.168335786145313,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.492,
+      "stock_window_early_peak_N": 26.168335786145313
+    },
+    {
+      "action_id": 3,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 39.35203110841965,
+      "scene": "wipe_time_scene_04",
+      "stock_contact_time_s": 3.492,
+      "stock_window_early_peak_N": 39.35203110841965
+    },
+    {
+      "action_id": 0,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 43.020423642068984,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 4.04,
+      "stock_window_early_peak_N": 43.020423642068984
+    },
+    {
+      "action_id": 0,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 27.005592104327093,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 4.04,
+      "stock_window_early_peak_N": 27.005592104327093
+    },
+    {
+      "action_id": 0,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 39.68559882794729,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 4.04,
+      "stock_window_early_peak_N": 39.68559882794729
+    },
+    {
+      "action_id": 0,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 43.020423642068984,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 4.04,
+      "stock_window_early_peak_N": 43.020423642068984
+    },
+    {
+      "action_id": 0,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 27.005592104327093,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 4.04,
+      "stock_window_early_peak_N": 27.005592104327093
+    },
+    {
+      "action_id": 0,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 39.545042347343546,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 4.04,
+      "stock_window_early_peak_N": 39.545042347343546
+    },
+    {
+      "action_id": 1,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 67.38717472217742,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.692,
+      "stock_window_early_peak_N": 67.38717472217742
+    },
+    {
+      "action_id": 1,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 35.45458069121721,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.692,
+      "stock_window_early_peak_N": 35.45458069121721
+    },
+    {
+      "action_id": 1,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 55.71423874888816,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.692,
+      "stock_window_early_peak_N": 55.71423874888816
+    },
+    {
+      "action_id": 1,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 66.6035897419169,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.692,
+      "stock_window_early_peak_N": 66.6035897419169
+    },
+    {
+      "action_id": 1,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 33.02292316302927,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.692,
+      "stock_window_early_peak_N": 33.02292316302927
+    },
+    {
+      "action_id": 1,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 55.71423874888816,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.692,
+      "stock_window_early_peak_N": 55.71423874888816
+    },
+    {
+      "action_id": 2,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 62.03870077827771,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.822,
+      "stock_window_early_peak_N": 62.03870077827771
+    },
+    {
+      "action_id": 2,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 43.95716855135037,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.822,
+      "stock_window_early_peak_N": 43.95716855135037
+    },
+    {
+      "action_id": 2,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 62.12075974321204,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.822,
+      "stock_window_early_peak_N": 62.12075974321204
+    },
+    {
+      "action_id": 2,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 61.10088904018793,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.822,
+      "stock_window_early_peak_N": 61.10088904018793
+    },
+    {
+      "action_id": 2,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 38.135938118786534,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.822,
+      "stock_window_early_peak_N": 38.135938118786534
+    },
+    {
+      "action_id": 2,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 59.56161981855233,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.822,
+      "stock_window_early_peak_N": 59.56161981855233
+    },
+    {
+      "action_id": 3,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 71.76118414477439,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 71.76118414477439
+    },
+    {
+      "action_id": 3,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 34.19658728832542,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 34.19658728832542
+    },
+    {
+      "action_id": 3,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 54.64347877157049,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 54.64347877157049
+    },
+    {
+      "action_id": 3,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 71.76118414477439,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 71.76118414477439
+    },
+    {
+      "action_id": 3,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 33.12759085951168,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 33.12759085951168
+    },
+    {
+      "action_id": 3,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 54.64347877157049,
+      "scene": "wipe_time_scene_05",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 54.64347877157049
+    },
+    {
+      "action_id": 0,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 25.629984871870178,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 4.224,
+      "stock_window_early_peak_N": 25.629984871870178
+    },
+    {
+      "action_id": 0,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 19.323338357623804,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 4.224,
+      "stock_window_early_peak_N": 19.323338357623804
+    },
+    {
+      "action_id": 0,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 23.179533555061376,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 4.224,
+      "stock_window_early_peak_N": 23.179533555061376
+    },
+    {
+      "action_id": 0,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 25.629984871870178,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 4.224,
+      "stock_window_early_peak_N": 25.629984871870178
+    },
+    {
+      "action_id": 0,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 19.323338357623804,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 4.224,
+      "stock_window_early_peak_N": 19.323338357623804
+    },
+    {
+      "action_id": 0,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 23.179533555061376,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 4.224,
+      "stock_window_early_peak_N": 23.179533555061376
+    },
+    {
+      "action_id": 1,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 42.69619231417867,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.75,
+      "stock_window_early_peak_N": 42.69619231417867
+    },
+    {
+      "action_id": 1,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 25.460985990308256,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.75,
+      "stock_window_early_peak_N": 25.460985990308256
+    },
+    {
+      "action_id": 1,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 32.91046714325599,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.75,
+      "stock_window_early_peak_N": 32.91046714325599
+    },
+    {
+      "action_id": 1,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 41.95088568702082,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.75,
+      "stock_window_early_peak_N": 41.95088568702082
+    },
+    {
+      "action_id": 1,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 25.460985990308256,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.75,
+      "stock_window_early_peak_N": 25.460985990308256
+    },
+    {
+      "action_id": 1,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 32.428654012731414,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.75,
+      "stock_window_early_peak_N": 32.428654012731414
+    },
+    {
+      "action_id": 2,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 34.56383866960498,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.976,
+      "stock_window_early_peak_N": 34.56383866960498
+    },
+    {
+      "action_id": 2,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 29.086119058695765,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.976,
+      "stock_window_early_peak_N": 29.086119058695765
+    },
+    {
+      "action_id": 2,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 36.80292447900731,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.976,
+      "stock_window_early_peak_N": 36.80292447900731
+    },
+    {
+      "action_id": 2,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 33.13501981265753,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.976,
+      "stock_window_early_peak_N": 33.13501981265753
+    },
+    {
+      "action_id": 2,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 28.3605803302832,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.976,
+      "stock_window_early_peak_N": 28.3605803302832
+    },
+    {
+      "action_id": 2,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 33.633265050162265,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.976,
+      "stock_window_early_peak_N": 33.633265050162265
+    },
+    {
+      "action_id": 3,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 44.66843185277055,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.548,
+      "stock_window_early_peak_N": 44.66843185277055
+    },
+    {
+      "action_id": 3,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 24.01258207169357,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.548,
+      "stock_window_early_peak_N": 24.01258207169357
+    },
+    {
+      "action_id": 3,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 30.578432621206574,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.548,
+      "stock_window_early_peak_N": 30.578432621206574
+    },
+    {
+      "action_id": 3,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 44.66843185277055,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.548,
+      "stock_window_early_peak_N": 44.66843185277055
+    },
+    {
+      "action_id": 3,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 24.01258207169357,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.548,
+      "stock_window_early_peak_N": 24.01258207169357
+    },
+    {
+      "action_id": 3,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 30.578432621206574,
+      "scene": "wipe_time_scene_06",
+      "stock_contact_time_s": 3.548,
+      "stock_window_early_peak_N": 30.578432621206574
+    },
+    {
+      "action_id": 0,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 25.748931413611952,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 4.026,
+      "stock_window_early_peak_N": 25.748931413611952
+    },
+    {
+      "action_id": 0,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 12.795209897847224,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 4.026,
+      "stock_window_early_peak_N": 12.795209897847224
+    },
+    {
+      "action_id": 0,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 18.83513025513416,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 4.026,
+      "stock_window_early_peak_N": 18.83513025513416
+    },
+    {
+      "action_id": 0,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 25.748931413611952,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 4.026,
+      "stock_window_early_peak_N": 25.748931413611952
+    },
+    {
+      "action_id": 0,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 12.795209897847224,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 4.026,
+      "stock_window_early_peak_N": 12.795209897847224
+    },
+    {
+      "action_id": 0,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 18.83513025513416,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 4.026,
+      "stock_window_early_peak_N": 18.83513025513416
+    },
+    {
+      "action_id": 1,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 37.91237038773247,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.722,
+      "stock_window_early_peak_N": 37.91237038773247
+    },
+    {
+      "action_id": 1,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 17.939012336861047,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.722,
+      "stock_window_early_peak_N": 17.939012336861047
+    },
+    {
+      "action_id": 1,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 26.082935813239054,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.722,
+      "stock_window_early_peak_N": 26.082935813239054
+    },
+    {
+      "action_id": 1,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 37.91237038773247,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.722,
+      "stock_window_early_peak_N": 37.91237038773247
+    },
+    {
+      "action_id": 1,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 17.939012336861047,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.722,
+      "stock_window_early_peak_N": 17.939012336861047
+    },
+    {
+      "action_id": 1,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 26.082935813239054,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.722,
+      "stock_window_early_peak_N": 26.082935813239054
+    },
+    {
+      "action_id": 2,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 41.50660701090902,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 41.50660701090902
+    },
+    {
+      "action_id": 2,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 17.923992778597913,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 17.923992778597913
+    },
+    {
+      "action_id": 2,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 25.414401358402095,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 25.414401358402095
+    },
+    {
+      "action_id": 2,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 39.747010680536526,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 39.747010680536526
+    },
+    {
+      "action_id": 2,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 17.923992778597913,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 17.923992778597913
+    },
+    {
+      "action_id": 2,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 25.414401358402095,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.532,
+      "stock_window_early_peak_N": 25.414401358402095
+    },
+    {
+      "action_id": 3,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 42.52097007915736,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.82,
+      "stock_window_early_peak_N": 42.52097007915736
+    },
+    {
+      "action_id": 3,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 24.773992800988047,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.82,
+      "stock_window_early_peak_N": 24.773992800988047
+    },
+    {
+      "action_id": 3,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 35.0510534753411,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.82,
+      "stock_window_early_peak_N": 35.0510534753411
+    },
+    {
+      "action_id": 3,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 42.52097007915736,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.82,
+      "stock_window_early_peak_N": 42.52097007915736
+    },
+    {
+      "action_id": 3,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 24.773992800988047,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.82,
+      "stock_window_early_peak_N": 24.773992800988047
+    },
+    {
+      "action_id": 3,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 35.0510534753411,
+      "scene": "wipe_time_scene_07",
+      "stock_contact_time_s": 3.82,
+      "stock_window_early_peak_N": 35.0510534753411
+    },
+    {
+      "action_id": 0,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 17.532647747126873,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 4.34,
+      "stock_window_early_peak_N": 17.532647747126873
+    },
+    {
+      "action_id": 0,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 15.384864559834824,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 4.34,
+      "stock_window_early_peak_N": 15.384864559834824
+    },
+    {
+      "action_id": 0,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 17.65280174426772,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 4.34,
+      "stock_window_early_peak_N": 17.65280174426772
+    },
+    {
+      "action_id": 0,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 17.532647747126873,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 4.34,
+      "stock_window_early_peak_N": 17.532647747126873
+    },
+    {
+      "action_id": 0,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 15.384864559834824,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 4.34,
+      "stock_window_early_peak_N": 15.384864559834824
+    },
+    {
+      "action_id": 0,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 17.65280174426772,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 4.34,
+      "stock_window_early_peak_N": 17.65280174426772
+    },
+    {
+      "action_id": 1,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 33.572701862420594,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.746,
+      "stock_window_early_peak_N": 33.572701862420594
+    },
+    {
+      "action_id": 1,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 21.791819977917882,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.746,
+      "stock_window_early_peak_N": 21.791819977917882
+    },
+    {
+      "action_id": 1,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 25.359573808127195,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.746,
+      "stock_window_early_peak_N": 25.359573808127195
+    },
+    {
+      "action_id": 1,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 33.010932311051675,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.746,
+      "stock_window_early_peak_N": 33.010932311051675
+    },
+    {
+      "action_id": 1,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 21.791819977917882,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.746,
+      "stock_window_early_peak_N": 21.791819977917882
+    },
+    {
+      "action_id": 1,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 25.359573808127195,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.746,
+      "stock_window_early_peak_N": 25.359573808127195
+    },
+    {
+      "action_id": 2,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 28.894617615315294,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.974,
+      "stock_window_early_peak_N": 28.894617615315294
+    },
+    {
+      "action_id": 2,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 25.44879242644079,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.974,
+      "stock_window_early_peak_N": 25.44879242644079
+    },
+    {
+      "action_id": 2,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 29.520556517407336,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.974,
+      "stock_window_early_peak_N": 29.520556517407336
+    },
+    {
+      "action_id": 2,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 28.34056779809127,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.974,
+      "stock_window_early_peak_N": 28.34056779809127
+    },
+    {
+      "action_id": 2,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 25.44879242644079,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.974,
+      "stock_window_early_peak_N": 25.44879242644079
+    },
+    {
+      "action_id": 2,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 28.751628472986688,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.974,
+      "stock_window_early_peak_N": 28.751628472986688
+    },
+    {
+      "action_id": 3,
+      "arm": "0_stock",
+      "own_contact_early_peak_N": 34.29043084527882,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.53,
+      "stock_window_early_peak_N": 34.29043084527882
+    },
+    {
+      "action_id": 3,
+      "arm": "0_soft",
+      "own_contact_early_peak_N": 19.004246776096377,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.53,
+      "stock_window_early_peak_N": 19.004246776096377
+    },
+    {
+      "action_id": 3,
+      "arm": "0_damper",
+      "own_contact_early_peak_N": 21.697867039296273,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.53,
+      "stock_window_early_peak_N": 21.697867039296273
+    },
+    {
+      "action_id": 3,
+      "arm": "1_stock",
+      "own_contact_early_peak_N": 34.04456233243765,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.53,
+      "stock_window_early_peak_N": 34.04456233243765
+    },
+    {
+      "action_id": 3,
+      "arm": "1_soft",
+      "own_contact_early_peak_N": 19.004246776096377,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.53,
+      "stock_window_early_peak_N": 19.004246776096377
+    },
+    {
+      "action_id": 3,
+      "arm": "1_damper",
+      "own_contact_early_peak_N": 21.697867039296273,
+      "scene": "wipe_time_scene_08",
+      "stock_contact_time_s": 3.53,
+      "stock_window_early_peak_N": 21.697867039296273
+    }
+  ]
+}

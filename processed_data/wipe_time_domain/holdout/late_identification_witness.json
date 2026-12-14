@@ -1,0 +1,220 @@
+{
+  "scope": "Post-reveal constructed examples under 1 N quantized late-only sensing and unknown installed dynamic arm. Early query counts use conservative independent per-action ranges and the most favorable set given the realized readings.",
+  "late_quantization_N": 1.0,
+  "early_quantization_N": 1.0,
+  "witnesses": [
+    {
+      "scene": "wipe_time_scene_01",
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "two_world_distinguishing_early_slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "worlds": {
+        "stock": {
+          "actual_early_area_delta": 0.0009138499618621954,
+          "rounded_late_N": [
+            10,
+            16,
+            22,
+            15
+          ],
+          "possible_early_samples_N": [
+            22,
+            34,
+            43,
+            35
+          ],
+          "best_case_query_count": null,
+          "all_early_reads_interval": [
+            -0.02500000000000001,
+            0.010714285714285718
+          ]
+        },
+        "damper": {
+          "actual_early_area_delta": -0.06936773968052999,
+          "rounded_late_N": [
+            10,
+            16,
+            22,
+            15
+          ],
+          "possible_early_samples_N": [
+            15,
+            24,
+            35,
+            22
+          ],
+          "best_case_query_count": {
+            "count": 2,
+            "one_subset": [
+              1,
+              2
+            ],
+            "interval": [
+              -0.575,
+              -0.06785714285714285
+            ]
+          },
+          "all_early_reads_interval": [
+            -0.075,
+            -0.06785714285714285
+          ]
+        }
+      }
+    },
+    {
+      "scene": "wipe_time_scene_07",
+      "delta_weights": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "two_world_distinguishing_early_slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "worlds": {
+        "stock": {
+          "actual_early_area_delta": 0.028290018996564883,
+          "rounded_late_N": [
+            10,
+            14,
+            14,
+            19
+          ],
+          "possible_early_samples_N": [
+            26,
+            38,
+            42,
+            43
+          ],
+          "best_case_query_count": null,
+          "all_early_reads_interval": [
+            -1.0408340855860843e-17,
+            0.042857142857142885
+          ]
+        },
+        "damper": {
+          "actual_early_area_delta": -0.05154748138590024,
+          "rounded_late_N": [
+            10,
+            14,
+            14,
+            19
+          ],
+          "possible_early_samples_N": [
+            19,
+            26,
+            25,
+            35
+          ],
+          "best_case_query_count": {
+            "count": 2,
+            "one_subset": [
+              1,
+              3
+            ],
+            "interval": [
+              -0.5642857142857143,
+              -0.03571428571428571
+            ]
+          },
+          "all_early_reads_interval": [
+            -0.06785714285714285,
+            -0.03571428571428571
+          ]
+        }
+      }
+    },
+    {
+      "scene": "wipe_time_scene_08",
+      "delta_weights": [
+        -0.25,
+        -0.25,
+        0.75,
+        -0.25
+      ],
+      "two_world_distinguishing_early_slots": [
+        1,
+        2,
+        3
+      ],
+      "worlds": {
+        "stock": {
+          "actual_early_area_delta": -0.04413771329823951,
+          "rounded_late_N": [
+            12,
+            17,
+            21,
+            15
+          ],
+          "possible_early_samples_N": [
+            18,
+            34,
+            29,
+            34
+          ],
+          "best_case_query_count": {
+            "count": 3,
+            "one_subset": [
+              1,
+              2,
+              3
+            ],
+            "interval": [
+              -0.3107142857142857,
+              -0.02500000000000001
+            ]
+          },
+          "all_early_reads_interval": [
+            -0.06071428571428569,
+            -0.02500000000000001
+          ]
+        },
+        "damper": {
+          "actual_early_area_delta": 0.09430068388639153,
+          "rounded_late_N": [
+            12,
+            17,
+            21,
+            15
+          ],
+          "possible_early_samples_N": [
+            18,
+            25,
+            30,
+            22
+          ],
+          "best_case_query_count": {
+            "count": 4,
+            "one_subset": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "interval": [
+              0.09285714285714285,
+              0.11785714285714285
+            ]
+          },
+          "all_early_reads_interval": [
+            0.09285714285714285,
+            0.11785714285714285
+          ]
+        }
+      }
+    }
+  ]
+}

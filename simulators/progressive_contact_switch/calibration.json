@@ -1,0 +1,400 @@
+{
+  "scenes": {
+    "progressive_01": {
+      "readings": {
+        "mass_kg": 0.2374,
+        "spacer_m": 0.009,
+        "load_at_4mm_n": 3.79,
+        "stage7_load_change_over_5mm_n": 33.48,
+        "brake_limit_n": 1.36
+      },
+      "mass": [
+        0.2373,
+        0.2375
+      ],
+      "spring": [
+        946.25,
+        948.75
+      ],
+      "gap": [
+        0.0089,
+        0.009099999999999999
+      ],
+      "brake": [
+        1.3550000000000002,
+        1.365
+      ],
+      "stage_factor": [
+        1.009266578831796,
+        1.0130779392338176
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_02": {
+      "readings": {
+        "mass_kg": 0.1734,
+        "spacer_m": 0.0092,
+        "load_at_4mm_n": 3.27,
+        "stage7_load_change_over_5mm_n": 28.36,
+        "brake_limit_n": 1.59
+      },
+      "mass": [
+        0.1733,
+        0.1735
+      ],
+      "spring": [
+        816.25,
+        818.75
+      ],
+      "gap": [
+        0.0091,
+        0.0093
+      ],
+      "brake": [
+        1.5850000000000002,
+        1.595
+      ],
+      "stage_factor": [
+        0.9875318066157761,
+        0.9918836140888208
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_03": {
+      "readings": {
+        "mass_kg": 0.1724,
+        "spacer_m": 0.011,
+        "load_at_4mm_n": 2.9,
+        "stage7_load_change_over_5mm_n": 25.06,
+        "brake_limit_n": 1.42
+      },
+      "mass": [
+        0.1723,
+        0.1725
+      ],
+      "spring": [
+        723.75,
+        726.25
+      ],
+      "gap": [
+        0.0109,
+        0.011099999999999999
+      ],
+      "brake": [
+        1.415,
+        1.4249999999999998
+      ],
+      "stage_factor": [
+        0.9830751577739529,
+        0.9879677605066206
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_04": {
+      "readings": {
+        "mass_kg": 0.1996,
+        "spacer_m": 0.0128,
+        "load_at_4mm_n": 3.7,
+        "stage7_load_change_over_5mm_n": 32.2,
+        "brake_limit_n": 1.44
+      },
+      "mass": [
+        0.1995,
+        0.1997
+      ],
+      "spring": [
+        923.75,
+        926.25
+      ],
+      "gap": [
+        0.012700000000000001,
+        0.0129
+      ],
+      "brake": [
+        1.435,
+        1.4449999999999998
+      ],
+      "stage_factor": [
+        0.9917678812415655,
+        0.9956247180875056
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_05": {
+      "readings": {
+        "mass_kg": 0.1902,
+        "spacer_m": 0.0092,
+        "load_at_4mm_n": 2.93,
+        "stage7_load_change_over_5mm_n": 25.82,
+        "brake_limit_n": 1.48
+      },
+      "mass": [
+        0.19010000000000002,
+        0.1903
+      ],
+      "spring": [
+        731.25,
+        733.75
+      ],
+      "gap": [
+        0.0091,
+        0.0093
+      ],
+      "brake": [
+        1.475,
+        1.4849999999999999
+      ],
+      "stage_factor": [
+        1.0058489494605338,
+        1.0107692307692309
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_06": {
+      "readings": {
+        "mass_kg": 0.2374,
+        "spacer_m": 0.0108,
+        "load_at_4mm_n": 3.39,
+        "stage7_load_change_over_5mm_n": 29.96,
+        "brake_limit_n": 1.59
+      },
+      "mass": [
+        0.2373,
+        0.2375
+      ],
+      "spring": [
+        846.25,
+        848.75
+      ],
+      "gap": [
+        0.010700000000000001,
+        0.0109
+      ],
+      "brake": [
+        1.5850000000000002,
+        1.595
+      ],
+      "stage_factor": [
+        1.0095729013254786,
+        1.013835548990645
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_07": {
+      "readings": {
+        "mass_kg": 0.191,
+        "spacer_m": 0.0118,
+        "load_at_4mm_n": 3.14,
+        "stage7_load_change_over_5mm_n": 27.6,
+        "brake_limit_n": 1.55
+      },
+      "mass": [
+        0.19090000000000001,
+        0.1911
+      ],
+      "spring": [
+        783.75,
+        786.25
+      ],
+      "gap": [
+        0.0117,
+        0.011899999999999999
+      ],
+      "brake": [
+        1.5450000000000002,
+        1.555
+      ],
+      "stage_factor": [
+        1.00302066772655,
+        1.0076023391812865
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_08": {
+      "readings": {
+        "mass_kg": 0.1778,
+        "spacer_m": 0.0118,
+        "load_at_4mm_n": 3.63,
+        "stage7_load_change_over_5mm_n": 31.36,
+        "brake_limit_n": 1.46
+      },
+      "mass": [
+        0.17770000000000002,
+        0.1779
+      ],
+      "spring": [
+        906.25,
+        908.75
+      ],
+      "gap": [
+        0.0117,
+        0.011899999999999999
+      ],
+      "brake": [
+        1.455,
+        1.4649999999999999
+      ],
+      "stage_factor": [
+        0.9832645575424118,
+        0.9871724137931035
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_09": {
+      "readings": {
+        "mass_kg": 0.1954,
+        "spacer_m": 0.0084,
+        "load_at_4mm_n": 3.62,
+        "stage7_load_change_over_5mm_n": 31.48,
+        "brake_limit_n": 1.46
+      },
+      "mass": [
+        0.1953,
+        0.19549999999999998
+      ],
+      "spring": [
+        903.75,
+        906.25
+      ],
+      "gap": [
+        0.0083,
+        0.008499999999999999
+      ],
+      "brake": [
+        1.455,
+        1.4649999999999999
+      ],
+      "stage_factor": [
+        0.9908505747126437,
+        0.9947902259105579
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_10": {
+      "readings": {
+        "mass_kg": 0.1926,
+        "spacer_m": 0.0106,
+        "load_at_4mm_n": 3.27,
+        "stage7_load_change_over_5mm_n": 28.28,
+        "brake_limit_n": 1.57
+      },
+      "mass": [
+        0.1925,
+        0.19269999999999998
+      ],
+      "spring": [
+        816.25,
+        818.75
+      ],
+      "gap": [
+        0.0105,
+        0.0107
+      ],
+      "brake": [
+        1.5650000000000002,
+        1.575
+      ],
+      "stage_factor": [
+        0.9842748091603054,
+        0.9886166411434405
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_11": {
+      "readings": {
+        "mass_kg": 0.2326,
+        "spacer_m": 0.0128,
+        "load_at_4mm_n": 3.12,
+        "stage7_load_change_over_5mm_n": 27.6,
+        "brake_limit_n": 1.52
+      },
+      "mass": [
+        0.2325,
+        0.2327
+      ],
+      "spring": [
+        778.75,
+        781.25
+      ],
+      "gap": [
+        0.012700000000000001,
+        0.0129
+      ],
+      "brake": [
+        1.5150000000000001,
+        1.525
+      ],
+      "stage_factor": [
+        1.0105066666666667,
+        1.0151417870518993
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    },
+    "progressive_12": {
+      "readings": {
+        "mass_kg": 0.223,
+        "spacer_m": 0.0128,
+        "load_at_4mm_n": 3.33,
+        "stage7_load_change_over_5mm_n": 29.04,
+        "brake_limit_n": 1.48
+      },
+      "mass": [
+        0.22290000000000001,
+        0.2231
+      ],
+      "spring": [
+        831.25,
+        833.75
+      ],
+      "gap": [
+        0.012700000000000001,
+        0.0129
+      ],
+      "brake": [
+        1.475,
+        1.4849999999999999
+      ],
+      "stage_factor": [
+        0.993953023488256,
+        0.9982456140350878
+      ],
+      "spacer_design_range": [
+        0.0065,
+        0.017
+      ]
+    }
+  }
+}
