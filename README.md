@@ -1,8 +1,6 @@
 # The Peak Attracts Hypocritical Allegiance, While Dusk Witnesses Devout Believers
 
-###### 《巅峰产生虚伪的拥护，黄昏见证虔诚的信徒》
-
-[https://zenodo.org/records/25214329](https://zenodo.org/records/25214329)
+###### 《巅峰产生虚伪的拥护，黄昏见证虔诚的信徒》　[https://zenodo.org/records/25214329](https://zenodo.org/records/25214329)
 
 [![CI](https://github.com/mikamikasuki/The-Peak-attracts-hypocritical-allegiance-while-Dusk-witnesses-devout-believers/workflows/CI/badge.svg)](https://github.com/mikamikasuki/The-Peak-attracts-hypocritical-allegiance-while-Dusk-witnesses-devout-believers/actions/workflows/ci.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25214329.svg)](https://doi.org/10.5281/zenodo.25214329)
 
