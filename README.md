@@ -2,6 +2,8 @@
 
 ###### 《巅峰产生虚伪的拥护，黄昏见证虔诚的信徒》
 
+[https://zenodo.org/records/25214329](https://zenodo.org/records/25214329)
+
 [![CI](https://github.com/mikamikasuki/The-Peak-attracts-hypocritical-allegiance-while-Dusk-witnesses-devout-believers/workflows/CI/badge.svg)](https://github.com/mikamikasuki/The-Peak-attracts-hypocritical-allegiance-while-Dusk-witnesses-devout-believers/actions/workflows/ci.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25214329.svg)](https://doi.org/10.5281/zenodo.25214329)
 
 Reproduction code, numerical experiment records and frozen protocols for the paper. The study uses frozen general-purpose LLMs that issue numerical robot commands directly. From the same candidate menus, it measures what search selects, how the robot and its contact environment respond, and what the robot must measure to decide whether extra search is worth its cost. **KUN** uses admissible response sets to certify a budget or abstain.
